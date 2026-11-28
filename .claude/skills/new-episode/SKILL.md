@@ -27,6 +27,13 @@ bash scripts/check_env.sh
 3. **Props and outfits:** keep them simple and readable, like the robe, cucumber slices and towel turban in Spa Day. Avoid tiny text, hands-free juggling, or anything with many fingers.
 
 ## 2. Script → GATE 1 (free)
+**Consistency check before sending (do it shot by shot, Beach Day lessons):**
+- Does the keyframe already contain everything the motion needs (the ground type, the prop, the animal)? Nothing should have to appear from nowhere.
+- Does the motion contradict itself (an effect without contact, like a wet hat when the water only reaches his tummy)?
+- Will the motion reveal a part of him the keyframe hides (lying → standing)? Prefer a keyframe that shows his front, or name the hidden part in `continuity:`.
+- Every single animal or prop: "only ONE X in the entire scene at all times, no other X ever appears".
+- The outfit is spelled out in every keyframe and every `continuity:`.
+
 ```bash
 python -m studio.cli script <ep>     # writes output/<ep>/script_<style>.md
 ```
@@ -58,6 +65,7 @@ python -m studio.cli animate <ep>                     # run_in_background: true 
   - eyes stay small black beads (no googly eyes);
   - the bear doesn't morph;
   - the action matches the script.
+- **The user notices small glitches** (Beach Day: sand appearing, a dripping hat, a second crab). Treat ANY continuity glitch as a defect, list each one to the user, and offer the re-roll **before** running `finish`. Don't call glitches "not worth re-rolling" on their behalf.
 - Re-roll at most **one** bad shot without asking:
   1. Strengthen its `continuity:` or `motion:` text.
   2. Re-run `animate <ep> --shots <id>`.

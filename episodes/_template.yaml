@@ -30,6 +30,9 @@ shots:
     # Say what is NOT happening yet if the motion will change it ("dry, NOT yet in the water").
     # PHYSICAL GAGS: the thing that causes the gag (the wobbly stone, the loose branch) must be
     # IN this frame, named and placed ("one round wobbly stone right in front of him, tilted").
+    # EVERYTHING THE MOTION NEEDS MUST ALREADY BE HERE: if the motion says "hot sand", he stands ON
+    # sand (Beach Day: he started on a boardwalk and Kling grew sand under him). Prefer poses that show
+    # his whole front: body parts hidden in the keyframe (chest while lying down) get invented later.
     keyframe: >-
       {name} EDIT
     # Motion = what happens over 5 seconds, starting from the keyframe. One beat + a reaction.
@@ -41,10 +44,14 @@ shots:
     # For a physical gag, spell out the cause -> effect like stage physics ("the stone rocks forward
     # like a seesaw under his weight, he slides off its front edge, the stone stays put") and keep it
     # to ONE physical event; cut lead-in actions so the gag has time to play.
+    # NO CONTRADICTIONS: only describe effects where contact happened (the wave reaches his tummy ->
+    # do NOT write "water drips from his hat"). Kling will invent the cause to match the effect.
     motion: >-
       {name} EDIT
     camera: EDIT                     # e.g. slow push-in, eye level / static close-up / gentle side tracking
     # Continuity = what must NOT change during the clip (outfits, props, colors). Kling drifts here.
+    # For animals/props that must stay single, write "only ONE crab in the entire scene at all times,
+    # no other crab ever appears" ("exactly one crab" was NOT enough on Beach Day).
     continuity: EDIT e.g. the straw sun hat stays on his head the whole time
     sfx: EDIT                        # what you should hear (Kling native audio). Avoid 'giggle' - user found it overdone
     # keyframe_pick: 2               # set after the user chooses a variant (default 1)

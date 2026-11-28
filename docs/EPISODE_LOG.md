@@ -4,6 +4,35 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 4: Beach Day (2026-11-28)
+**Video:** `videos/bartholomew_beach_day.mp4` (21.6s, 1080×1920, Kling native sound effects + ukulele/steel-drum beach music)
+**Approved keyframes + final script:** `episodes/assets/beach_day/`
+**Outfit (user request, same in every shot):** red-and-white striped swim trunks, a straw sun hat with a pink ribbon, and a white sunblock stripe on his nose. It stayed on in every clip.
+
+**Script changes at Gate 1:** the user swapped beach ball → **seagull thief** and ice cream → **surf finale**, then asked for the finale to end on a cool surf move instead of landing on the beach (a 360 aerial). Standard Kling was chosen over Flash.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Hot sand: hops on scorching sand, tiptoe-sprints off | 3s | A, then redo B | **Take 1:** started on a boardwalk, so sand appeared from nowhere. **Take 2:** new keyframe on open sand. Fixed. |
+| 2 | Sandcastle: wave flattens it, he pouts | 5s | A | **Take 1:** water poured out of his hat (the prompt said his hat dripped). **Take 2:** "head and hat stay dry". Fixed. |
+| 3 | Crab pinch: crab clamps his toe, he hops | 5s | A | **Take 1:** a second crab appeared. **Take 2:** one crab, but a white fluffy chest patch appeared when he stood up. The user accepted it. |
+| 4 | Seagull thief: tug-of-war, face-plant, sandy face | 5s | A | Great first try. |
+| 5 | Surf's up: 360 aerial, lands, hang loose | 5s | A | Great first try. |
+
+**Spend:** about $6.98 (keyframes $1.08 over 12 images, clips $5.65 including 3 redos, music $0.25). The first pass alone was $4.76, the cheapest yet.
+
+**Code changes:** the built-in continuity line now covers chest, tummy and back fur, plus "no extra characters, animals or copies of props". The template and skill have a keyframe ↔ motion consistency check at Gate 1, and the skill says to report every glitch before `finish`.
+
+**User verdict:** "That looks good." The first cut's shots 1–3 looked bad (sand from nowhere, water out of the hat, a second crab). They asked for ways to make it more consistent in future.
+
+**Do differently next time**
+- Run the Gate 1 consistency check on every shot: the keyframe contains everything the motion needs, no effect without a cause, no hidden body parts revealed, single animals and props locked with "only ONE".
+- Report every glitch on the contact sheet before `finish`.
+- Try an `end_image_url` frame on the biggest pose change (lying → standing, or a topple).
+
+---
+
 ## Ep 3: Hiking Day (2026-11-28)
 **Video:** `videos/bartholomew_hiking_day.mp4` (23.6s, 1080×1920, Kling native sound effects + acoustic hiking music)
 **Approved keyframes + final script:** `episodes/assets/hiking_day/`

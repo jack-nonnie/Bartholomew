@@ -71,6 +71,7 @@ shots:
     sfx: waves, a big rushing whoosh of a wave, fizzing foam, a soft sandy slump, water draining back out, seagulls
   - id: s3_crab_pinch
     keyframe_pick: 1
+    lock_clip: true                   # take 2 accepted by user (small white chest patch)
     duration: 5
     beat: Crab pinch
     keyframe: >-
