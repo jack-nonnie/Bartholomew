@@ -17,7 +17,7 @@ setting: >-
 
 shots:
   - id: s1_hot_sand
-    keyframe_pick: 1
+    keyframe_pick: 2                  # redo keyframe B, approved 2026-11-28
     duration: 3
     beat: Hot sand
     # redo: take 1 started on a boardwalk and Kling invented sand under him; now he starts ON the sand
