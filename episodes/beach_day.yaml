@@ -18,6 +18,7 @@ setting: >-
 shots:
   - id: s1_hot_sand
     keyframe_pick: 1
+    lock_clip: true
     duration: 3
     beat: Hot sand
     keyframe: >-
@@ -40,6 +41,7 @@ shots:
     sfx: seagulls, gentle waves, quick soft sandy footsteps, a little surprised "hoo-hoo"
   - id: s2_sandcastle
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Sandcastle
     # physical gag: the cause (the incoming wave) is visible in the keyframe
@@ -67,6 +69,7 @@ shots:
     sfx: waves, a big rushing whoosh of a wave, fizzing foam, a soft sandy slump, water dripping, seagulls
   - id: s3_crab_pinch
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Crab pinch
     keyframe: >-
@@ -90,6 +93,7 @@ shots:
     sfx: gentle waves, tiny clicking crab claws, a squeaky "eep!", soft thumping hops on sand, seagulls
   - id: s4_seagull_thief
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Seagull thief
     # physical gag: the seagull (the cause) is already standing right behind him in the keyframe
@@ -117,6 +121,7 @@ shots:
     sfx: seagull squawks, flapping wings, a stretchy tugging creak of bread, a soft sandy flump, waves
   - id: s5_surfs_up
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Surf's up
     # finale: one big trick (a spinning aerial off the wave lip); board stays under his feet
