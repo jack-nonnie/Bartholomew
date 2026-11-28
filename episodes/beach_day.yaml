@@ -18,6 +18,7 @@ setting: >-
 shots:
   - id: s1_hot_sand
     keyframe_pick: 2                  # redo keyframe B, approved 2026-11-28
+    lock_clip: true
     duration: 3
     beat: Hot sand
     # redo: take 1 started on a boardwalk and Kling invented sand under him; now he starts ON the sand
@@ -42,6 +43,7 @@ shots:
     sfx: seagulls, gentle waves, quick soft sandy footsteps, a little surprised "hoo-hoo"
   - id: s2_sandcastle
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Sandcastle
     # physical gag: the cause (the incoming wave) is visible in the keyframe
