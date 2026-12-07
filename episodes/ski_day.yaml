@@ -4,7 +4,7 @@ image_model: nano_banana_21          # LOCKED
 video_model: kling_v4                # LOCKED (standard; user decides Flash vs standard per episode at Gate 1)
 personality: playful
 
-approved: false                      # GATE 1
+approved: true                       # script approved 2026-12-07
 keyframes_approved: false            # GATE 2
 
 # OUTFIT (same in every shot): a red knitted bobble hat with a big white pom-pom,
