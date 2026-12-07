@@ -160,6 +160,7 @@ shots:
 
   - id: s5_big_jump
     keyframe_pick: 2
+    lock_clip: true                   # take 2 kept by user (brief googly eyes mid-air, teeth in final grin)
     duration: 6
     beat: Big jump
     # finale: one trick (a star jump in the air), then a hockey stop that sprays snow at the camera
