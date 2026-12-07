@@ -1,0 +1,150 @@
+title: Ski Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: kling_v4                # LOCKED (standard; user decides Flash vs standard per episode at Gate 1)
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# OUTFIT (same in every shot): a red knitted bobble hat with a big white pom-pom,
+# a short mint-green knitted scarf tied snugly around his neck, a pair of small red skis
+# and two red ski poles. No goggles, no gloves, no jacket (his curly fur stays visible).
+
+setting: >-
+  a sunny storybook snowy mountain ski slope with soft rounded snowdrifts,
+  snow-covered pine trees, a little wooden ski lodge with a smoking chimney,
+  pastel mountain peaks and a bright blue sky with puffy white clouds
+
+shots:
+  - id: s1_push_off
+    duration: 4
+    beat: Push off
+    keyframe: >-
+      {name} wearing a red knitted bobble hat with a big white pom-pom and a
+      short mint-green knitted scarf tied snugly around his neck, standing
+      upright at the very top of a wide gentle snowy slope, facing the camera
+      at a three-quarter angle, both feet strapped onto a pair of small red
+      skis that point down the slope, holding one red ski pole in each paw
+      with the tips planted in the snow, his whole front visible, the slope
+      dropping away behind him toward snowy pine trees; he is standing still,
+      NOT yet moving, a slightly nervous wide-eyed look
+    motion: >-
+      {name} stands still at the top of the slope and peeks down it with a
+      nervous little gulp, his ears twitching. Around the one-second mark his
+      face changes to a big excited grin. He turns to face down the slope,
+      digs both red poles into the snow and pushes off hard, and the skis
+      slide forward. He zooms away down the gentle slope, away from the
+      camera, both arms and poles thrown up in the air in a joyful "wheee",
+      the white pom-pom bouncing, a light spray of powder snow kicking up
+      behind the skis.
+    camera: static wide shot, eye level, from just behind the top of the slope, the bear and the slope ahead of him in frame
+    continuity: the red bobble hat with the white pom-pom stays on his head and the mint-green scarf stays tied around his neck; there is exactly one pair of red skis, always on his feet, and exactly two red poles, one in each paw
+    sfx: soft wind, crunchy snow, a swish of skis on powder, a happy little "hoo!", distant birds
+
+  - id: s2_snowball
+    duration: 5
+    beat: Snowball
+    # physical gag: the cause (the snow mound) is in the keyframe, right in front of his ski tips
+    keyframe: >-
+      {name} wearing the red knitted bobble hat with the white pom-pom and the
+      short mint-green scarf, skiing down a snowy slope straight toward the
+      camera on his small red skis, knees bent, a red pole in each paw, a big
+      happy grin, his whole front visible; directly in front of his ski tips
+      is one small round lump of snow sticking up from the slope, about as
+      high as his knees; his ski tips have NOT yet touched it
+    motion: >-
+      {name} skis toward the camera grinning. Within the first second both ski
+      tips dig into the round snow lump and stop dead, and he pitches forward
+      over it head first. He curls into a ball and tumbles down the slope toward
+      the camera, and with every roll more snow sticks to him, until he is
+      packed inside one big round snowball twice his size, with only his head
+      in the red bobble hat, his two feet with the red ski tips, and the two
+      red pole handles sticking out of it. The snowball rolls to a stop at the
+      bottom of the slope right in front of the camera. For the last second
+      he blinks, his head wobbles in a dizzy little circle, then he gives the
+      camera a stunned, sheepish grin.
+    camera: static wide shot, low angle at the bottom of the slope looking up, the whole slope, the snow lump and the bear in frame
+    continuity: the red bobble hat with the white pom-pom stays on his head the whole time, even while tumbling, and the mint-green scarf stays on; the skis stay red and the poles stay red; there is only ONE snowball, it only grows by rolling, and it stops in front of the camera
+    sfx: swish of skis, a soft "flumpf" into snow, rolling crunching snow getting bigger, a muffled "whoa-oa-oa", a soft thud as it stops
+
+  - id: s3_bunny_race
+    duration: 5
+    beat: Bunny race
+    keyframe: >-
+      {name} wearing the red knitted bobble hat with the white pom-pom and the
+      short mint-green scarf, skiing down a gentle snowy slope from left to
+      right on his small red skis, crouched in a low racing tuck with a red
+      pole tucked under each arm, seen from the side so his face, chest and
+      tummy are visible; right beside his skis, level with him, one small
+      fluffy white snow bunny is hopping along in the same direction, looking
+      up at him; the bunny is NOT yet ahead of him
+    motion: >-
+      {name} skis along in his racing tuck and glances down at the little
+      white bunny beside him with a smug, cocky grin, then tucks even lower
+      to go faster, chin forward. Around the two-second mark the bunny gives
+      him a tiny nod, then shoots ahead in three huge bounding hops, so fast
+      that it kicks a puff of powder snow straight back into the bear's face,
+      and disappears down the slope ahead. For the last two seconds he keeps
+      skiing with a dusting of white snow on his face and hat, his jaw
+      dropped open in disbelief, staring after the bunny.
+    camera: side tracking shot moving with the bear at his speed, eye level, the bear, his skis and the bunny in frame
+    continuity: there is only ONE bunny in the entire scene at all times, no other bunny ever appears, it stays small and white and has no skis; the red bobble hat with the white pom-pom and the mint-green scarf stay on; there is exactly one pair of red skis on his feet and two red poles
+    sfx: a fast swish of skis, wind rushing past, soft quick thumps of bunny hops, a puff of snow, a surprised "pfft!"
+
+  - id: s4_cocoa
+    duration: 5
+    beat: Cocoa break
+    # the whipped cream is visible in the keyframe, so the moustache has a cause
+    keyframe: >-
+      {name} wearing the red knitted bobble hat with the white pom-pom and the
+      short mint-green scarf, sitting on a small wooden bench outside the
+      cozy wooden ski lodge, facing the camera, his whole front visible,
+      holding one big round red mug of hot cocoa in both paws, the cocoa
+      topped with a tall swirl of whipped cream and two pink marshmallows,
+      steam rising; his pair of red skis and two red poles stand upright in
+      the snow next to the bench; he is looking at the mug with wide happy
+      eyes and has NOT yet taken a sip, his muzzle is clean
+    motion: >-
+      {name} lifts the mug with both paws, closes his eyes and takes a long,
+      happy sip, pushing his muzzle right into the tall whipped cream. Around
+      the two-and-a-half-second mark he lowers the mug and sighs contentedly,
+      and he now has a big fluffy white whipped-cream moustache across his
+      muzzle, which he hasn't noticed. He opens his eyes, looks at the camera
+      with a proud, satisfied grin, then notices the moustache, crosses his
+      eyes looking down at it, and licks a bit of it off with a cheeky little
+      tongue.
+    camera: static medium shot, eye level, the bear, the bench, the mug and the skis beside him in frame
+    continuity: only the whipped cream ends up on his muzzle, nothing spills on his fur or scarf; the red bobble hat with the white pom-pom and the mint-green scarf stay on; there is exactly one mug and it stays red; the skis and poles stay upright in the snow next to the bench
+    sfx: a crackling fireplace through the lodge window, a long slurp, a contented "mmm" sigh, soft wind, a little lick
+
+  - id: s5_big_jump
+    duration: 6
+    beat: Big jump
+    # finale: one trick (a star jump in the air), then a hockey stop that sprays snow at the camera
+    keyframe: >-
+      {name} wearing the red knitted bobble hat with the white pom-pom and the
+      short mint-green scarf, skiing fast up a smooth curved snow ramp on his
+      small red skis, crouched low, a red pole in each paw, a fierce,
+      determined grin, a clear blue sky and pastel mountain peaks ahead of the
+      ramp, the snowy landing slope visible beyond it; he is on the ramp and
+      has NOT yet jumped
+    motion: >-
+      {name} speeds up the ramp crouching low. Around the one-second mark he
+      launches off the lip high into the blue sky, the skis stuck to his feet,
+      and spreads his arms and legs wide into a big star shape with the poles
+      out to the sides, beaming, the pom-pom bouncing, a
+      sparkle of snow trailing behind him. He lands on the slope with a soft
+      puff of powder, bends his knees, and skis toward the camera. Around the
+      four-second mark he swings both skis sideways in a sharp hockey stop
+      right in front of the camera, spraying a big glittering wave of powder
+      snow toward the lens. For the last second, through the falling sparkles,
+      he plants his poles and gives the camera a huge proud grin and a little
+      triumphant wave.
+    camera: static wide shot, eye level, the ramp, the sky above it and the landing slope in front of the camera all in frame with room for the jump
+    continuity: the red bobble hat with the white pom-pom and the mint-green scarf stay on even in the air; there is exactly one pair of red skis, always on his feet, and exactly two red poles, one in each paw; there is only one ramp
+    sfx: a fast swish up the ramp, a whoosh as he launches, a sparkly swish in the air, a soft powder landing, a big crunchy spraying skid of the hockey stop, a cheerful "ha!"
+
+music:
+  duration: 25
+  mood: bright bouncy winter music with jingly sleigh bells, pizzicato strings, glockenspiel and playful marimba, building to a triumphant finale
