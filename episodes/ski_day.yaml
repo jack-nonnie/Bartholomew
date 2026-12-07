@@ -19,6 +19,7 @@ setting: >-
 shots:
   - id: s1_push_off
     keyframe_pick: 1
+    lock_clip: true
     duration: 4
     beat: Push off
     keyframe: >-
@@ -45,6 +46,7 @@ shots:
 
   - id: s2_snowball
     keyframe_pick: 2
+    lock_clip: true
     duration: 5
     beat: Snowball
     # physical gag: the cause (the snow mound) is in the keyframe, right in front of his ski tips
@@ -72,6 +74,7 @@ shots:
 
   - id: s3_chairlift
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Chairlift scoop
     # CAUTION (mechanical gag, Kling's weakest area): ONE simple bench chair on ONE straight cable, the
@@ -129,6 +132,7 @@ shots:
 
   - id: s4_cocoa
     keyframe_pick: 2
+    lock_clip: true
     duration: 5
     beat: Cocoa break
     # the whipped cream is visible in the keyframe, so the moustache has a cause
@@ -166,20 +170,23 @@ shots:
       determined grin, a clear blue sky and pastel mountain peaks ahead of the
       ramp, the snowy landing slope visible beyond it; he is on the ramp and
       has NOT yet jumped
+    # take 2: take 1 rose and landed back ON the ramp (read as a hop), and the final grin showed teeth
     motion: >-
       {name} speeds up the ramp crouching low. Around the one-second mark he
-      launches off the lip high into the blue sky, the skis stuck to his feet,
-      and spreads his arms and legs wide into a big star shape with the poles
-      out to the sides, beaming, the pom-pom bouncing, a
-      sparkle of snow trailing behind him. He lands on the slope with a soft
-      puff of powder, bends his knees, and skis toward the camera. Around the
-      four-second mark he swings both skis sideways in a sharp hockey stop
-      right in front of the camera, spraying a big glittering wave of powder
-      snow toward the lens. For the last second, through the falling sparkles,
-      he plants his poles and gives the camera a huge proud grin and a little
-      triumphant wave.
+      shoots off the very end of the ramp and flies FORWARD, high into the
+      blue sky, far past the end of the ramp, the skis stuck to his feet, and
+      spreads his arms and legs wide into a big star shape with the poles out
+      to the sides, beaming with a small soft closed-mouth smile. He sails
+      over a gap of empty air and comes down on the open snowy slope BEYOND
+      and BELOW the ramp, closer to the camera, with a soft puff of powder;
+      he never lands back on the ramp. He bends his knees and skis toward the
+      camera. Around the four-second mark he swings both skis sideways in a
+      sharp hockey stop right in front of the camera, spraying a big
+      glittering wave of powder snow toward the lens. For the last second,
+      through the falling sparkles, he plants his poles and gives the camera
+      a big proud closed-mouth grin and a little triumphant wave.
     camera: static wide shot, eye level, the ramp, the sky above it and the landing slope in front of the camera all in frame with room for the jump
-    continuity: the red bobble hat with the white pom-pom and the mint-green scarf stay on even in the air; there is exactly one pair of red skis, always on his feet, and exactly two red poles, one in each paw; there is only one ramp
+    continuity: he jumps forward off the end of the ramp and lands on the slope beyond it, never back on the ramp; the red bobble hat with the white pom-pom and the mint-green scarf stay on even in the air and the scarf stays short and snug; there is exactly one pair of red skis, always on his feet, and exactly two red poles, one in each paw; there is only one ramp; his mouth stays a small soft plush mouth, no teeth ever show
     sfx: a fast swish up the ramp, a whoosh as he launches, a sparkly swish in the air, a soft powder landing, a big crunchy spraying skid of the hockey stop, a cheerful "ha!"
 
 music:
