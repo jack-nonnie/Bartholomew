@@ -17,21 +17,22 @@ SHEET_VIEWS = {
 
 # ---------- model argument builders (each model names its inputs differently) ----------
 
-def image_args(model: str, prompt: str, refs: list[str]) -> dict:
+def image_args(model: str, prompt: str, refs: list[str], aspect: str = "9:16") -> dict:
     uris = [file_uri(r) for r in refs]
     if model == "nano_banana":
         return {"prompt": prompt, "image_urls": uris, "num_images": 1,
-                "aspect_ratio": "9:16", "output_format": "png"}
+                "aspect_ratio": aspect, "output_format": "png"}
     if model == "nano_banana_21":
-        return {"prompt": prompt, "image_urls": uris, "num_images": 1, "aspect_ratio": "9:16",
+        return {"prompt": prompt, "image_urls": uris, "num_images": 1, "aspect_ratio": aspect,
                 "resolution": "1K", "output_format": "png"}
     if model == "seedream55":
-        return {"prompt": prompt, "image_urls": uris, "num_images": 1, "image_size": "portrait_16_9"}
+        return {"prompt": prompt, "image_urls": uris, "num_images": 1, "image_size": {"9:16": "portrait_16_9", "1:1": "square_hd", "16:9": "landscape_16_9"}[aspect]}
     if model == "seedream":
         return {"prompt": prompt, "image_urls": uris, "num_images": 1,
-                "image_size": {"width": 1152, "height": 2048}}
+                "image_size": {"9:16": {"width": 1152, "height": 2048}, "1:1": {"width": 1536, "height": 1536},
+                               "16:9": {"width": 2048, "height": 1152}}[aspect]}
     if model == "kontext_multi":
-        return {"prompt": prompt, "image_urls": uris, "aspect_ratio": "9:16"}
+        return {"prompt": prompt, "image_urls": uris, "aspect_ratio": aspect}
     raise ValueError(model)
 
 
@@ -43,7 +44,8 @@ def clip_seconds(model: str, duration: int) -> int:
 
 
 def video_args(model: str, prompt: str, negative: str, image: str, duration: int,
-               end_image: str | None = None) -> dict:
+               end_image: str | None = None, aspect: str = "9:16") -> dict:
+    # Kling v4 has no aspect input: the clip takes the start image's shape.
     uri = file_uri(image)
     secs = clip_seconds(model, duration)
     if end_image and not model.startswith("kling_v4"):
@@ -55,10 +57,10 @@ def video_args(model: str, prompt: str, negative: str, image: str, duration: int
         return a
     if model.startswith("veo31"):
         return {"prompt": prompt, "image_url": uri, "duration": f"{secs}s", "negative_prompt": negative,
-                "generate_audio": True, "resolution": "720p", "aspect_ratio": "9:16"}
+                "generate_audio": True, "resolution": "720p", "aspect_ratio": aspect}
     if model.startswith("seedance25"):
         return {"prompt": prompt, "image_url": uri, "duration": str(secs), "resolution": "720p",
-                "aspect_ratio": "9:16", "generate_audio": True}
+                "aspect_ratio": aspect, "generate_audio": True}
     raise ValueError(model)
 
 
@@ -122,7 +124,7 @@ def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None
                     continue
             else:
                 prompt = p if v == 0 else p + f" (variation {v + 1})"
-                r = run(m["endpoint"], image_args(image_model, prompt, refs), est_cost=m["est_cost"],
+                r = run(m["endpoint"], image_args(image_model, prompt, refs, config.aspect(ep)), est_cost=m["est_cost"],
                         log=log, label=f"keyframe {shot['id']} v{v + 1}")
                 start = download(first_url(r, "images", "image"), start)
                 files.append(start)
@@ -130,7 +132,7 @@ def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None
                 # end frame for this variant: a direct edit of its own start frame, so the scene matches
                 end_refs = [str(start)] + (config.style(style_id).get("style_refs", []) or refs[-1:])
                 ep_prompt = prompts.end_keyframe_prompt(shot, ep, style_id)
-                r = run(m["endpoint"], image_args(image_model, ep_prompt, end_refs), est_cost=m["est_cost"],
+                r = run(m["endpoint"], image_args(image_model, ep_prompt, end_refs, config.aspect(ep)), est_cost=m["est_cost"],
                         log=log, label=f"end keyframe {shot['id']} v{v + 1}")
                 files.append(download(first_url(r, "images", "image"), out / f"{shot['id']}_end_v{v + 1}.png"))
     return files
@@ -166,7 +168,7 @@ def animate(ep_name: str, keyframe_dir: str, video_model: str | None = None,
             raise SystemExit(f"Missing end frame {end}")
         args = video_args(video_model, prompts.video_prompt(shot, ep, style_id),
                           prompts.negative_prompt(ep, style_id), str(img), shot["duration"],
-                          str(end) if end else None)
+                          str(end) if end else None, config.aspect(ep))
         secs = clip_seconds(video_model, shot["duration"])
         r = run(m["endpoint"], args, est_cost=m["est_cost_per_sec"] * secs, log=log,
                 label=f"clip {shot['id']} ({video_model})")
@@ -228,8 +230,9 @@ def music(ep_name: str) -> Path:
 # ---------- step 5: edit ----------
 
 def edit(ep_name: str, clips: list[Path], music_file: Path | None, xfade: float = 0.4) -> Path:
-    """Scale to 1080x1920, crossfade clips, apply the series grade, mix music under SFX."""
+    """Scale to the episode's frame (1080x1920 or 1080x1080), crossfade clips, grade, mix music under SFX."""
     out = config.out_dir(ep_name) / "final.mp4"
+    W, H = config.FRAME_SIZES[config.aspect(config.episode(ep_name))]
     grade = "eq=saturation=1.06:contrast=1.03,colorbalance=rs=0.02:bs=-0.02"
     inputs, filters = [], []
     durs = []
@@ -238,7 +241,7 @@ def edit(ep_name: str, clips: list[Path], music_file: Path | None, xfade: float 
         d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                   "-of", "csv=p=0", str(c)], capture_output=True, text=True).stdout)
         durs.append(d)
-        filters.append(f"[{i}:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+        filters.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                        f"fps=24,format=yuv420p,{grade},setpts=PTS-STARTPTS[v{i}]")
         if has_audio(c):
             filters.append(f"[{i}:a]aresample=48000,asetpts=PTS-STARTPTS[a{i}]")

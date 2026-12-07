@@ -24,6 +24,18 @@ def episode(name: str) -> dict:
     return ep
 
 
+FRAME_SIZES = {"9:16": (1080, 1920), "1:1": (1080, 1080), "16:9": (1920, 1080)}
+FRAME_WORDS = {"9:16": "Vertical 9:16 frame", "1:1": "Square 1:1 frame", "16:9": "Horizontal 16:9 frame"}
+
+
+def aspect(ep: dict | None = None) -> str:
+    """Episode's frame shape: its own `aspect:` if set, else the series default in config.yaml."""
+    a = (ep or {}).get("aspect") or models()["defaults"]["aspect_ratio"]
+    if a not in FRAME_SIZES:
+        raise SystemExit(f"Unsupported aspect {a!r}; use one of {list(FRAME_SIZES)}")
+    return a
+
+
 def style(sid: str) -> dict:
     return load(f"styles/{sid}.yaml")
 

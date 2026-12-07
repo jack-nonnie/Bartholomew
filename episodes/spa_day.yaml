@@ -2,6 +2,7 @@ title: Spa Day
 style: film3d_bear_storybook_world   # chosen 2026-11-21: option-2 bear + option-4 world
 image_model: nano_banana_21
 video_model: kling_v4         # chosen 2026-11-21 after bake-off
+aspect: "9:16"                       # vertical (made before the 1:1 switch)
 personality: playful    # any file in personalities/
 approved: true          # script approved 2026-11-21
 keyframes_approved: true   # keyframes approved 2026-11-21 (B picks for s2, s4, s5)

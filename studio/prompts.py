@@ -27,7 +27,7 @@ def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
         f"SCENE: {_fill(shot['keyframe'], char)}. "
         f"SETTING: {' '.join(ep['setting'].split())}, rendered in the world style above. "
         f"Personality: {per['label'].lower()}, expressive animated face. "
-        f"Vertical 9:16 frame, the bear clearly visible and in focus. Do not copy the backgrounds of the reference images."
+        f"{config.FRAME_WORDS[config.aspect(ep)]}, the bear clearly visible and in focus. Do not copy the backgrounds of the reference images."
     )
 
 

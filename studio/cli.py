@@ -22,7 +22,7 @@ def script(ep_name: str, style_id: str | None = None) -> Path:
     est = pipeline.estimate(ep_name)
     total = sum(s["duration"] for s in ep["shots"])
     L = [f"# {char['name']}'s {ep['title']} — script for approval", "",
-         f"**Style:** {sty['label']} · **Personality:** {per['label']} · **Length:** ~{total}s, 9:16 · "
+         f"**Style:** {sty['label']} · **Personality:** {per['label']} · **Length:** ~{total}s, {config.aspect(ep)} · "
          f"**Shots:** {len(ep['shots'])}", "",
          f"**Estimated cost (first pass):** ~${est['total_first_pass']} "
          f"(keyframes ${est['keyframes']:.2f}, video ${est['video']:.2f}, audio ${est['audio']:.2f})", "",
@@ -67,6 +67,7 @@ def review_keyframes(ep_name: str) -> Path:
     nvar = max([int(p.stem.rsplit("_v", 1)[1]) for p in kdir.glob("*_v*.png")] or [0])
     if not nvar:
         raise SystemExit(f"No keyframes in {kdir}")
+    cw, ch = 480, round(480 * config.FRAME_SIZES[config.aspect(ep)][1] / 1080)
     inputs, f, rows = [], [], []
     n = 0
     for v in range(1, nvar + 1):
@@ -75,10 +76,10 @@ def review_keyframes(ep_name: str) -> Path:
             img = kdir / f"{sid}_v{v}.png"
             if img.exists():
                 inputs += ["-i", str(img)]
-                f.append(f"[{n}:v]scale=480:854:force_original_aspect_ratio=decrease,"
-                         f"pad=480:854:(ow-iw)/2:(oh-ih)/2:white,setsar=1[c{n}]")
+                f.append(f"[{n}:v]scale={cw}:{ch}:force_original_aspect_ratio=decrease,"
+                         f"pad={cw}:{ch}:(ow-iw)/2:(oh-ih)/2:white,setsar=1[c{n}]")
             else:
-                inputs += ["-f", "lavfi", "-i", "color=white:s=480x854:d=1"]
+                inputs += ["-f", "lavfi", "-i", f"color=white:s={cw}x{ch}:d=1"]
                 f.append(f"[{n}:v]setsar=1[c{n}]")
             cells.append(f"[c{n}]")
             n += 1
@@ -100,6 +101,8 @@ def review_clips(ep_name: str, fracs=(0.06, 0.3, 0.54, 0.78, 0.97)) -> Path:
     clips = [cdir / f"{s['id']}.mp4" for s in ep["shots"] if (cdir / f"{s['id']}.mp4").exists()]
     if not clips:
         raise SystemExit(f"No clips in {cdir}")
+    W, H = config.FRAME_SIZES[config.aspect(ep)]
+    cw, ch = 216, round(216 * H / W)
     inputs, f, rows, n = [], [], [], 0
     for r, c in enumerate(clips):
         cells = []
@@ -107,7 +110,7 @@ def review_clips(ep_name: str, fracs=(0.06, 0.3, 0.54, 0.78, 0.97)) -> Path:
                                     "-of", "csv=p=0", str(c)], capture_output=True, text=True).stdout)
         for fr in fracs:
             inputs += ["-ss", f"{fr * dur:.2f}", "-i", str(c)]
-            f.append(f"[{n}:v]scale=216:384,setsar=1[f{n}]")
+            f.append(f"[{n}:v]scale={cw}:{ch},setsar=1[f{n}]")
             cells.append(f"[f{n}]")
             n += 1
         f.append("".join(cells) + f"hstack=inputs={len(cells)}[r{r}]")

@@ -2,6 +2,7 @@ title: Hiking Day
 style: film3d_bear_storybook_world   # LOCKED series look
 image_model: nano_banana_21          # LOCKED
 video_model: kling_v4                # LOCKED
+aspect: "9:16"                       # vertical (made before the 1:1 switch)
 personality: playful
 
 approved: true                       # script approved 2026-11-28

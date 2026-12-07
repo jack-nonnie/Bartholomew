@@ -22,5 +22,5 @@ audio_models:
 defaults:
   image_model: nano_banana_21
   video_model: kling_v4
-  aspect_ratio: "9:16"
+  aspect_ratio: "1:1"     # series default since 2026-12-07 (user request); an episode can set `aspect:`
   resolution: 720p

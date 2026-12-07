@@ -8,6 +8,7 @@ title: EDIT Episode Title            # e.g. Beach Day
 style: film3d_bear_storybook_world   # LOCKED series look: option-2 film bear + option-4 storybook world
 image_model: nano_banana_21          # LOCKED (google/nano-banana-2.1/edit, ~$0.09/image)
 video_model: kling_v4                # LOCKED (kling/v4/image-to-video, ~$0.79 per 5s, native audio)
+aspect: "1:1"                        # series default since 2026-12-07 (user request); "9:16" for vertical
 personality: playful                 # playful | cozy | diva  (files in personalities/)
                                      # a shot can override it with its own `personality:` (e.g. sleepy)
 
