@@ -4,6 +4,35 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 5: Ski Day (2026-12-07)
+**Video:** `videos/bartholomew_ski_day.mp4` (23.6s, 1080×1920, Kling native sound effects + sleigh-bell/marimba winter music). The last vertical episode: the series switched to 1:1 square afterwards.
+**Approved keyframes:** `episodes/assets/ski_day/` (including the chairlift end frame)
+**Outfit:** a red knitted bobble hat with a white pom-pom, a short mint-green scarf, red skis and poles. No jacket. It stayed on in every clip.
+
+**Script changes at Gate 1:** the user asked for better ideas for the bunny race and the big jump. Bunny race → **chairlift scoop** ("improve it and be ultra cautious"); the jump was kept as written. Standard Kling.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Push off: gulps, grins, skis off "wheee" | 4s | A | Clean first try. |
+| 2 | Snowball: trips on a lump, encased in a giant snowball | 5s | B | Reads, but the snowball formed in place instead of rolling down the hill, he was briefly upside down inside it, and his paws poke out of the front. Kept. |
+| 3 | Chairlift scoop: seat scoops him, flail, cool sit | 5s | A (+ end frame A) | **First use of an end frame (`end_keyframe`).** Clean first try, one chair. The end frame took 2 re-rolls (see below). |
+| 4 | Cocoa: sip, whipped-cream moustache, lick | 5s | B | Clean first try. |
+| 5 | Big jump: star jump, hockey stop spray | 6s | B | **Take 1:** a small hop that landed back on the ramp, and teeth in the final grin. **Take 2:** a big jump over the ramp, but about 1s of googly eyes mid-air (the camera swooped up into a close-up), and teeth again. The user kept take 2. |
+
+**Spend:** about $6.56 (keyframes $1.44 over 16 images including 4 end-frame attempts, clips $4.87 including the s5 redo, music $0.25).
+
+**Code changes:** optional per-shot `end_keyframe` (Kling `end_image_url`), generated as a direct edit of the start frame; `keyframes --end-only` re-rolls just the end frames; per-episode `aspect:` with the series default now **1:1** (config, prompts, edit, review sheets).
+
+**User verdict:** "Keep take 2." Moving forward, all videos should be **1:1**. *(Ask what they loved and what to change.)*
+
+**Do differently next time**
+- Use an end frame on any shot whose final pose matters, including finales (it would have locked the closed-mouth grin in s5).
+- Add "small soft closed-mouth smile, no teeth" to big-grin endings, and keep the camera static for jumps.
+- Physical "grows as it rolls" gags need a long visible slope in the keyframe and "rolls all the way down toward the camera".
+
+---
+
 ## Ep 4: Beach Day (2026-11-28)
 **Video:** `videos/bartholomew_beach_day.mp4` (21.6s, 1080×1920, Kling native sound effects + ukulele/steel-drum beach music)
 **Approved keyframes + final script:** `episodes/assets/beach_day/`

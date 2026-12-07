@@ -11,7 +11,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Giggling:** keep it to a minimum. After Spa Day the user said "a little is good, but it was overdone". *(built in: the video prompt says no giggling except at most one brief soft chuckle; "giggling" is removed from the playful personality)*
 - They like **options with a clear recommendation**: "here are A/B, I'd pick B because…". When asked for "more options", vary one dimension at a time; the world-realism ladder worked well.
 - **Budget:** spending more early to get the product right is fine. Over time, push costs down. Always state the cost before spending and the running total after.
-- **Look:** expressive animation (expressions don't need to be subtle), playful personality (configurable), no on-screen text, music + sound effects with no voice, vertical 9:16, 15–30s.
+- **Look:** expressive animation (expressions don't need to be subtle), playful personality (configurable), no on-screen text, music + sound effects with no voice, **square 1:1** (since 2026-12-07; episodes 1–5 were vertical 9:16), 15–30s. *(built in: `defaults.aspect_ratio` in config.yaml, per-episode `aspect:`)*
 - Keep messages short: say what's happening, show results, ask one clear question.
 - The user is non-technical with git/GitHub. Give exact click paths (e.g. "Add file → Upload files").
 
@@ -38,7 +38,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Use literal, physical pose wording, and say what is NOT happening yet.** "Standing on the rim, about to jump in" produced a bear already *in* the foam. "Standing on top of the wide wooden rim, completely dry and NOT yet in the water, knees bent" worked, after one floating miss.
 - **Always generate 2 variants per shot** (about $0.18). Roughly 1 in 3 first takes has a pose or framing problem. Variant B won all three shots in the second batch.
 - **The character description must not contradict the personality.** "No visible mouth stitching" fought against "big smiles". It now reads: "no stitched mouth at rest (a small soft mouth appears only when he smiles, laughs or gasps)".
-- Nano Banana 2.1 output is 768×1376 at 1K. That's plenty for 720p video.
+- Nano Banana 2.1 output is 768×1376 at 1K (9:16). For 1:1 the first square episode should check the size and that Kling keeps the square shape (Kling v4 has no aspect input; it follows the start image). That's plenty for 720p video.
 
 ## Video generation
 - **Per-shot personality:** a shot can set `personality:` (e.g. `sleepy` for a nap finale). It changes the performance text for that shot only. *(built in)*
@@ -56,6 +56,8 @@ This is a living document. **Read it before starting any episode**, and **append
   - **Contradicting effects:** "water dripping from his hat brim" when the wave only reached his tummy made Kling splash water out of his hat. Only describe effects where contact happened. *(built in: template + skill Gate 1 check)*
   - **Hidden body parts get invented:** lying on his back, his chest was out of view; when he stood up, a white fluffy chest patch appeared. Prefer keyframes that show his front, and the continuity line now names his chest, tummy and back. *(built in: `studio/prompts.py`)*
   - **Counts:** "exactly one small red crab" still gave a second crab. "Only ONE crab in the entire scene at all times, no other crab ever appears" fixed it, and the built-in line now says no extra animals or copies of props appear. *(built in)*
+- **End frames work** (Ski Day chairlift scoop, a mechanical gag): giving Kling both the first and last frame (`end_keyframe:` → `end_image_url`) produced a clean scoop with one chair, first try. **Make the end frame as a short direct edit of the start frame** ("Edit the FIRST image. Keep everything identical. Change only: …", refs = [start frame, style ref]). The long full-scene prompt with the start frame as a middle reference failed 4 times: the chair stayed put and the bear stood beside it. *(built in: `prompts.end_keyframe_prompt`, `keyframes --end-only`)*
+- **Big grins show teeth and fast camera moves bring googly eyes** (Ski Day s5, both takes). For finales, ask for a "small soft closed-mouth smile, no teeth" and a static camera, or lock the final pose with an end frame.
 - **A push-in camera can swallow the action.** Use a static camera with "the whole bench in frame" when the beat is a body movement.
 - Kling sometimes swaps a topple for something bigger: a cartwheel tumble in the warm-up, or flying over the *front* of the treadmill. These were fun and kept, but if direction matters, state it ("falls backward off the rear end").
 - **Lock good clips.** `lock_clip: true` keeps an approved take when prompt text changes, which otherwise changes the cache key and re-bills. *(built in)*
@@ -87,6 +89,6 @@ This is a living document. **Read it before starting any episode**, and **append
 - [~] **Kling 4.0 Flash** (`kling/v4/flash/image-to-video`, $0.094/s = $0.47/5s). **Tested on Gym Day s3 (treadmill):** nearly the same motion as standard, a slightly weaker face-plant and ending, and a brief red band appeared around his waist mid-fall. **It does have native audio** (−21 dB mean; config fixed). The user hasn't decided yet; ask before switching. Side by side: the Gym Day `flash_vs_standard_treadmill.mp4` comparison (output, not kept).
 - [ ] **Kling 4.0 reference-to-video** (`kling/v4/reference-to-video`, `elements` + `image_urls`) for even stronger character lock. It takes the photos and `film_bear.png`.
 - [ ] A **canonical character sheet** (front, 3/4, side, back, plus expressions) in the locked style, via `python -m studio.cli sheet`. Use it as references instead of raw photos once approved.
-- [ ] An **end frame** (`end_image_url`) for shots with a big pose change, to stop drift mid-action. Top candidates: a physical gag like Hiking Day's stepping-stone topple, or lying → standing (Beach Day's crab shot, where his hidden chest was invented).
+- [x] An **end frame** (`end_image_url`): worked on Ski Day's chairlift scoop (see Video generation). Next: try it on a finale and on lying → standing. Original note: for shots with a big pose change, to stop drift mid-action. Top candidates: a physical gag like Hiking Day's stepping-stone topple, or lying → standing (Beach Day's crab shot, where his hidden chest was invented).
 - [ ] Try `google/lyria-3.5` for music ($0.10 vs $0.25).
 - [ ] Generate keyframes at `resolution: 2K` if a final at 1080p looks soft.
