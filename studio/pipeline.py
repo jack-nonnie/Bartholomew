@@ -42,11 +42,16 @@ def clip_seconds(model: str, duration: int) -> int:
     return max(duration, 4 if model.startswith("seedance") else 3)
 
 
-def video_args(model: str, prompt: str, negative: str, image: str, duration: int) -> dict:
+def video_args(model: str, prompt: str, negative: str, image: str, duration: int,
+               end_image: str | None = None) -> dict:
     uri = file_uri(image)
     secs = clip_seconds(model, duration)
+    if end_image and not model.startswith("kling_v4"):
+        raise ValueError(f"end frames are only wired up for Kling v4, not {model}")
     if model.startswith("kling_v4"):
         a = {"prompt": prompt, "start_image_url": uri, "duration": secs, "resolution": "720p"}
+        if end_image:
+            a["end_image_url"] = file_uri(end_image)
         return a
     if model.startswith("veo31"):
         return {"prompt": prompt, "image_url": uri, "duration": f"{secs}s", "negative_prompt": negative,
@@ -114,7 +119,16 @@ def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None
             prompt = p if v == 0 else p + f" (variation {v + 1})"
             r = run(m["endpoint"], image_args(image_model, prompt, refs), est_cost=m["est_cost"],
                     log=log, label=f"keyframe {shot['id']} v{v + 1}")
-            files.append(download(first_url(r, "images", "image"), out / f"{shot['id']}_v{v + 1}.png"))
+            start = download(first_url(r, "images", "image"), out / f"{shot['id']}_v{v + 1}.png")
+            files.append(start)
+            if shot.get("end_keyframe"):
+                # end frame for this variant, built from its own start frame so the scene matches
+                ep_refs = refs[:-len(config.style(style_id).get("style_refs", []))] or refs
+                end_refs = ep_refs + [str(start)] + refs[len(ep_refs):]
+                ep_prompt = prompts.end_keyframe_prompt(shot, ep, style_id)
+                r = run(m["endpoint"], image_args(image_model, ep_prompt, end_refs), est_cost=m["est_cost"],
+                        log=log, label=f"end keyframe {shot['id']} v{v + 1}")
+                files.append(download(first_url(r, "images", "image"), out / f"{shot['id']}_end_v{v + 1}.png"))
     return files
 
 
@@ -143,8 +157,12 @@ def animate(ep_name: str, keyframe_dir: str, video_model: str | None = None,
             continue
         chosen = shot.get("keyframe_pick", 1)
         img = kdir / f"{shot['id']}_v{chosen}.png"
+        end = kdir / f"{shot['id']}_end_v{chosen}.png" if shot.get("end_keyframe") else None
+        if end and not end.exists():
+            raise SystemExit(f"Missing end frame {end}")
         args = video_args(video_model, prompts.video_prompt(shot, ep, style_id),
-                          prompts.negative_prompt(ep, style_id), str(img), shot["duration"])
+                          prompts.negative_prompt(ep, style_id), str(img), shot["duration"],
+                          str(end) if end else None)
         secs = clip_seconds(video_model, shot["duration"])
         r = run(m["endpoint"], args, est_cost=m["est_cost_per_sec"] * secs, log=log,
                 label=f"clip {shot['id']} ({video_model})")
@@ -266,6 +284,7 @@ def estimate(ep_name: str) -> dict:
     n = len(ep["shots"])
     secs = sum(clip_seconds(vm_name, s["duration"]) for s in ep["shots"])
     sfx = 0 if vm.get("native_audio") else n * cfg["audio_models"]["sfx"]["est_cost"]
+    n += sum(1 for s in ep["shots"] if s.get("end_keyframe"))
     est = {"keyframes": n * im["est_cost"] * 2, "video": secs * vm["est_cost_per_sec"],
            "audio": sfx + cfg["audio_models"]["music"]["est_cost"]}
     est["total_first_pass"] = round(sum(est.values()), 2)

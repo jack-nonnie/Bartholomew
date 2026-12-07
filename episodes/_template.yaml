@@ -35,6 +35,11 @@ shots:
     # his whole front: body parts hidden in the keyframe (chest while lying down) get invented later.
     keyframe: >-
       {name} EDIT
+    # OPTIONAL end frame (Kling only): the literal LAST-frame pose. It is generated from the start frame
+    # (same place/camera) and passed to Kling as end_image_url. Use it for big pose changes or mechanical
+    # gags (lying -> standing, getting scooped by a chairlift) so Kling can't drift. Adds ~$0.18 per shot.
+    # end_keyframe: >-
+    #   {name} EDIT
     # Motion = what happens over 5 seconds, starting from the keyframe. One beat + a reaction.
     # USER PREFERENCE: write it in RICH, step-by-step physical detail (3-5 sentences):
     #   1) how it starts, 2) exactly how the body/prop moves (which way, how fast, what slips/catches),

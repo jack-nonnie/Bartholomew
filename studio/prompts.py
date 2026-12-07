@@ -31,6 +31,14 @@ def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
     )
 
 
+def end_keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
+    """The LAST frame of a shot, made from its start frame so place, props and camera match."""
+    base = keyframe_prompt({**shot, "keyframe": shot["end_keyframe"]}, ep, style_id)
+    return ("END FRAME: the reference image just before the last one is the FIRST frame of this same shot. "
+            "Keep exactly the same location, background, camera angle, framing, lighting, props and outfit as "
+            "that frame; only the bear's pose and position change, as described in SCENE. " + base)
+
+
 def video_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
     char = config.character()
     sty = config.style(style_id or ep["style"])

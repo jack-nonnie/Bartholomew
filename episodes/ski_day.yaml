@@ -68,29 +68,58 @@ shots:
     continuity: the red bobble hat with the white pom-pom stays on his head the whole time, even while tumbling, and the mint-green scarf stays on; the skis stay red and the poles stay red; there is only ONE snowball, it only grows by rolling, and it stops in front of the camera
     sfx: swish of skis, a soft "flumpf" into snow, rolling crunching snow getting bigger, a muffled "whoa-oa-oa", a soft thud as it stops
 
-  - id: s3_bunny_race
+  - id: s3_chairlift
     duration: 5
-    beat: Bunny race
+    beat: Chairlift scoop
+    # CAUTION (mechanical gag, Kling's weakest area): ONE simple bench chair on ONE straight cable, the
+    # chair already right behind his knees in the first frame, a straight-line slow glide, and an END FRAME
+    # (end_keyframe) that locks where he finishes: seated on the same chair, still in frame.
     keyframe: >-
       {name} wearing the red knitted bobble hat with the white pom-pom and the
-      short mint-green scarf, skiing down a gentle snowy slope from left to
-      right on his small red skis, crouched in a low racing tuck with a red
-      pole tucked under each arm, seen from the side so his face, chest and
-      tummy are visible; right beside his skis, level with him, one small
-      fluffy white snow bunny is hopping along in the same direction, looking
-      up at him; the bunny is NOT yet ahead of him
+      short mint-green scarf, standing on flat packed snow at the bottom of a
+      chairlift on his small red skis, the skis pointing to the right, his
+      body and face turned three-quarters toward the camera so his whole front
+      is visible, holding both red poles together in his left paw and giving
+      the camera a proud little wave with his right paw, a smug show-off grin;
+      just behind him on the left is one single empty chairlift chair: a
+      simple pastel butter-yellow wooden bench seat with a low backrest,
+      hanging from one straight thin metal bar that goes straight up to one
+      thick cable running diagonally from the lower left to the upper right
+      of the frame; the front edge of the seat is level with the backs of his
+      knees and about half a bear-length behind him; the chair has NOT yet
+      touched him and he has NOT noticed it; there is only ONE chair on the
+      cable, no other chairs, no lift towers in view, no other people
+    end_keyframe: >-
+      {name} wearing the red knitted bobble hat with the white pom-pom and the
+      short mint-green scarf, now sitting comfortably on the same single
+      butter-yellow wooden chairlift bench seat, which hangs from the same
+      thin metal bar on the same diagonal cable and has moved a little to the
+      right and risen so the seat is about one bear-height above the snow; his
+      short legs dangle over the front edge of the seat with the red skis
+      still on his feet hanging in the air; one paw holds the metal bar and
+      the other holds both red poles together; his body and face are turned
+      toward the camera, his whole front visible, with a cool, nonchalant
+      half-smile and half-closed eyes, as if he meant to do it all along; the
+      empty snowy loading area is below him; there is only ONE chair on the
+      cable; the bear, the whole chair and the skis are fully inside the frame
     motion: >-
-      {name} skis along in his racing tuck and glances down at the little
-      white bunny beside him with a smug, cocky grin, then tucks even lower
-      to go faster, chin forward. Around the two-second mark the bunny gives
-      him a tiny nod, then shoots ahead in three huge bounding hops, so fast
-      that it kicks a puff of powder snow straight back into the bear's face,
-      and disappears down the slope ahead. For the last two seconds he keeps
-      skiing with a dusting of white snow on his face and hat, his jaw
-      dropped open in disbelief, staring after the bunny.
-    camera: side tracking shot moving with the bear at his speed, eye level, the bear, his skis and the bunny in frame
-    continuity: there is only ONE bunny in the entire scene at all times, no other bunny ever appears, it stays small and white and has no skis; the red bobble hat with the white pom-pom and the mint-green scarf stay on; there is exactly one pair of red skis on his feet and two red poles
-    sfx: a fast swish of skis, wind rushing past, soft quick thumps of bunny hops, a puff of snow, a surprised "pfft!"
+      {name} stands on his skis waving proudly at the camera with a smug grin,
+      not noticing the yellow chair right behind him. Around the
+      one-and-a-half-second mark the chair glides forward and the front edge of
+      the wooden seat bumps softly into the backs of his knees; his knees fold
+      and he plops straight down onto the seat with a little bounce, his eyes
+      popping wide in surprise and his mouth a small round "o". The chair keeps
+      gliding slowly and smoothly to the right along the cable in a straight
+      line and gently rises, lifting him off the snow; his short legs and the
+      red skis kick and wiggle in the air below the seat and he grabs the metal
+      bar with one paw, clutching the poles in the other. For the last two
+      seconds he stops wiggling, straightens up, and turns to the camera with a
+      cool, nonchalant half-smile and half-closed eyes, a little nod as if he
+      meant to do it, his legs and skis dangling calmly. He ends sitting on
+      the seat, about one bear-height above the snow, fully in frame.
+    camera: static wide side shot, eye level, locked off, the bear, the whole chair, the cable and the snow below all in frame with room above and to the right for the chair to rise
+    continuity: there is only ONE chairlift chair in the entire scene at all times, no other chair ever appears on the cable; the chair keeps the same butter-yellow wooden bench shape, hangs from the same single metal bar on the same single cable, never swings wildly, flips or detaches, and only moves slowly to the right and up along the cable; once he sits down he stays seated on the seat and never falls off; exactly one pair of red skis stays on his feet the whole time and dangles below the seat; exactly two red poles stay in his paw; the red bobble hat with the white pom-pom and the mint-green scarf stay on; no other people, no lift operator
+    sfx: a low humming lift cable, a soft wooden "bonk" as the seat hits his knees, a surprised "oof!", red skis clacking together, gentle wind, a creak of the chair rising
 
   - id: s4_cocoa
     duration: 5

@@ -35,6 +35,8 @@ def script(ep_name: str, style_id: str | None = None) -> Path:
     for i, s in enumerate(ep["shots"], 1):
         L += [f"### Shot {i}: {s['beat']} (`{s['id']}`)", "",
               "**Keyframe (image) prompt**", "", "> " + prompts.keyframe_prompt(s, ep, style_id), "",
+              *(["**End frame (image) prompt**", "", "> " + prompts.end_keyframe_prompt(s, ep, style_id), ""]
+                if s.get("end_keyframe") else []),
               "**Animation (video) prompt**", "", "> " + prompts.video_prompt(s, ep, style_id), "",
               f"**Sound effects:** {s['sfx']}", ""]
     L += ["### Negative prompt (all shots)", "", "> " + prompts.negative_prompt(ep, style_id), ""]
@@ -59,7 +61,9 @@ def review_keyframes(ep_name: str) -> Path:
     """Grid: one column per shot, one row per variant (v1, v2, ...). Missing cells are blank."""
     ep = config.episode(ep_name)
     kdir = config.ROOT / pipeline.default_dirs(ep_name)["keyframes"]
-    shots = [s["id"] for s in ep["shots"]]
+    shots = []
+    for s in ep["shots"]:
+        shots += [s["id"]] + ([s["id"] + "_end"] if s.get("end_keyframe") else [])
     nvar = max([int(p.stem.rsplit("_v", 1)[1]) for p in kdir.glob("*_v*.png")] or [0])
     if not nvar:
         raise SystemExit(f"No keyframes in {kdir}")
