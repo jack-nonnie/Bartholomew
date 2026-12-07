@@ -145,6 +145,7 @@ def main():
     s = sub.add_parser("sheet"); s.add_argument("--style", required=True)
     s.add_argument("--image-model", default="nano_banana"); s.add_argument("--views")
     s = sub.add_parser("keyframes"); s.add_argument("episode"); s.add_argument("--style")
+    s.add_argument("--end-only", action="store_true", help="re-roll only end frames, from the existing start frames")
     s.add_argument("--image-model"); s.add_argument("--shots"); s.add_argument("--variants", type=int, default=1)
     s = sub.add_parser("animate"); s.add_argument("episode"); s.add_argument("--keyframes")
     s.add_argument("--video-model"); s.add_argument("--shots"); s.add_argument("--style")
@@ -164,7 +165,7 @@ def main():
         for f in pipeline.sheet(a.style, a.image_model, a.views.split(",") if a.views else None):
             print(f)
     elif a.cmd == "keyframes":
-        for f in pipeline.keyframes(a.episode, a.image_model, a.style, shots, a.variants):
+        for f in pipeline.keyframes(a.episode, a.image_model, a.style, shots, a.variants, a.end_only):
             print(f)
     elif a.cmd == "animate":
         kdir = a.keyframes or pipeline.default_dirs(a.episode)["keyframes"]

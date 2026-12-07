@@ -99,7 +99,7 @@ def sheet(style_id: str, image_model: str, views: list[str] | None = None) -> li
 # ---------- step 2: keyframes ----------
 
 def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None = None,
-              shot_ids: list[str] | None = None, variants: int = 1) -> list[Path]:
+              shot_ids: list[str] | None = None, variants: int = 1, end_only: bool = False) -> list[Path]:
     ep = config.episode(ep_name)
     if not ep.get("approved"):
         raise SystemExit("Episode script not approved yet (set `approved: true` after review).")
@@ -116,15 +116,19 @@ def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None
             continue
         p = prompts.keyframe_prompt(shot, ep, style_id)
         for v in range(variants):
-            prompt = p if v == 0 else p + f" (variation {v + 1})"
-            r = run(m["endpoint"], image_args(image_model, prompt, refs), est_cost=m["est_cost"],
-                    log=log, label=f"keyframe {shot['id']} v{v + 1}")
-            start = download(first_url(r, "images", "image"), out / f"{shot['id']}_v{v + 1}.png")
-            files.append(start)
+            start = out / f"{shot['id']}_v{v + 1}.png"
+            if end_only:  # re-roll only the end frames, from the existing start frames
+                if not shot.get("end_keyframe") or not start.exists():
+                    continue
+            else:
+                prompt = p if v == 0 else p + f" (variation {v + 1})"
+                r = run(m["endpoint"], image_args(image_model, prompt, refs), est_cost=m["est_cost"],
+                        log=log, label=f"keyframe {shot['id']} v{v + 1}")
+                start = download(first_url(r, "images", "image"), start)
+                files.append(start)
             if shot.get("end_keyframe"):
-                # end frame for this variant, built from its own start frame so the scene matches
-                ep_refs = refs[:-len(config.style(style_id).get("style_refs", []))] or refs
-                end_refs = ep_refs + [str(start)] + refs[len(ep_refs):]
+                # end frame for this variant: a direct edit of its own start frame, so the scene matches
+                end_refs = [str(start)] + (config.style(style_id).get("style_refs", []) or refs[-1:])
                 ep_prompt = prompts.end_keyframe_prompt(shot, ep, style_id)
                 r = run(m["endpoint"], image_args(image_model, ep_prompt, end_refs), est_cost=m["est_cost"],
                         log=log, label=f"end keyframe {shot['id']} v{v + 1}")
