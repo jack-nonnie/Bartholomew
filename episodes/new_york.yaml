@@ -1,0 +1,159 @@
+title: New York
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: kling_v4                # LOCKED (standard)
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false
+keyframes_approved: false
+
+# OUTFIT (same in every shot): a small bright-red baseball cap worn forwards, and a small
+# round brown vintage camera hanging on a thin brown strap around his neck, resting on his
+# tummy. No shirt, no jacket, no bag (his curly fur stays visible).
+
+setting: >-
+  a sunny storybook New York City with pastel brownstone buildings, tall rounded
+  pastel skyscrapers, yellow taxis, green street trees, puffy white clouds and a
+  bright blue sky; all signs, shop fronts and vehicles are plain with no readable
+  letters, words, numbers or logos anywhere
+
+shots:
+  - id: s1_arrival
+    duration: 5
+    beat: Arrival
+    keyframe: >-
+      {name} wearing a small bright-red baseball cap worn forwards and a small
+      round brown vintage camera hanging on a thin brown strap around his neck,
+      standing upright on a wide pastel sidewalk in the middle of the city,
+      facing the camera, his whole front visible, a small mint-green suitcase
+      with a handle standing on the sidewalk beside his right foot; behind him
+      tall rounded pastel skyscrapers tower up into a blue sky; he is standing
+      still with a wide-eyed amazed look, head level, and has NOT yet tilted
+      his head back
+    motion: >-
+      {name} stands on the sidewalk with wide amazed eyes. He slowly tips his
+      head back to look up at the towering skyscrapers behind the camera, his
+      mouth opening in a small round "ooh". He keeps leaning further and
+      further back to see the very tops, arching his chubby body backwards,
+      paws held out to the sides for balance. Around the three-second mark he
+      leans too far, loses his balance and plops softly down onto his bottom
+      on the sidewalk, legs sticking out in front of him. For the last second
+      he sits there, looks at the camera and breaks into a big delighted grin,
+      clapping his paws together once.
+    camera: static medium-wide shot, slightly low angle, the bear, the suitcase and the skyscrapers behind him all in frame
+    continuity: the red baseball cap stays on his head facing forwards even when he leans back and sits down; the brown camera on its strap stays around his neck; there is only ONE suitcase, it stays mint-green and stays standing on the sidewalk beside him; his chest and tummy fur stay the same caramel curly fur
+    sfx: busy city ambience, distant car horns, a soft "ooh", a gentle plop onto the sidewalk, a happy little clap
+
+  - id: s2_taxi
+    duration: 4
+    beat: Taxi whoosh
+    # physical gag: the cause (the ONE taxi) is in the keyframe, already approaching
+    keyframe: >-
+      {name} wearing the small bright-red baseball cap and the small brown
+      camera on its strap around his neck, standing at the edge of the
+      sidewalk next to the street, body turned three-quarters toward the
+      camera so his whole front is visible, his right paw raised high in the
+      air to hail a taxi, a hopeful confident grin; one single yellow taxi is
+      on the street further back on the left side of the frame, driving
+      toward him; the taxi has NOT yet reached him; pastel brownstones on the
+      other side of the street
+    motion: >-
+      {name} stands at the curb with his paw raised high, grinning hopefully.
+      Within the first second the one yellow taxi drives quickly past him
+      without stopping, very close, and continues out of the frame on the
+      right. The gust of wind from the taxi spins him around on the spot in
+      one full fast circle like a top, his fur ruffling and his cap staying
+      on. He stops spinning facing the camera, wobbles dizzily with his head
+      making a little circle, then puts his raised paw down and gives the
+      camera a sheepish, unimpressed little shrug.
+    camera: static wide shot, eye level, from the sidewalk, the bear, the curb and the street in frame
+    continuity: there is only ONE taxi in the entire scene at all times, no other car ever appears; the taxi drives past him and leaves the frame, it never hits him; he stays on the sidewalk on his feet the whole time; the red baseball cap stays on his head and the brown camera stays around his neck
+    sfx: city ambience, a car engine zooming past with a whoosh, a gust of wind, a dizzy "whoa", a short car horn honk fading away
+
+  - id: s3_pretzel
+    duration: 5
+    beat: Giant pretzel
+    keyframe: >-
+      {name} wearing the small bright-red baseball cap and the small brown
+      camera on its strap around his neck, standing on the sidewalk next to a
+      little pastel street food cart with a striped umbrella, facing the
+      camera, his whole front visible, holding one giant golden soft pretzel
+      with both paws in front of his chest, the pretzel bigger than his head
+      and sprinkled with white salt; he is looking at the pretzel with wide
+      excited eyes and has NOT yet lifted it or taken a bite
+    motion: >-
+      {name} lifts the giant pretzel up in front of his face with both paws
+      and peeks at the camera through one of its holes, one eye framed by the
+      pretzel, with a cheeky look. Around the two-second mark he lowers it a
+      little and takes a big bite out of the top. The soft dough is so chewy
+      that it stretches out like a long rope between his mouth and the
+      pretzel as he pulls it away with his paws, his eyes going wide. The
+      dough finally snaps and he chews happily with puffed-out cheeks and his
+      eyes closed in bliss.
+    camera: static medium shot, eye level, the bear, the pretzel and part of the food cart in frame
+    continuity: there is only ONE pretzel and it stays golden brown; no mustard or sauce; the red baseball cap stays on and the brown camera stays around his neck; the food cart stays where it is with no vendor visible
+    sfx: city ambience, a soft chewy bite, a stretchy dough sound, a little snap, a happy "mmm"
+
+  - id: s4_pigeon
+    duration: 5
+    beat: Pigeon hat
+    # the pigeon is already in the keyframe, next to him on the bench
+    keyframe: >-
+      {name} wearing the small bright-red baseball cap and the small brown
+      camera on its strap around his neck, sitting on a green wooden park
+      bench in a sunny storybook park with green trees and a winding path,
+      facing the camera, his whole front visible, short legs sticking out
+      over the edge of the seat, holding a few breadcrumbs in his open right
+      paw; one single plump grey pigeon stands on the bench seat right next to
+      him on his left, looking at him; the pigeon is on the bench and has NOT
+      yet flown up
+    motion: >-
+      {name} sits on the bench holding out the breadcrumbs, smiling hopefully
+      at the pigeon beside him. Around the one-second mark the pigeon flaps
+      its wings, hops up and lands right on top of his red cap, and settles
+      down there like a hat, fluffing its feathers. {name} freezes, rolls his
+      eyes slowly upward to look at it and goes cross-eyed trying to see it.
+      For the last second and a half he gives a small resigned shrug, eats a
+      breadcrumb himself, and smiles at the camera with a small soft
+      closed-mouth smile, the pigeon still sitting happily on his cap.
+    camera: static medium shot, eye level, the whole bench, the bear and the pigeon in frame with room above his head
+    continuity: there is only ONE pigeon in the entire scene at all times, no other bird ever appears; once on his cap the pigeon stays there; the red baseball cap stays on his head under the pigeon and the brown camera stays around his neck; he stays seated on the bench
+    sfx: park birdsong, a flutter of wings, soft pigeon coos, a tiny "hmph", rustling leaves
+
+  - id: s5_liberty
+    duration: 6
+    beat: Liberty pose
+    # finale with an end frame that locks the pose and the closed-mouth smile
+    keyframe: >-
+      {name} wearing the small bright-red baseball cap and the small brown
+      camera on its strap around his neck, standing on the deck of a little
+      white ferry boat by a white railing, facing the camera, his whole front
+      visible, holding one ice cream cone with a single round scoop of pink
+      strawberry ice cream in his right paw at chest height; behind him across
+      the sparkling blue water stands the green Statue of Liberty on her
+      island under a blue sky; his arm is down at chest height and he has NOT
+      yet raised the cone
+    end_keyframe: >-
+      {name} in the same place, now raising the ice cream cone straight up
+      high above his head in his right paw like a torch, copying the Statue of
+      Liberty behind him, his left paw holding the small brown camera against
+      his chest, chin up proudly, eyes closed in a little wink, a small soft
+      closed-mouth smile with no teeth; the pink scoop is still on the cone;
+      the red cap is still on his head
+    motion: >-
+      {name} stands on the ferry deck holding his ice cream cone. He glances
+      over his shoulder at the Statue of Liberty, then back at the camera
+      with a cheeky idea in his eyes. Around the two-second mark he raises the
+      ice cream cone slowly and proudly straight up above his head like a
+      torch, puffs out his chest, tucks the camera against his chest with his
+      other paw and lifts his chin, copying the statue's pose exactly, the sea
+      breeze ruffling his fur. He holds the pose, then for the last second
+      gives the camera a slow wink with a small soft closed-mouth smile.
+    camera: static medium shot, eye level, locked off, the bear, the railing and the Statue of Liberty behind him all in frame
+    continuity: there is only ONE ice cream cone with ONE pink scoop and the scoop never falls; only ONE Statue of Liberty, staying on her island in the background; the red baseball cap stays on his head and the brown camera stays around his neck; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: gentle waves, a ferry horn in the distance, seagulls far away, sea breeze, a proud little "hmm!"
+
+music:
+  duration: 25
+  mood: bright jazzy big-city music with a walking upright bass, brushed drums, playful muted trumpet and finger snaps, building to a proud finale
