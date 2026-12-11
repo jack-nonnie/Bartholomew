@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-11
-keyframes_approved: false
+keyframes_approved: true             # picks B,B,A,A,B(+end B) approved 2026-12-11
 
 # OUTFIT (same in every shot): a small bright-red baseball cap worn forwards, and a small
 # round brown vintage camera hanging on a thin brown strap around his neck, resting on his
@@ -20,6 +20,7 @@ setting: >-
 
 shots:
   - id: s1_arrival
+    keyframe_pick: 2
     duration: 5
     beat: Arrival
     keyframe: >-
@@ -46,6 +47,7 @@ shots:
     sfx: busy city ambience, distant car horns, a soft "ooh", a gentle plop onto the sidewalk, a happy little clap
 
   - id: s2_taxi
+    keyframe_pick: 2
     duration: 4
     beat: Taxi whoosh
     # physical gag: the cause (the ONE taxi) is in the keyframe, already approaching
@@ -72,6 +74,7 @@ shots:
     sfx: city ambience, a car engine zooming past with a whoosh, a gust of wind, a dizzy "whoa", a short car horn honk fading away
 
   - id: s3_pigeon
+    keyframe_pick: 1
     duration: 5
     beat: Pigeon hat
     # the pigeon is already in the keyframe, next to him on the bench
@@ -98,6 +101,7 @@ shots:
     sfx: park birdsong, a flutter of wings, soft pigeon coos, a tiny "hmph", rustling leaves
 
   - id: s4_subway_grate
+    keyframe_pick: 1
     duration: 5
     beat: Subway grate puff
     # physical gag: the cause (the grate) is in the keyframe, right in front of his feet
@@ -126,6 +130,7 @@ shots:
     sfx: city ambience, footsteps on metal, a deep rumble of a train underground, a big whoosh of air, a surprised "whoa!", a soft fluffy poof
 
   - id: s5_liberty
+    keyframe_pick: 2
     duration: 6
     beat: Liberty pose
     # finale with an end frame that locks the pose and the closed-mouth smile
