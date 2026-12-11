@@ -71,31 +71,7 @@ shots:
     continuity: there is only ONE taxi in the entire scene at all times, no other car ever appears; the taxi drives past him and leaves the frame, it never hits him; he stays on the sidewalk on his feet the whole time; the red baseball cap stays on his head and the brown camera stays around his neck
     sfx: city ambience, a car engine zooming past with a whoosh, a gust of wind, a dizzy "whoa", a short car horn honk fading away
 
-  - id: s3_pretzel
-    duration: 5
-    beat: Giant pretzel
-    keyframe: >-
-      {name} wearing the small bright-red baseball cap and the small brown
-      camera on its strap around his neck, standing on the sidewalk next to a
-      little pastel street food cart with a striped umbrella, facing the
-      camera, his whole front visible, holding one giant golden soft pretzel
-      with both paws in front of his chest, the pretzel bigger than his head
-      and sprinkled with white salt; he is looking at the pretzel with wide
-      excited eyes and has NOT yet lifted it or taken a bite
-    motion: >-
-      {name} lifts the giant pretzel up in front of his face with both paws
-      and peeks at the camera through one of its holes, one eye framed by the
-      pretzel, with a cheeky look. Around the two-second mark he lowers it a
-      little and takes a big bite out of the top. The soft dough is so chewy
-      that it stretches out like a long rope between his mouth and the
-      pretzel as he pulls it away with his paws, his eyes going wide. The
-      dough finally snaps and he chews happily with puffed-out cheeks and his
-      eyes closed in bliss.
-    camera: static medium shot, eye level, the bear, the pretzel and part of the food cart in frame
-    continuity: there is only ONE pretzel and it stays golden brown; no mustard or sauce; the red baseball cap stays on and the brown camera stays around his neck; the food cart stays where it is with no vendor visible
-    sfx: city ambience, a soft chewy bite, a stretchy dough sound, a little snap, a happy "mmm"
-
-  - id: s4_pigeon
+  - id: s3_pigeon
     duration: 5
     beat: Pigeon hat
     # the pigeon is already in the keyframe, next to him on the bench
@@ -120,6 +96,34 @@ shots:
     camera: static medium shot, eye level, the whole bench, the bear and the pigeon in frame with room above his head
     continuity: there is only ONE pigeon in the entire scene at all times, no other bird ever appears; once on his cap the pigeon stays there; the red baseball cap stays on his head under the pigeon and the brown camera stays around his neck; he stays seated on the bench
     sfx: park birdsong, a flutter of wings, soft pigeon coos, a tiny "hmph", rustling leaves
+
+  - id: s4_subway_grate
+    duration: 5
+    beat: Subway grate puff
+    # physical gag: the cause (the grate) is in the keyframe, right in front of his feet
+    keyframe: >-
+      {name} wearing the small bright-red baseball cap and the small brown
+      camera on its strap around his neck, walking along a pastel city
+      sidewalk toward the camera, his whole front visible, a cheerful
+      carefree look; directly in front of his feet is one flat rectangular
+      dark-grey metal subway grate set into the sidewalk; his feet are still
+      on the plain sidewalk and he has NOT yet stepped onto the grate; his
+      curly caramel fur is its normal size and neat
+    motion: >-
+      {name} strolls forward happily and, within the first second, steps both
+      feet onto the metal grate. A strong warm whoosh of air blows straight up
+      out of the grate from underneath him. All of his curly caramel fur puffs
+      up and out in every direction until he is a giant round fluffy ball
+      about twice his normal size, like a dandelion, with only his tiny black
+      bead eyes, his brown nose and the red cap showing on top, his short arms
+      and feet poking out of the fluff, his eyes wide with surprise. Around
+      the three-second mark the air stops; the fur slowly settles down again,
+      but stays messy and sticking up in silly tufts. For the last second he
+      blinks, looks down at himself, then pats the tufts on his tummy flat
+      with both paws and gives the camera an embarrassed little grin.
+    camera: static medium-wide shot, eye level, the bear, the grate and the sidewalk around it in frame with room around him for the fur to puff out
+    continuity: there is only ONE grate and it stays flat in the sidewalk; the air only blows straight up from the grate, nothing else flies around; only his fur puffs up, his body, eyes and nose stay the same size and shape; the red baseball cap stays on his head and the brown camera stays on its strap around his neck the whole time; his fur stays the same caramel color
+    sfx: city ambience, footsteps on metal, a deep rumble of a train underground, a big whoosh of air, a surprised "whoa!", a soft fluffy poof
 
   - id: s5_liberty
     duration: 6
