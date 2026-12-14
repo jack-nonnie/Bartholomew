@@ -57,6 +57,30 @@ def _ff(args: list[str]) -> None:
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args], check=True)
 
 
+def _ghost_sheet(pairs: list[tuple[str, Path, Path, float | None]], out: Path, size: int = 480) -> Path | None:
+    """Overlay check: each cell is image A and image B blended 50/50. Anything that should stay still
+    (sky, planets, buildings, hills) must look sharp; a doubled outline means it moved or changed size.
+    pairs = (label, file A, file B, seek-from-end for B or None for an image)."""
+    pairs = [p for p in pairs if p[1].exists() and p[2].exists()]
+    if not pairs:
+        return None
+    inputs, f, cells = [], [], []
+    for i, (_, a, b, eof) in enumerate(pairs):
+        inputs += ["-ss", "0.05", "-i", str(a)] if a.suffix == ".mp4" else ["-i", str(a)]
+        inputs += (["-sseof", f"-{eof}", "-i", str(b)] if eof else ["-i", str(b)])
+        for k in (0, 1):
+            f.append(f"[{2 * i + k}:v]scale={size}:{size}:force_original_aspect_ratio=decrease,"
+                     f"pad={size}:{size}:(ow-iw)/2:(oh-ih)/2:white,setsar=1,format=rgb24,trim=end_frame=1[g{i}{k}]")
+        f.append(f"[g{i}0][g{i}1]blend=all_mode=average[gh{i}]")
+        cells.append(f"[gh{i}]")
+    f.append("".join(cells) + (f"hstack=inputs={len(cells)}" if len(cells) > 1 else "null"))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    _ff([*inputs, "-frames:v", "1", "-filter_complex", ";".join(f), str(out)])
+    print(f"Ghost check {out.name}: " + ", ".join(p[0] for p in pairs)
+          + " -- the background must be SHARP (no doubled edges on planets, sky, buildings, hills)")
+    return out
+
+
 def review_keyframes(ep_name: str) -> Path:
     """Grid: one column per shot, one row per variant (v1, v2, ...). Missing cells are blank."""
     ep = config.episode(ep_name)
@@ -90,6 +114,11 @@ def review_keyframes(ep_name: str) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
     _ff([*inputs, "-frames:v", "1", "-filter_complex", ";".join(f), str(out)])
     print(f"Columns = shots {shots}; rows = variants v1..v{nvar}")
+    # end frames must line up with their start frame, or the video morphs the background between them
+    # (Moon Day s5: the end frame's Earth was slightly smaller, so the Earth shrank during the clip)
+    ends = [(f"{s['id']} v{v}", kdir / f"{s['id']}_v{v}.png", kdir / f"{s['id']}_end_v{v}.png", None)
+            for s in ep["shots"] if s.get("end_keyframe") for v in range(1, nvar + 1)]
+    _ghost_sheet(ends, out.parent / "end_frames_ghost.png")
     return out
 
 
@@ -120,6 +149,8 @@ def review_clips(ep_name: str, fracs=(0.06, 0.3, 0.54, 0.78, 0.97)) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
     _ff([*inputs, "-frames:v", "1", "-filter_complex", ";".join(f), str(out)])
     print("Rows = " + ", ".join(c.stem for c in clips) + f"; columns = {[int(x * 100) for x in fracs]}% through each clip")
+    # first frame vs last frame of every clip: catches backgrounds that grow, shrink or slide (unintended side effects)
+    _ghost_sheet([(c.stem, c, c, 0.1) for c in clips], out.parent / "clips_ghost.png", size=360)
     return out
 
 

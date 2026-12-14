@@ -24,9 +24,10 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **User notes:** (1) the Earth size change in s5 (fixed with a re-roll); (2) **HappyWan adds its own background music under the sound effects, which isn't wanted since music is added in `finish`.** Fixed for the future: the video prompt now asks for sound effects only with no music (built in). s1–s4 were kept with their baked-in music, turned down 5 dB via the new per-shot `sfx_trim_db`.
 
-**User verdict:** kept all clips after the rough cut ("Keep and finish"). Retro question asked; record the answer here.
+**User verdict:** "Looks good", but **the Earth still changes size in s5 even after the redo**. Asked that unintended side effects like that never happen again. Cause found: the end frame's Earth was slightly smaller than the start frame's, so the clip morphed it. Built in: background-lock wording in the end-frame and video prompts, plus ghost-overlay checks (`end_frames_ghost.png`, `clips_ghost.png`) in the review steps. The final video was kept as is.
 
 **Do differently next time**
+- Check the end-frame ghost overlay before Gate 2; a doubled background edge = re-roll the end frame.
 - Keep big background objects (planets, buildings) still; put the motion on the bear.
 - The style added unrequested floating soap bubbles in every frame. Say "no bubbles" in the setting if they're unwanted.
 - Interactions between two characters (the high-five) don't reliably land with HappyWan; use an end frame if the contact is the point.

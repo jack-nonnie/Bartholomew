@@ -51,6 +51,7 @@ python -m studio.cli review keyframes <ep>            # output/<ep>/review/keyfr
   - props present;
   - the storybook world style;
   - nothing floating or merged.
+- **End frames: Read `output/<ep>/review/end_frames_ghost.png`** (start and end laid on top of each other). The background must be sharp. A doubled edge on a planet, building or hill means the end frame moved or resized it, and the video WILL morph it (Moon Day s5). Re-roll that end frame (`--end-only --shots <id>`) before showing it.
 - Re-roll a clearly broken shot (`--shots <id> --variants 3` adds a v3) **before** showing it. Fix the prompt wording if the same mistake repeats.
 - Send the grid and say "columns = shots, rows = A/B", with a recommendation per shot.
 - After the user picks: set `keyframe_pick: N` per shot and `keyframes_approved: true`, then commit and push.
@@ -64,7 +65,8 @@ python -m studio.cli animate <ep>                     # run_in_background: true 
   - outfits and props stay on and keep their colors;
   - eyes stay small black beads (no googly eyes);
   - the bear doesn't morph;
-  - the action matches the script.
+  - the action matches the script;
+  - **no unintended side effects: Read `output/<ep>/review/clips_ghost.png`** (first + last frame overlaid). Everything the motion doesn't mention must stay put: a doubled edge on the sky, planets, buildings or scenery means something grew, shrank or slid. List it as a defect.
 - **The user notices small glitches** (Beach Day: sand appearing, a dripping hat, a second crab). Treat ANY continuity glitch as a defect, list each one to the user, and offer the re-roll **before** running `finish`. Don't call glitches "not worth re-rolling" on their behalf.
 - Re-roll at most **one** bad shot without asking:
   1. Strengthen its `continuity:` or `motion:` text.

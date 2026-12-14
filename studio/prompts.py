@@ -38,7 +38,10 @@ def end_keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> st
     char = config.character()
     return ("Edit the FIRST image. Keep everything else exactly identical: the background, buildings, trees, "
             "sky, props, camera angle, framing, lighting and art style, and the bear's exact look (curly caramel "
-            "fur, tiny black bead eyes, brown suede nose) and outfit. Change only this: "
+            "fur, tiny black bead eyes, brown suede nose) and outfit. Every background object (planets, moon, "
+            "sun, clouds, buildings, hills, props) keeps EXACTLY the same size, shape and position as in the "
+            "FIRST image, so the two images line up perfectly when laid on top of each other; do not zoom, "
+            "crop, shift or reframe. Change only this: "
             f"{_fill(shot['end_keyframe'], char)}. The SECOND image only shows how the bear's fur is rendered.")
 
 
@@ -56,6 +59,9 @@ def video_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
         f"are the same curly caramel fur as the rest of him, with no white or lighter patches; his eyes always "
         f"stay tiny glossy black beads, with no white eye whites and no cartoon eyes. "
         f"No extra characters, animals or copies of props appear that are not in the first frame. "
+        f"Only what the motion describes changes: the background (sky, planets, moon, sun, clouds, buildings, "
+        f"hills, scenery) stays completely fixed, with every object keeping exactly the same size, shape and "
+        f"position, and the camera never zooms, unless the camera direction above asks for a camera move. "
         f"Sound: sound effects and natural ambience only: {shot.get('sfx', '')}. NO music at all: no background "
         f"score, no melody, no instruments, no singing (music is added separately in the edit). "
         f"No voice, no speech, no giggling or laughing sounds (at most one brief soft chuckle). "
