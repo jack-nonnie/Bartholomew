@@ -10,7 +10,8 @@ keyframes_approved: false            # GATE 2
 
 # STORY: Bartholomew decorates his cosy cottage for Christmas.
 # Opens the box of decorations -> gets tangled in a string of fairy lights (they blink on) ->
-# a springy branch boops a bauble onto his nose -> wobbly tiptoe on a stool to place the star ->
+# a tinsel strand pops free and lands on his head as a silver wig (glamour pose) ->
+# wobbly tiptoe on a stool to place the star ->
 # finale: claps, the tree lights glow on, wink.
 # OUTFIT (every shot): a red Santa hat with a white fluffy trim and a white pompom, and a
 # green knitted scarf. THE TREE: one small fir tree in a red pot, about one and a half times
@@ -72,31 +73,32 @@ shots:
     continuity: only ONE string of fairy lights; the bulbs are small and round and only glow, they never float away; only ONE box, which stays on the floor; the red Santa hat with white pompom and the green scarf stay on; he stays on his feet; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
     sfx: soft padding footsteps on the rug, the rustle and clink of the light string, a gentle electric hum as the bulbs switch on, a surprised little "oh!"
 
-  - id: s3_bauble_boop
+  - id: s3_tinsel_wig
     duration: 5
-    beat: Bauble boop
-    # cause in frame: his paw already bending the branch down with the bauble on it
+    beat: Tinsel wig
+    # cause in frame: the tinsel strand already in his paws, its other end caught in the box
     keyframe: >-
       {name} wearing the red Santa hat with a white fluffy trim and a white pompom and
-      the green knitted scarf, standing beside the small green fir tree in its red pot
-      by the window, his side to the tree and his face and front turned toward the
-      camera, visible from the knees up; with his paw nearest the tree he is pulling
-      one springy branch down to his shoulder height, and one shiny round red bauble
-      hangs from the tip of that branch; the branch is bent DOWN and has NOT yet been
-      let go; a focused, pleased look; the tree has a few strands of plain unlit
-      lights but no other baubles yet
+      the green knitted scarf, standing on the rug beside the open cardboard box,
+      facing the camera, visible from the knees up; he grips the end of one long
+      shiny silver tinsel strand in both paws at tummy height, the rest of the
+      strand stretched tight and still caught inside the box; he leans back a little,
+      tugging, with a determined look; the tinsel is NOT yet on his head and his face
+      is fully visible; behind him, the small fir tree in its red pot stands by the
+      window
     motion: >-
-      The window and the room behind stay perfectly still. Within the first second
-      {name} lets go of the branch. The branch springs back up like a diving board,
-      the red bauble swings up and around on its hook and comes swinging back down,
-      gently booping him right on his brown suede nose with a soft "tink". He leans
-      back in surprise, blinks, and rubs his nose with one paw. For the last two
-      seconds the bauble settles, swinging gently on the branch, and he points at it
-      and wags a paw at it with a playful scolding look, ending with a small amused
-      closed-mouth smile at the camera.
-    camera: static medium shot, eye level, his whole upper body, the branch and the bauble in frame
-    continuity: only ONE red bauble, which stays hanging on the same branch the whole time and never falls off or breaks; only ONE tree, which stays in its pot and never tips; the red Santa hat with white pompom and the green scarf stay on; no people appear; eyes stay tiny black beads, no teeth show
-    sfx: a springy branch swish, a soft glassy "tink" on his nose, pine needles rustling, a surprised little "hm!"
+      The window, the tree and the room stay perfectly still, like a painted
+      backdrop. Within the first second {name} gives one big tug and the tinsel
+      strand pops free from the box. It springs up into the air and flops down
+      right over the top of his head, draping over his Santa hat and hanging down
+      over his face and shoulders like a long shaggy shiny silver wig. Around the
+      two-second mark he blinks through the silver strands, then sweeps the front
+      strands aside off his face with one paw. For the last two seconds he puts
+      his other paw on his hip, gives a slow sassy head toss so the silver "hair"
+      swishes, and strikes a glamorous pose with a proud closed-mouth smile.
+    camera: static medium shot, eye level, locked off, his whole upper body, the box and the space above his head in frame
+    continuity: only ONE tinsel strand, silver only, which ends up draped over his head and stays there; the red Santa hat with white pompom stays on his head under the tinsel and the green scarf stays on; only ONE box, which stays on the floor; only ONE tree, which never moves; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a cardboard rustle, a springy "fwip" as the tinsel pops free, a soft shimmery rustle as it lands, a swishy tinsel toss
 
   - id: s4_star
     duration: 5
