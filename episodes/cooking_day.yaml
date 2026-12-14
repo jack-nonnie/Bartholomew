@@ -1,0 +1,149 @@
+title: Cooking Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: kling_v4                # LOCKED (standard)
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY: Bartholomew makes a pizza. Ready -> dough toss flop -> too-hot sauce -> flour blow-back -> cheesy finale.
+# OUTFIT (same in every shot): a small puffy white chef's hat, and a plain soft-pink apron tied
+# around his tummy (no pockets, no text). Flour dusting appears in s4 and carries into s5.
+
+setting: >-
+  a cozy sunny storybook kitchen with mint-green cabinets, a round window full of
+  sunlight, shiny copper pots hanging on the wall, little pots of green herbs on the
+  windowsill and a wide cream-colored wooden counter; all jars, bags and boxes are
+  plain with no readable letters, words, numbers or logos anywhere
+
+shots:
+  - id: s1_chef_ready
+    duration: 4
+    beat: Chef ready
+    keyframe: >-
+      {name} wearing a small puffy white chef's hat and a plain soft-pink apron
+      tied around his tummy, standing behind the wide cream wooden kitchen
+      counter, facing the camera, the counter top at the height of his tummy so
+      his face, arms, chest and apron are all visible; one wooden spoon lies
+      flat on the counter in front of him; a big empty cream mixing bowl sits on
+      the counter beside it; his paws rest on the counter edge, an eager excited
+      look; he has NOT yet picked up the spoon
+    motion: >-
+      Within the first second {name} grabs the wooden spoon off the counter with
+      his right paw. He twirls it once in a quick circle like a little baton,
+      then points it straight at the camera like a sword and gives a short
+      confident nod. For the last second he tugs the brim of his chef's hat
+      straight with his other paw and grins at the camera with a small
+      closed-mouth smile, ready to cook.
+    camera: static medium shot, eye level, the bear, the counter and the kitchen behind him in frame
+    continuity: there is only ONE wooden spoon in the entire scene at all times; the white chef's hat stays on his head and the soft-pink apron stays tied on; he stays at the same height behind the counter the whole time, never rises or jumps; no teeth ever show; eyes stay tiny black beads
+    sfx: cozy kitchen ambience, a wooden spoon whooshing through the air, a confident little "hm!", a soft tap
+
+  - id: s2_dough_toss
+    duration: 6
+    beat: Dough flop
+    # physical gag: the dough is already in his paws above his head
+    keyframe: >-
+      {name} wearing the small puffy white chef's hat and the plain soft-pink
+      apron, standing behind the cream wooden kitchen counter, facing the
+      camera, his whole front visible, holding one round flat disc of pale
+      pizza dough up above his head with both paws like a chef about to toss
+      it, a proud show-off grin; a sprinkle of flour on the counter; the dough
+      is still in his paws and has NOT yet been thrown
+    motion: >-
+      Within the first second {name} tosses the round dough straight up into
+      the air above his head, where it spins flat like a frisbee. He looks up
+      at it proudly with his paws ready to catch. Around the two-second mark the
+      dough comes down, misses his paws and flops right down over his head,
+      draping over his chef's hat and his whole face like a floppy blanket, the
+      edges hanging down around his head. He freezes for a moment, arms out.
+      For the last two seconds he lifts the front edge of the dough with both
+      paws and peeks out from underneath at the camera with a sheepish
+      closed-mouth grin.
+    camera: static medium shot, eye level, the bear and the counter in frame with plenty of room above his head for the toss
+    continuity: there is only ONE piece of dough in the entire scene at all times; the dough never leaves the frame; the white chef's hat stays on his head under the dough; the soft-pink apron stays tied on; he stays at the same height behind the counter the whole time, never rises or jumps; eyes stay tiny black beads
+    sfx: kitchen ambience, a soft whoosh as the dough spins, a floppy splat, a muffled "mmf", a sheepish little hum
+
+  - id: s3_hot_sauce
+    duration: 5
+    beat: Too hot
+    # the glass of milk is already on the counter for the payoff
+    keyframe: >-
+      {name} wearing the small puffy white chef's hat and the plain soft-pink
+      apron, standing behind a little pastel stove top on the counter, facing
+      the camera, his whole front visible, one small copper pot of red tomato
+      sauce gently steaming on the stove in front of him; he holds a wooden
+      spoon with a little red sauce on it up near his mouth, blowing on it with
+      pursed lips; one tall glass of white milk stands on the counter beside
+      the pot; he has NOT yet tasted the sauce
+    motion: >-
+      Within the first second {name} sips the sauce off the wooden spoon. His
+      tiny eyes pop wide open: it is too hot! He drops the spoon back into the
+      pot and fans his mouth very fast with his free paw, stamping his feet on
+      the spot and wobbling side to side. Around the three-second mark he grabs
+      the glass of milk with both paws and gulps it down. For the last second
+      he lowers the glass with a little white milk moustache on his fur and
+      lets out a big relieved sigh, eyes half closed.
+    camera: static medium shot, eye level, the bear, the pot and the glass of milk all in frame
+    continuity: there is only ONE pot, ONE wooden spoon and ONE glass of milk in the entire scene at all times; the sauce stays in the pot; the white chef's hat stays on his head and the soft-pink apron stays tied on; his fur stays caramel, his face never turns red; he stays at the same height behind the counter the whole time, never rises or jumps; eyes stay tiny black beads, no teeth show
+    sfx: a gentle bubbling pot, a little slurp, a surprised "hoo hoo hoo!", fast fanning, gulping, a big relieved "ahhh"
+
+  - id: s4_flour_blow
+    duration: 5
+    beat: Flour poof
+    # physical gag: the flour pile is right under his nose in the first frame
+    keyframe: >-
+      {name} wearing the small puffy white chef's hat and the plain soft-pink
+      apron, leaning forward over the cream wooden kitchen counter, facing the
+      camera, his face, chest and apron visible; one small neat pile of white
+      flour sits on a wooden board on the counter directly in front of his
+      face; his cheeks are puffed up full of air, about to blow; his face and
+      fur are clean caramel and the flour pile has NOT yet been disturbed
+    motion: >-
+      Within the first second {name} blows hard on the flour pile. The flour
+      bursts up into a big soft white cloud that blows straight back into his
+      face. Around the two-second mark the cloud clears: his whole face, the
+      front of his chef's hat and his apron are dusted white with flour, only
+      his tiny black bead eyes and his brown nose showing, blinking twice. He
+      does one tiny sneeze that puffs off a little more flour, then stares at
+      the camera with a flat, unimpressed deadpan look for the last second.
+    camera: static medium close-up, eye level, his face, the board and the flour pile in frame
+    continuity: there is only ONE flour pile; once his face is dusted with flour it stays dusted; only flour dust lands on him, nothing else flies around; the white chef's hat stays on his head and the soft-pink apron stays tied on; he stays at the same height behind the counter the whole time, never rises or jumps; eyes stay tiny black beads
+    sfx: a big puff of air, a soft floury poof, a tiny squeaky sneeze, quiet kitchen ambience
+
+  - id: s5_pizza_finale
+    duration: 6
+    beat: Cheesy finale
+    # finale with an end frame that locks the bite, the wink and the closed-mouth smile
+    keyframe: >-
+      {name} wearing the small puffy white chef's hat and the plain soft-pink
+      apron, with a light dusting of white flour still on his face and apron,
+      standing behind the cream wooden kitchen counter, facing the camera, his
+      whole front visible; on the counter in front of him one round finished
+      pizza with red tomato sauce, melted cheese and green basil leaves on a
+      round wooden board, already cut into slices; his paws are resting on the
+      counter edge, a proud happy look; he has NOT yet picked up a slice
+    end_keyframe: >-
+      {name} in the same place, now holding one pizza slice up near his mouth in
+      his right paw with one bite missing from its tip, a long string of melted
+      cheese still stretching down from the slice to the pizza, his cheeks
+      puffed round and full as he chews, eyes closed in a little wink, a small
+      soft closed-mouth smile with no teeth; flour still dusted on his face; the
+      chef's hat still on his head
+    motion: >-
+      Within the first second {name} picks up one pizza slice and lifts it up.
+      A long string of melted cheese stretches from the slice down to the
+      pizza, getting longer and longer as he lifts it higher, and he looks at it
+      with delighted wide eyes. Around the three-second mark he takes a big
+      bite off the tip of the slice and chews with round puffed cheeks, closing
+      his eyes in bliss. For the last second he gives the camera a slow wink
+      with a small soft closed-mouth smile.
+    camera: static medium shot, eye level, locked off, the bear, the counter and the whole pizza in frame
+    continuity: there is only ONE pizza and he holds only ONE slice; the cheese string stays attached; the light flour dusting stays on his face and apron; the white chef's hat stays on his head and the soft-pink apron stays tied on; he stays at the same height behind the counter the whole time, never rises or jumps; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: cozy kitchen ambience, a soft cheesy stretch, a happy "mmm!", contented chewing
+
+music:
+  duration: 26
+  mood: cheerful Italian-style kitchen music with mandolin, accordion, pizzicato strings and light tambourine, playful and bouncy, building to a happy finale
