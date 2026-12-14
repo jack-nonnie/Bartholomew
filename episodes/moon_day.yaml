@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-14
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks A,B,A,A,A(+end A) approved 2026-12-14
 
 # STORY: Bartholomew goes to the moon. First footprint -> giant floaty moon bounce ->
 # meets a tiny alien -> makes a moon-dust angel -> waves goodbye with the Earth behind him.
@@ -23,6 +23,7 @@ setting: >-
 
 shots:
   - id: s1_footprint
+    keyframe_pick: 1
     duration: 5
     beat: First footprint
     keyframe: >-
@@ -47,6 +48,7 @@ shots:
     sfx: quiet airy space ambience with soft twinkling, a soft "pff" as his foot sinks into the dust, an amazed little "ooh" muffled by the helmet
 
   - id: s2_moon_bounce
+    keyframe_pick: 2
     duration: 5
     beat: Moon bounce
     keyframe: >-
@@ -59,7 +61,7 @@ shots:
       excited look; both feet are still flat on the ground and he has NOT yet
       jumped
     motion: >-
-      Within the first second {name} springs straight up with a big high jump,
+      Within the first second {name} bends his knees into a quick crouch and springs straight up with a big high jump,
       both feet leaving the ground. Because the moon has low gravity he keeps
       floating up and up, very slowly, until he is high in the top half of the
       frame, his legs paddling in the air and his arms spread wide, his mouth a
@@ -68,10 +70,11 @@ shots:
       softly on both feet with a little slow puff of moon dust. For the last
       second he throws both arms up in a happy cheer with a closed-mouth grin.
     camera: static wide shot, eye level, locked off, wide enough that his whole body stays in frame at the top of the jump
-    continuity: he stays facing the camera the whole time; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; the rocket stays still in the background; no people appear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads, no teeth show
+    continuity: he stays facing the camera the whole time; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; the rocket stays still in the background; no people appear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no extra bubbles appear; eyes stay tiny black beads, no teeth show
     sfx: a springy boing, a slow airy whoosh as he floats, a soft dusty thump on landing, a happy muffled "wheee"-like hum with no words
 
   - id: s3_alien
+    keyframe_pick: 1
     duration: 5
     beat: Tiny alien
     # the alien is already peeking out in the first frame
@@ -99,6 +102,7 @@ shots:
     sfx: a soft "bloop" as the alien pops up, a startled little gasp from the bear, a cute high warbly alien chirp with no words, a soft pat for the high-five
 
   - id: s4_dust_angel
+    keyframe_pick: 1
     duration: 5
     beat: Moon-dust angel
     # top-down: he lies on his back, so his front is visible
@@ -123,6 +127,7 @@ shots:
     sfx: soft rhythmic swishes in powdery dust, gentle twinkling sparkles, a contented muffled "mmm"
 
   - id: s5_finale
+    keyframe_pick: 1
     duration: 6
     beat: Goodnight Earth
     # finale: the end frame locks the wave, the wink and the closed-mouth smile
