@@ -1,0 +1,159 @@
+title: Wizard School
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: happywan_prime          # series default since 2026-12-14
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY: Bartholomew goes to a magic castle school (the user asked for "Hogwarts"; kept as an
+# original storybook wizard school, no film characters, crests or logos).
+# Arrives at the castle -> levitation spell lifts his own hat instead of the feather ->
+# potion poof frizzes his head fur -> wobbly broomstick ride -> sparkle spell finale in the
+# candle-lit great hall.
+# OUTFIT (every shot): a plain navy-blue wizard robe (no badges, no crests, no letters) and a
+# tall pointy navy-blue wizard hat with a slightly bent tip. PROP: one small plain wooden wand.
+
+setting: >-
+  a storybook magic castle school: a grand pastel castle of soft cream stone with
+  many tall pointy towers and slate-blue roofs on a green hill above a calm lake,
+  arched stone courtyards, glowing warm windows, and a soft dusky lilac-and-peach
+  sky; no people in the scene; no bubbles; no readable letters, words, numbers,
+  crests, banners or logos anywhere
+
+shots:
+  - id: s1_arrival
+    duration: 5
+    beat: Arrival
+    keyframe: >-
+      {name} wearing a plain navy-blue wizard robe and a tall pointy navy-blue
+      wizard hat with a slightly bent tip, holding one small plain wooden wand
+      in his right paw, standing on a cobblestone path in the lower part of
+      the frame, facing the camera, his whole body visible from head to feet;
+      behind him, far away up on the hill, the grand pastel castle with its
+      tall pointy towers fills the background; he is looking at the camera
+      with a curious, slightly nervous little smile and has NOT yet turned
+      around to see the castle
+    motion: >-
+      The castle behind him stays perfectly still for the whole shot, exactly
+      the same size, shape and position as in the first frame, like a painted
+      backdrop. Within the first second {name} turns his head and shoulders to
+      look back over his shoulder at the castle. Around the two-second mark he
+      turns back to face the camera with a big amazed gasp, his eyes wide and
+      his mouth a small round "o", pressing his free paw to his cheek. For the
+      last two seconds he does two excited little bounces on the spot, both
+      feet leaving the ground, and finishes with a happy closed-mouth grin.
+    camera: static full shot, eye level, locked off, his whole body and the castle in frame
+    continuity: there is only ONE castle and it never moves, grows or changes; the navy robe and the pointy navy hat stay on the whole time; only ONE wand, held in his right paw the whole time; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: gentle outdoor breeze, distant birds, soft cobblestone taps as he bounces, an amazed little gasp
+
+  - id: s2_hat_spell
+    duration: 5
+    beat: Wrong spell
+    # cause in frame: the wand pointed at the feather, the hat on his head
+    keyframe: >-
+      {name} wearing the plain navy-blue wizard robe and the tall pointy
+      navy-blue wizard hat with a slightly bent tip, standing behind a small
+      wooden school desk in a cosy arched stone classroom with warm sunlight,
+      facing the camera, visible from the knees up; one single long white
+      feather lies flat on the desk in front of him; he holds one small plain
+      wooden wand in his right paw, pointing it at the feather, with a
+      concentrating look, his tongue NOT out; the hat is firmly on his head
+      and nothing is floating yet
+    motion: >-
+      Within the first second {name} gives the wand a careful little swish at
+      the feather. The feather stays lying flat on the desk and does not move
+      at all. Instead, his pointy wizard hat slowly lifts straight up off his
+      head and floats in the air about a hand's width above his ears, gently
+      bobbing. Around the two-second mark he notices, looks up at the floating
+      hat with wide surprised eyes and reaches up with his free paw, but the
+      hat drifts just out of reach. Around the four-second mark the hat drops
+      gently back down onto his head, slightly crooked, and he looks at the
+      camera with a sheepish closed-mouth grin.
+    camera: static medium shot, eye level, his whole upper body, the desk, the feather and the space above his head in frame
+    continuity: only ONE feather, which stays lying on the desk the whole time; only ONE hat, the same tall pointy navy hat, which ends back on his head; only ONE wand, held in his right paw; the navy robe stays on; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a soft magic swish, a gentle airy floating hum, a soft "fwump" as the hat lands, a surprised little "hm?"
+
+  - id: s3_potion_poof
+    duration: 5
+    beat: Potion poof
+    keyframe: >-
+      {name} wearing the plain navy-blue wizard robe and the tall pointy
+      navy-blue wizard hat with a slightly bent tip, standing behind one small
+      round black cauldron on a low stone stand in a cosy stone potions room
+      with shelves of round glass jars, facing the camera, visible from the
+      knees up; a pale pink potion bubbles gently inside the cauldron; he holds
+      one long wooden stirring spoon in the cauldron with both paws, leaning in
+      to sniff with a curious look; his fur is neat and smooth and NO smoke
+      has appeared yet
+    motion: >-
+      For the first second {name} stirs the pink potion in two slow circles.
+      Then the potion goes POOF: one round puff of soft pink smoke bursts up
+      out of the cauldron straight into his face and he leans back with his
+      eyes squeezed shut. Around the two-second mark the smoke clears away and
+      the fur on his face and head is all frizzed out into a big round puffy
+      fluffball, his hat now sitting tilted on top. He blinks at the camera in
+      surprise, pats the frizzy fur with one paw, and gives a small shrug with
+      a sheepish closed-mouth smile.
+    camera: static medium shot, eye level, his whole upper body, the hat and the cauldron in frame
+    continuity: only ONE cauldron and ONE spoon; the smoke is pink and only one puff; only the fur on his face and head frizzes, his body fur stays the same caramel color and the frizz stays caramel, no color change; the navy robe and the pointy hat stay on; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: soft bubbling, a wooden spoon scraping, a big soft "poof", a little surprised cough
+
+  - id: s4_broomstick
+    duration: 5
+    beat: Broomstick
+    # he's already sitting on the hovering broom, front visible
+    keyframe: >-
+      {name} wearing the plain navy-blue wizard robe and the tall pointy
+      navy-blue wizard hat with a slightly bent tip, sitting astride one
+      wooden broomstick that hovers a little above a green lawn in front of
+      the castle, facing the camera at a slight three-quarter angle so his
+      face and front are visible, his whole body and the whole broom visible,
+      gripping the broom handle tightly with both paws, his feet dangling just
+      above the grass; a nervous excited look; the broom is level and steady
+      and has NOT yet started moving
+    motion: >-
+      Within the first second the broom starts bucking gently up and down
+      like a rocking pony, lifting him up to about his own height above the
+      grass and dipping back down, twice. {name} clings on with both paws,
+      his eyes wide and his ears bouncing. Around the three-second mark the
+      broom settles into a smooth steady hover, still facing the camera. He
+      lets go with one paw, waves proudly at the camera and gives a big happy
+      closed-mouth grin.
+    camera: static wide shot, eye level, locked off, wide enough that his whole body and the whole broom stay in frame at the top of each bounce
+    continuity: only ONE broom, the same wooden broom the whole time, and he stays sitting on it; he keeps facing the camera; the castle in the background stays perfectly still and never moves or changes size; the navy robe and the pointy hat stay on; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a soft whooshing breeze with each dip, a twiggy rustle from the broom bristles, a happy little "whee" hum with no words
+
+  - id: s5_finale
+    duration: 6
+    beat: Little wizard
+    # finale: the end frame locks the wink and closed-mouth smile
+    keyframe: >-
+      {name} wearing the plain navy-blue wizard robe and the tall pointy
+      navy-blue wizard hat with a slightly bent tip, standing in the middle of
+      a grand candle-lit great hall with tall arched windows and many small
+      warm candles floating in the air high above him, facing the camera, his
+      whole body visible from head to feet; he holds one small plain wooden
+      wand in his right paw down by his side; a proud happy look; NO sparkles
+      yet
+    end_keyframe: >-
+      {name} in the same place, the hall and the floating candles unchanged, now holding the wand
+      raised high above his head with a small burst of golden sparkles at its tip, one eye closed in a
+      wink, a small soft closed-mouth smile with no teeth
+    motion: >-
+      The hall and the floating candles stay perfectly still for the whole
+      shot, exactly the same size and position as in the first frame, like a
+      painted backdrop. Within the first two seconds {name} raises the wand
+      slowly high above his head. Around the three-second mark a small burst
+      of glittering golden sparkles pops from the wand tip and drifts gently
+      down around him. For the last second he looks at the camera and gives a
+      slow wink with a small soft closed-mouth smile.
+    camera: static full shot, eye level, locked off, his whole body and the floating candles in frame
+    continuity: only ONE wand, held in his right paw; the floating candles stay where they are and never move, multiply or fall; the sparkles are only golden and only come from the wand tip; he stays standing in the same spot and never jumps; the navy robe and the pointy hat stay on; no people appear; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: a quiet echoing hall ambience, soft candle flicker, a bright soft sparkle sound as the sparkles burst
+
+music:
+  duration: 26
+  mood: whimsical magical-school orchestral music with celesta, pizzicato strings, woodwinds and soft harp, mysterious and playful, building to a warm sparkling finale
