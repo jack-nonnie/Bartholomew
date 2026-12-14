@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-14
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks B,A,B,A,B(+end B) approved 2026-12-14
 
 # STORY: Bartholomew goes to a magic castle school (the user asked for "Hogwarts"; kept as an
 # original storybook wizard school, no film characters, crests or logos).
@@ -25,6 +25,7 @@ setting: >-
 
 shots:
   - id: s1_arrival
+    keyframe_pick: 2
     duration: 5
     beat: Arrival
     keyframe: >-
@@ -50,6 +51,7 @@ shots:
     sfx: gentle outdoor breeze, distant birds, soft cobblestone taps as he bounces, an amazed little gasp
 
   - id: s2_hat_spell
+    keyframe_pick: 1
     duration: 5
     beat: Wrong spell
     # cause in frame: the wand pointed at the feather, the hat on his head
@@ -77,6 +79,7 @@ shots:
     sfx: a soft magic swish, a gentle airy floating hum, a soft "fwump" as the hat lands, a surprised little "hm?"
 
   - id: s3_potion_poof
+    keyframe_pick: 2
     duration: 5
     beat: Potion poof
     keyframe: >-
@@ -102,6 +105,7 @@ shots:
     sfx: soft bubbling, a wooden spoon scraping, a big soft "poof", a little surprised cough
 
   - id: s4_broomstick
+    keyframe_pick: 1
     duration: 5
     beat: Broomstick
     # he's already sitting on the hovering broom, front visible
@@ -127,6 +131,7 @@ shots:
     sfx: a soft whooshing breeze with each dip, a twiggy rustle from the broom bristles, a happy little "whee" hum with no words
 
   - id: s5_finale
+    keyframe_pick: 2
     duration: 6
     beat: Little wizard
     # finale: the end frame locks the wink and closed-mouth smile
