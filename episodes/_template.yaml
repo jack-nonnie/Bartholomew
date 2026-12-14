@@ -66,4 +66,5 @@ shots:
 
 music:
   duration: 25                       # seconds; ~ total shot length.
+  # volume: 0.5                      # optional; music level under the sound effects (default 0.5; was 0.35 before Wizard School)
   # mood: EDIT optional; overrides the personality's music_mood (e.g. upbeat workout-montage music)

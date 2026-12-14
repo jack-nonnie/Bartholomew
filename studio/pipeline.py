@@ -289,7 +289,10 @@ def edit(ep_name: str, clips: list[Path], music_file: Path | None, xfade: float 
     if music_file:
         inputs += ["-i", str(music_file)]
         mi = len(clips)
-        filters.append(f"[{mi}:a]aresample=48000,volume=0.35,atrim=0:{total:.3f},"
+        # music level under the SFX: 0.5 (about -6 dB) since Wizard School, when the user asked for slightly
+        # louder music than the old 0.35; an episode can override it with `music: volume:`
+        mvol = float((config.episode(ep_name).get("music") or {}).get("volume", 0.5))
+        filters.append(f"[{mi}:a]aresample=48000,volume={mvol},atrim=0:{total:.3f},"
                        f"afade=t=out:st={max(total - 1.5, 0):.3f}:d=1.5[mus]")
         filters.append(f"[{a}][mus]amix=inputs=2:duration=first:normalize=0[amixed]")
         a = "amixed"

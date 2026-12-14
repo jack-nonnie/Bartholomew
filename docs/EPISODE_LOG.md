@@ -4,6 +4,32 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 10: Wizard School (2026-12-14)
+**Video:** `videos/bartholomew_wizard_school.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + whimsical magic-school celesta/pizzicato/harp music)
+**Approved keyframes:** `episodes/assets/wizard_school/` (including the finale end frame)
+**Outfit:** a plain navy-blue wizard robe and a tall pointy navy hat; one small plain wooden wand. All stayed on in every clip.
+The user asked for "Bartholomew goes to Hogwarts"; it was made as an original storybook magic castle school (no film characters, crests or logos).
+
+**Script changes at Gate 1:** none; approved as written (the optional maroon-and-gold scarf was declined by default).
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Arrival: looks back at the castle, gasps, bounces | 5s | B | Reads; his back shows for about 1s while he turns. |
+| 2 | Wrong spell: the feather stays, his own hat floats up and drops back | 5s | A | The best gag; came out exactly as written. |
+| 3 | Potion poof: pink smoke, frizzy head fur | 5s | B | Clean; the frizz stayed caramel and only on his head. |
+| 4 | Broomstick: bucking broom, then a proud wave | 5s | A | The bucking is gentle (typical for HappyWan), but it reads. |
+| 5 | Little wizard: wand raised, golden sparkles, wink | 6s | B (+ end frame B) | **End frame take 1 switched the wand to his other paw**; re-rolled with "raise his RIGHT paw, the one already holding the wand, on the LEFT side of the image" (+$0.18). The wink landed. |
+
+**Spend:** about $2.16 (keyframes $1.26 over 14 images including 4 end frames, clips $0.65, music $0.25). No clip re-rolls.
+
+**User verdict:** "Looks great". **Music could be slightly louder.** Fixed: the music level under the sound effects went from 0.35 to 0.5 (about +3 dB), now the series default and overridable per episode with `music: volume:`; the final was re-cut at no cost (music cached).
+
+**Do differently next time**
+- In end frames where he raises a held prop, name the paw AND its side of the image, and say the other paw stays empty.
+
+---
+
 ## Ep 9: Moon Day (2026-12-14)
 **Video:** `videos/bartholomew_moon_day.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + dreamy celesta/glockenspiel space music)
 **Approved keyframes:** `episodes/assets/moon_day/` (including the finale end frame)
