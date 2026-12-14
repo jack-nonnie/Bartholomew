@@ -1,0 +1,156 @@
+title: Moon Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: happywan_prime          # series default since 2026-12-14
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY: Bartholomew goes to the moon. First footprint -> giant floaty moon bounce ->
+# meets a tiny alien -> makes a moon-dust angel -> waves goodbye with the Earth behind him.
+# OUTFIT (every shot): a plain white puffy space vest (sleeveless, zipped over his tummy,
+# no patches, no letters, no flags) and a clear round glass bubble helmet over his whole
+# head and ears, his whole face clearly visible through the glass.
+
+setting: >-
+  a soft storybook moon: smooth pale lavender-grey moon dust, gentle rolling hills
+  with round shallow craters, one small round pastel-mint rocket with a peach porthole
+  and three stubby fins standing on its fins in the background, a deep indigo sky full
+  of tiny twinkling stars, and the round blue-and-green Earth hanging in the sky; no
+  people in the scene; no readable letters, words, numbers, flags or logos anywhere
+
+shots:
+  - id: s1_footprint
+    duration: 5
+    beat: First footprint
+    keyframe: >-
+      {name} wearing a plain white puffy space vest over his tummy and a clear
+      round glass bubble helmet over his whole head and ears, his whole face
+      clearly visible through the glass, standing on the pale lavender-grey
+      moon dust just in front of the small pastel-mint rocket, facing the
+      camera, his whole body visible from head to feet; his right foot is
+      lifted a little off the ground, held in the air, about to take his first
+      step; a curious excited look; the moon dust under his raised foot is
+      still smooth and untouched, there are NO footprints anywhere yet
+    motion: >-
+      Within the first second {name} slowly sets his raised foot down into
+      the soft moon dust, which puffs up in a tiny slow-floating cloud. He
+      lifts the foot again and leans forward to look down at the single round
+      footprint he left behind. Around the two-second mark he gasps with wide
+      amazed eyes and both paws pressed to the front of his glass helmet. Then
+      he looks up at the camera, does a happy little shoulder wiggle and gives
+      a big delighted closed-mouth grin.
+    camera: static full shot, eye level, his whole body from head to feet, the rocket behind him and the dust at his feet in frame
+    continuity: there is only ONE rocket in the entire scene at all times and it never moves or takes off; only the ONE footprint appears, as a plain round dent in the dust; his feet are round flat padless feet in the same curly caramel fur, no foot pads; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: quiet airy space ambience with soft twinkling, a soft "pff" as his foot sinks into the dust, an amazed little "ooh" muffled by the helmet
+
+  - id: s2_moon_bounce
+    duration: 5
+    beat: Moon bounce
+    keyframe: >-
+      {name} wearing the plain white puffy space vest and the clear round glass
+      bubble helmet over his whole head and ears, his whole face clearly
+      visible through the glass, crouching on the pale lavender-grey moon dust
+      with his knees deeply bent and both arms swung back, ready to jump,
+      facing the camera, his whole body visible from head to feet, in the
+      lower part of the frame with lots of starry sky above him; a determined
+      excited look; both feet are still flat on the ground and he has NOT yet
+      jumped
+    motion: >-
+      Within the first second {name} springs straight up with a big high jump,
+      both feet leaving the ground. Because the moon has low gravity he keeps
+      floating up and up, very slowly, until he is high in the top half of the
+      frame, his legs paddling in the air and his arms spread wide, his mouth a
+      small round "o" of surprise. Around the three-second mark he slowly
+      drifts back down like a feather, still facing the camera, and lands
+      softly on both feet with a little slow puff of moon dust. For the last
+      second he throws both arms up in a happy cheer with a closed-mouth grin.
+    camera: static wide shot, eye level, locked off, wide enough that his whole body stays in frame at the top of the jump
+    continuity: he stays facing the camera the whole time; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; the rocket stays still in the background; no people appear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads, no teeth show
+    sfx: a springy boing, a slow airy whoosh as he floats, a soft dusty thump on landing, a happy muffled "wheee"-like hum with no words
+
+  - id: s3_alien
+    duration: 5
+    beat: Tiny alien
+    # the alien is already peeking out in the first frame
+    keyframe: >-
+      {name} wearing the plain white puffy space vest and the clear round glass
+      bubble helmet over his whole head and ears, his whole face clearly
+      visible through the glass, standing on the pale lavender-grey moon dust
+      on the left side of the frame, his whole body visible from head to feet,
+      seen at three-quarters so his face is visible, looking toward a small
+      round crater on the right side of the frame; one tiny round friendly
+      lilac alien, about half his height, with two small dot eyes, a little
+      smile and one short antenna with a glowing yellow ball on top, peeks out
+      over the crater rim so only its head and antenna show; {name} looks
+      curious and has NOT yet seen it clearly
+    motion: >-
+      Within the first second the little alien hops right up out of the crater
+      and stands on the rim, waving one tiny hand. {name} startles, hopping
+      one step backward with both arms up and his eyes wide. Around the
+      two-second mark he relaxes, tilts his head, and slowly waves back. The
+      alien floats over to him in one slow low-gravity hop and holds up its
+      little hand, and {name} gives it a gentle high-five. For the last second
+      they both turn to the camera with happy closed-mouth smiles.
+    camera: static medium-wide shot, eye level, the bear, the crater and the alien all fully in frame
+    continuity: there is only ONE alien and ONE crater in the entire scene at all times, no other creatures ever appear; the alien stays small, lilac and friendly; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a soft "bloop" as the alien pops up, a startled little gasp from the bear, a cute high warbly alien chirp with no words, a soft pat for the high-five
+
+  - id: s4_dust_angel
+    duration: 5
+    beat: Moon-dust angel
+    # top-down: he lies on his back, so his front is visible
+    keyframe: >-
+      top-down view looking straight down at {name} wearing the plain white
+      puffy space vest and the clear round glass bubble helmet over his whole
+      head and ears, his whole face clearly visible through the glass, lying
+      on his back in the smooth pale lavender-grey moon dust, his whole body
+      visible from head to feet, arms and legs stretched out in a star shape,
+      looking up at the camera with a happy face; the dust around him is still
+      smooth and he has NOT yet started moving his arms and legs
+    motion: >-
+      Within the first second {name} starts sweeping both arms up and down and
+      opening and closing both legs, back and forth three times, making a moon
+      angel in the dust. Soft sparkly puffs of moon dust float up slowly around
+      him, and a smooth wing-shaped angel outline appears in the dust where his
+      arms and legs swept. Around the four-second mark he stops, still lying on
+      his back, and grins up at the camera with happy squeezed-shut eyes and a
+      closed-mouth smile.
+    camera: static top-down shot looking straight down, his whole body and the angel shape in frame
+    continuity: he stays lying on his back the whole time and never sits up or rolls over; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; the dust only marks the angel shape, his fur stays clean caramel; no people or creatures appear; eyes stay tiny black beads, no teeth show
+    sfx: soft rhythmic swishes in powdery dust, gentle twinkling sparkles, a contented muffled "mmm"
+
+  - id: s5_finale
+    duration: 6
+    beat: Goodnight Earth
+    # finale: the end frame locks the wave, the wink and the closed-mouth smile
+    keyframe: >-
+      {name} wearing the plain white puffy space vest and the clear round glass
+      bubble helmet over his whole head and ears, his whole face clearly
+      visible through the glass, sitting on the edge of a round crater in the
+      pale lavender-grey moon dust, facing the camera, his whole body visible
+      from head to feet, his paws resting in his lap; behind him the big round
+      blue-and-green Earth sits low on the horizon, only its top half showing,
+      in a deep indigo starry sky; a calm happy look; he has NOT yet raised
+      his paw
+    end_keyframe: >-
+      {name} in the same place, now with the whole round Earth risen just
+      above the horizon behind him, waving one paw at the camera, one eye
+      closed in a wink, a small soft closed-mouth smile with no teeth
+    motion: >-
+      Slowly, over the whole shot, the round blue-and-green Earth rises above
+      the horizon behind him until it is fully round in the sky. Within the
+      first two seconds a single shooting star streaks across the sky and he
+      points up at it with a delighted look. Around the three-second mark he
+      lowers his arm, looks at the camera and slowly waves one paw goodbye.
+      For the last second he gives the camera a slow wink with a small soft
+      closed-mouth smile.
+    camera: static full shot, eye level, locked off, his whole body, the crater rim and the Earth in frame
+    continuity: there is only ONE Earth and ONE shooting star; he stays sitting on the crater rim at the same height and never stands or jumps; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; no people appear; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: quiet airy space ambience, a soft sparkling whoosh for the shooting star, a gentle twinkle chime as he winks
+
+music:
+  duration: 26
+  mood: dreamy playful space-adventure music with celesta, glockenspiel, soft synth pads and gentle plucked strings, bouncy and curious, building to a warm twinkly lullaby-like finale
