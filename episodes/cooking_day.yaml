@@ -21,6 +21,7 @@ setting: >-
 shots:
   - id: s1_chef_ready
     keyframe_pick: 2
+    lock_clip: true
     duration: 4
     beat: Chef ready
     keyframe: >-
@@ -44,6 +45,7 @@ shots:
 
   - id: s2_dough_toss
     keyframe_pick: 2
+    lock_clip: true
     duration: 6
     beat: Dough flop
     # physical gag: the dough is already in his paws above his head
@@ -70,6 +72,7 @@ shots:
 
   - id: s3_hot_sauce
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Too hot
     # the glass of milk is already on the counter for the payoff
@@ -95,6 +98,7 @@ shots:
 
   - id: s4_flour_blow
     keyframe_pick: 2
+    lock_clip: true
     duration: 5
     beat: Flour poof
     # physical gag: the flour pile is right under his nose in the first frame
@@ -119,6 +123,7 @@ shots:
 
   - id: s5_pizza_finale
     keyframe_pick: 1
+    lock_clip: true
     duration: 6
     beat: Cheesy finale
     # finale with an end frame that locks the bite, the wink and the closed-mouth smile

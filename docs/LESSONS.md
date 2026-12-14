@@ -39,6 +39,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Use literal, physical pose wording, and say what is NOT happening yet.** "Standing on the rim, about to jump in" produced a bear already *in* the foam. "Standing on top of the wide wooden rim, completely dry and NOT yet in the water, knees bent" worked, after one floating miss.
 - **Always generate 2 variants per shot** (about $0.18). Roughly 1 in 3 first takes has a pose or framing problem. Variant B won all three shots in the second batch.
 - **The character description must not contradict the personality.** "No visible mouth stitching" fought against "big smiles". It now reads: "no stitched mouth at rest (a small soft mouth appears only when he smiles, laughs or gasps)".
+- **"About to throw/toss" keyframes come out mid-throw** (Cooking Day s2: both variants had the dough already in the air despite "NOT yet thrown"). Cheapest fix: rewrite the motion to start mid-toss instead of re-rolling. Next time, write the keyframe mid-toss on purpose.
 - Nano Banana 2.1 output is 768×1376 at 1K (9:16). For 1:1 (checked on New York): keyframes are 1024×1024, Kling keeps the square (940×940 clips) and the final is 1080×1080. Earlier note: check the size and that Kling keeps the square shape (Kling v4 has no aspect input; it follows the start image). That's plenty for 720p video.
 
 ## Video generation
@@ -62,6 +63,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Big grins show teeth and fast camera moves bring googly eyes** (Ski Day s5, both takes). For finales, ask for a "small soft closed-mouth smile, no teeth" and a static camera, or lock the final pose with an end frame.
 - **A push-in camera can swallow the action.** Use a static camera with "the whole bench in frame" when the beat is a body movement.
 - Kling sometimes swaps a topple for something bigger: a cartwheel tumble in the warm-up, or flying over the *front* of the treadmill. These were fun and kept, but if direction matters, state it ("falls backward off the rear end").
+- **Kling exaggerates coating effects** (Cooking Day s4: "face dusted with flour" became his whole body white). When a later shot has to match, limit the effect explicitly ("only his face, hat and apron; the rest of his fur stays caramel").
 - **Lock good clips.** `lock_clip: true` keeps an approved take when prompt text changes, which otherwise changes the cache key and re-bills. *(built in)*
 - After rendering, **always run `review clips` and look at the contact sheet** before showing the user. Re-roll at most one bad shot without asking; ask before spending more.
 

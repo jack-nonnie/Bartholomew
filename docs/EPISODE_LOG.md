@@ -4,6 +4,32 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 7: Cooking Day (2026-12-14)
+**Video:** `videos/bartholomew_cooking_day.mp4` (24.6s, 1080×1080, Kling native sound effects + Italian-style mandolin/accordion kitchen music)
+**Approved keyframes:** `episodes/assets/cooking_day/` (including the finale end frame)
+**Outfit:** a small puffy white chef's hat and a plain soft-pink apron. Both stayed on in every clip.
+
+**Script changes at Gate 1:** none; approved as written ("Sounds good"). Story: Bartholomew makes a pizza.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Chef ready: grabs the spoon, waves it, straightens his hat | 4s | B | Reads; he put the spoon back down before the hat tug instead of pointing it at the camera. |
+| 2 | Dough flop: dough lands over his head, he peeks out | 6s | B | Both keyframe variants showed the dough already in the air despite "NOT yet thrown", so the motion text was changed to start mid-toss (free). Clean first try. |
+| 3 | Too hot: tastes the sauce, gulps milk, milk moustache | 5s | A | Clean; a big curly white milk moustache. |
+| 4 | Flour poof: blows on flour, it blows back | 5s | B | The flour turned his WHOLE body white (not just face/hat/apron), so the jump to the lightly dusted finale is visible. The user kept it ("looks great"). |
+| 5 | Cheesy finale: long cheese stretch, bite, closed-mouth smile | 6s | A (+ end frame A) | A great cheese stretch; one brief open-mouth grin mid-clip; the end frame locked the closed-mouth smile. |
+
+**Spend:** about $5.41 (keyframes $1.08 over 12 images including 2 end frames, clips $4.08, music $0.25). No re-rolls.
+
+**User verdict:** "It looks great!" after the rough cut; kept all clips. Retro question asked; record the answer here.
+
+**Do differently next time**
+- Image models draw the "about to toss/throw" moment with the object already in the air. Either write the keyframe mid-toss on purpose, or adjust the motion to match the frames before animating (free).
+- Kling exaggerates "covered in X" effects (flour coated his whole body). If a later shot must match, say "only his face is dusted, the rest of his fur stays caramel", or make the next shot's keyframe match the exaggerated look.
+
+---
+
 ## Ep 6: New York (2026-12-11 to 12-14)
 **Video:** `videos/bartholomew_new_york.mp4` (23.6s, **1080×1080, the first square episode**, Kling native sound effects + jazzy big-city music)
 **Approved keyframes:** `episodes/assets/new_york/` (including the Liberty end frame)
