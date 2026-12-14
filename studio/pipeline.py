@@ -115,7 +115,8 @@ def sheet(style_id: str, image_model: str, views: list[str] | None = None) -> li
 # ---------- step 2: keyframes ----------
 
 def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None = None,
-              shot_ids: list[str] | None = None, variants: int = 1, end_only: bool = False) -> list[Path]:
+              shot_ids: list[str] | None = None, variants: int = 1, end_only: bool = False,
+              only_variant: int | None = None) -> list[Path]:
     ep = config.episode(ep_name)
     if not ep.get("approved"):
         raise SystemExit("Episode script not approved yet (set `approved: true` after review).")
@@ -131,7 +132,8 @@ def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None
         if shot_ids and shot["id"] not in shot_ids:
             continue
         p = prompts.keyframe_prompt(shot, ep, style_id)
-        for v in range(variants):
+        # only_variant: (re)make just vN (e.g. one end frame) instead of v1..vN, so nothing else is re-billed
+        for v in ([only_variant - 1] if only_variant else range(variants)):
             start = out / f"{shot['id']}_v{v + 1}.png"
             if end_only:  # re-roll only the end frames, from the existing start frames
                 if not shot.get("end_keyframe") or not start.exists():
@@ -177,7 +179,10 @@ def animate(ep_name: str, keyframe_dir: str, video_model: str | None = None,
             continue
         chosen = shot.get("keyframe_pick", 1)
         img = kdir / f"{shot['id']}_v{chosen}.png"
-        end = kdir / f"{shot['id']}_end_v{chosen}.png" if shot.get("end_keyframe") else None
+        # use_end_frame: false keeps the end_keyframe text but animates from the start frame only
+        # (Scuba Day s5: every end frame drew him ~25% smaller, so the clip shrank him)
+        end = (kdir / f"{shot['id']}_end_v{chosen}.png"
+               if shot.get("end_keyframe") and shot.get("use_end_frame", True) else None)
         if end and not end.exists():
             raise SystemExit(f"Missing end frame {end}")
         args = video_args(video_model, prompts.video_prompt(shot, ep, style_id),

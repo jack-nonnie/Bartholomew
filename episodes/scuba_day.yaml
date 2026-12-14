@@ -25,6 +25,7 @@ setting: >-
 
 shots:
   - id: s1_backroll
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Cannonball
@@ -54,6 +55,7 @@ shots:
     sfx: gentle lapping waves, a creak of the wooden boat, one big splash, fizzy bubbles
 
   - id: s2_fish_spin
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Fish swirl
@@ -81,6 +83,7 @@ shots:
     sfx: soft underwater ambience, gentle bubbles rising, a quick fluttery swish of fins, a dizzy little "whoa" hum with no words
 
   - id: s3_pufferfish
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Pufferfish
@@ -108,6 +111,7 @@ shots:
     sfx: soft underwater ambience, a tiny soft "boop", a squeaky stretchy inflating sound, a surprised little gasp
 
   - id: s4_jellyfish
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Jelly trampoline
@@ -139,6 +143,7 @@ shots:
     sfx: soft underwater ambience, a squishy rubbery "boing" as the jellyfish bounces him, gentle bubbles, a delighted little gasp
 
   - id: s5_whale_spout
+    use_end_frame: false             # end frames kept shrinking him (2 tries); start frame only
     keyframe_pick: 3
     duration: 6
     beat: Whale spout
@@ -159,7 +164,8 @@ shots:
       back; the blowhole is still and NO water spout has started yet; no bubbles floating in the sky or air
     end_keyframe: >-
       {name} in the same place, the whale's back, the sea and the sky unchanged in size and position; the bear
-      stays EXACTLY the same size as in the first image (same height, same width, not smaller), now lifted high up into the air, sitting on top of one tall straight column of white water spouting up from
+      stays EXACTLY the same size as in the first image (same height, same width, NOT smaller: his head stays as
+      wide as in the first image, about a third of the whale's length; he is only moved UP, never shrunk), now lifted high up into the air, sitting on top of one tall straight column of white water spouting up from
       the whale's blowhole, about twice his own height above the whale's back, a few sparkling water droplets
       around him; he raises his RIGHT paw (on the LEFT side of the image) in a happy wave, his other paw resting
       on his tummy; one eye closed in a wink behind the clear mask, a small soft closed-mouth smile with no teeth
