@@ -1,0 +1,158 @@
+title: Christmas Decorating
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: happywan_prime          # series default since 2026-12-14
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# STORY: Bartholomew decorates his cosy cottage for Christmas.
+# Opens the box of decorations -> gets tangled in a string of fairy lights (they blink on) ->
+# a springy branch boops a bauble onto his nose -> wobbly tiptoe on a stool to place the star ->
+# finale: claps, the tree lights glow on, wink.
+# OUTFIT (every shot): a red Santa hat with a white fluffy trim and a white pompom, and a
+# green knitted scarf. THE TREE: one small fir tree in a red pot, about one and a half times
+# his height, same spot by the window in every shot.
+
+setting: >-
+  a cosy storybook cottage living room at Christmas time: warm wooden floorboards,
+  a soft round rug, a stone fireplace with a gentle glowing fire, a big round window
+  showing softly falling snow on pastel snowy hills outside, warm lamplight; no people
+  in the scene; no bubbles; no readable letters, words, numbers or logos anywhere
+
+shots:
+  - id: s1_box
+    duration: 5
+    beat: The box
+    keyframe: >-
+      {name} wearing a red Santa hat with a white fluffy trim and a white pompom and a
+      green knitted scarf, sitting on the soft round rug facing the camera, his whole
+      body visible from head to feet; one plain brown cardboard box with its flaps
+      closed sits on the rug right in front of his tummy, his paws resting on the top
+      flaps; behind him, one small bare green fir tree in a red pot stands by the big
+      window; an eager, excited look; the box is still CLOSED and nothing is visible
+      inside it yet
+    motion: >-
+      The room, the window and the tree behind him stay perfectly still for the whole
+      shot, like a painted backdrop. Within the first second {name} pulls the two top
+      flaps of the box open with both paws. Around the two-second mark a soft warm
+      golden glow shines up out of the open box onto his face, and he leans in to peek
+      inside, then sits back with a big amazed gasp, eyes wide and his mouth a small
+      round "o". For the last two seconds he wraps both arms around the box in a happy
+      hug, rocking side to side once, with a delighted closed-mouth grin.
+    camera: static full shot, eye level, locked off, his whole body, the box and the tree in frame
+    continuity: only ONE box, which stays on the rug in front of him; only ONE tree, which stays bare and never moves; the red Santa hat with white pompom and the green scarf stay on the whole time; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: cosy crackling fire, cardboard flaps rustling open, a soft sparkle sound as the glow appears, an amazed little gasp
+
+  - id: s2_tangled_lights
+    duration: 5
+    beat: Tangled lights
+    # cause in frame: the light string already in his paws and trailing to the floor
+    keyframe: >-
+      {name} wearing the red Santa hat with a white fluffy trim and a white pompom and
+      the green knitted scarf, standing on the rug next to the open cardboard box,
+      facing the camera, his whole body visible from head to feet; he holds one long
+      string of small unlit round fairy-light bulbs up in both paws, the rest of the
+      string trailing in loose loops down to the floor and back into the box; a
+      cheerful, determined look; the lights are OFF and the string is NOT yet wrapped
+      around him
+    motion: >-
+      Within the first second {name} starts to untangle the string by turning on the
+      spot, but the string catches and he spins round twice in a little circle. With
+      each spin the fairy-light string coils around his tummy and arms, until by the
+      three-second mark he is wrapped from his shoulders to his knees in loops of
+      light string, his arms pinned to his sides, the loose end dangling. He wobbles
+      to a stop facing the camera. Then all the little bulbs wrapped around him blink
+      on at once in soft red, green, gold and blue, and he looks down at himself,
+      then up at the camera with a surprised then proud closed-mouth grin, glowing
+      like a tiny Christmas tree.
+    camera: static full shot, eye level, locked off, his whole body and the box in frame
+    continuity: only ONE string of fairy lights; the bulbs are small and round and only glow, they never float away; only ONE box, which stays on the floor; the red Santa hat with white pompom and the green scarf stay on; he stays on his feet; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: soft padding footsteps on the rug, the rustle and clink of the light string, a gentle electric hum as the bulbs switch on, a surprised little "oh!"
+
+  - id: s3_bauble_boop
+    duration: 5
+    beat: Bauble boop
+    # cause in frame: his paw already bending the branch down with the bauble on it
+    keyframe: >-
+      {name} wearing the red Santa hat with a white fluffy trim and a white pompom and
+      the green knitted scarf, standing beside the small green fir tree in its red pot
+      by the window, his side to the tree and his face and front turned toward the
+      camera, visible from the knees up; with his paw nearest the tree he is pulling
+      one springy branch down to his shoulder height, and one shiny round red bauble
+      hangs from the tip of that branch; the branch is bent DOWN and has NOT yet been
+      let go; a focused, pleased look; the tree has a few strands of plain unlit
+      lights but no other baubles yet
+    motion: >-
+      The window and the room behind stay perfectly still. Within the first second
+      {name} lets go of the branch. The branch springs back up like a diving board,
+      the red bauble swings up and around on its hook and comes swinging back down,
+      gently booping him right on his brown suede nose with a soft "tink". He leans
+      back in surprise, blinks, and rubs his nose with one paw. For the last two
+      seconds the bauble settles, swinging gently on the branch, and he points at it
+      and wags a paw at it with a playful scolding look, ending with a small amused
+      closed-mouth smile at the camera.
+    camera: static medium shot, eye level, his whole upper body, the branch and the bauble in frame
+    continuity: only ONE red bauble, which stays hanging on the same branch the whole time and never falls off or breaks; only ONE tree, which stays in its pot and never tips; the red Santa hat with white pompom and the green scarf stay on; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a springy branch swish, a soft glassy "tink" on his nose, pine needles rustling, a surprised little "hm!"
+
+  - id: s4_star
+    duration: 5
+    beat: Wobbly star
+    # height is in the start frame (he's already on the stool), so nothing has to grow or shrink
+    keyframe: >-
+      {name} wearing the red Santa hat with a white fluffy trim and a white pompom and
+      the green knitted scarf, standing on top of one small round wooden stool right
+      next to the small fir tree in its red pot, facing the camera, his whole body,
+      the whole stool and the whole tree visible; the tree is decorated with the red
+      bauble and a few strands of unlit fairy lights; he holds one golden
+      five-pointed star up in both paws just beside the top of the tree, on his
+      tiptoes; the star is NOT yet on the tree
+    motion: >-
+      The window, the room and the tree stay perfectly still, the same size and
+      position, like a painted backdrop. Within the first second {name} leans
+      toward the treetop on tiptoe and the little stool starts to wobble. He
+      windmills his free arm once and teeters side to side, his eyes wide and
+      his ears flapping. Around the three-second mark he steadies himself and
+      carefully pops the golden star onto the very top of the tree. For the last
+      second he lets out a relieved sigh, wipes his brow with a paw and gives the
+      camera a proud closed-mouth grin, still standing on the stool.
+    camera: static full shot, eye level, locked off, his whole body, the whole stool and the whole tree in frame
+    continuity: only ONE star, which ends up on the top of the tree; only ONE stool and ONE tree, which never tip over or move; he stays standing on the stool and never falls; he stays the same size; the red Santa hat with white pompom and the green scarf stay on; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a creaky wooden stool wobble, rustling pine needles, a soft relieved sigh, a little click as the star goes on
+
+  - id: s5_finale
+    duration: 6
+    beat: Lights on
+    # finale: the end frame locks the lit tree, the wink and the closed-mouth smile
+    keyframe: >-
+      {name} wearing the red Santa hat with a white fluffy trim and a white pompom and
+      the green knitted scarf, standing on the rug in front of the fully decorated
+      small fir tree in its red pot by the window, a little to the side of it, facing
+      the camera, his whole body and the whole tree visible; the tree has the golden
+      star on top, the red bauble and strands of fairy lights that are all OFF; the
+      fireplace glows softly; both his paws are held apart in front of his chest,
+      about to clap; a hopeful excited look
+    end_keyframe: >-
+      {name} in the same place and the same size, the room, the window and the tree unchanged in size and
+      position, but now every fairy light on the tree glows warmly in soft red, green, gold and blue and the
+      golden star on top shines; his two paws are pressed together in front of his chest after a clap; one
+      eye closed in a wink, a small soft closed-mouth smile with no teeth
+    motion: >-
+      The room, the window and the tree stay perfectly still for the whole shot,
+      exactly the same size and position as in the first frame. Within the first
+      second {name} claps his paws together once. Right on the clap, all the fairy
+      lights on the tree glow on, one after another from the bottom up to the top,
+      and the golden star on top shines last. He gasps happily and looks at the
+      tree, his face lit by the warm glow, then turns back to the camera and gives
+      a slow wink with a small soft closed-mouth smile while snow keeps falling
+      softly outside the window.
+    camera: static full shot, eye level, locked off, his whole body and the whole tree in frame
+    continuity: only ONE tree, ONE star and ONE red bauble, all staying exactly where they are; the lights only glow on the tree, nothing floats; he stays standing in the same spot and never jumps; the red Santa hat with white pompom and the green scarf stay on; his mouth stays a small soft plush mouth, no teeth ever show; no people appear; eyes stay tiny black beads
+    sfx: a soft paw clap, a gentle warm hum as the lights come on one by one, a soft sparkle sound as the star lights, crackling fire
+
+music:
+  duration: 26
+  mood: cosy playful Christmas instrumental with sleigh bells, celesta, pizzicato strings and soft glockenspiel, warm and bouncy, building to a glowing heartwarming finale
