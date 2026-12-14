@@ -31,6 +31,9 @@ shots:
     # Say what is NOT happening yet if the motion will change it ("dry, NOT yet in the water").
     # PHYSICAL GAGS: the thing that causes the gag (the wobbly stone, the loose branch) must be
     # IN this frame, named and placed ("one round wobbly stone right in front of him, tilted").
+    # The SPOT the effect comes from (a whale's blowhole, a hole, a nozzle) must be VISIBLE in this frame at
+    # exactly the place the motion uses, never hidden under him: Scuba Day s5 had the blowhole beside him, the
+    # spout came from there and then jumped under him. Better: place him right next to the visible spot.
     # EVERYTHING THE MOTION NEEDS MUST ALREADY BE HERE: if the motion says "hot sand", he stands ON
     # sand (Beach Day: he started on a boardwalk and Kling grew sand under him). Prefer poses that show
     # his whole front: body parts hidden in the keyframe (chest while lying down) get invented later.

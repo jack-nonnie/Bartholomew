@@ -51,7 +51,7 @@ python -m studio.cli review keyframes <ep>            # output/<ep>/review/keyfr
   - props present;
   - the storybook world style;
   - nothing floating or merged.
-- **End frames: Read `output/<ep>/review/end_frames_ghost.png`** (start and end laid on top of each other). The background must be sharp. A doubled edge on a planet, building or hill means the end frame moved or resized it, and the video WILL morph it (Moon Day s5). Re-roll that end frame (`--end-only --shots <id>`) before showing it.
+- **End frames: Read `output/<ep>/review/end_frames_ghost.png`** (start and end laid on top of each other). The background must be sharp. A doubled edge on a planet, building or hill means the end frame moved or resized it, and the video WILL morph it (Moon Day s5). Re-roll that end frame (`--end-only --shots <id> --variant N`) before showing it. Also check in the overlay that **(a) the bear is the same size** (Scuba Day s5: he shrank) and **(b) the source of any effect (a blowhole, hole, nozzle, wand tip) is on the same spot in both images**, and that it's visible in the START frame where the motion needs it. If the start frame put it somewhere else, re-roll the start frame or move the action to where it is. Never "fix" an end frame by erasing the real source (Scuba Day s5: the spout at the real blowhole was removed and the one under him kept, so the blowhole jumped in the video).
 - Re-roll a clearly broken shot (`--shots <id> --variants 3` adds a v3) **before** showing it. Fix the prompt wording if the same mistake repeats.
 - Send the grid and say "columns = shots, rows = A/B", with a recommendation per shot.
 - After the user picks: set `keyframe_pick: N` per shot and `keyframes_approved: true`, then commit and push.

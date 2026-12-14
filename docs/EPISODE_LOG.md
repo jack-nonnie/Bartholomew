@@ -22,7 +22,7 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **Spend:** about $3.58 (keyframes about $1.78 over 20 images, including the s5 re-rolls and end-frame fixes; clips $1.55 including 3 s5 takes and 2 s2 takes; music $0.25). About $1.60 over plan, almost all of it on s5.
 
-**User verdict:** _pending_
+**User verdict:** The inconsistencies early on are the only thing to change. **The whale's blowhole moves location** in s5. Cause: the start keyframe showed the blowhole BESIDE him, but the motion and end frame put the spout UNDER him, so the clip spouts from the real blowhole and then jumps under him. My end-frame "fix" made it worse: I erased the spout at the real blowhole and kept the one under him. Built in: the end-frame prompt keeps holes, blowholes and effect sources on the same spot; the template says the effect's source must be visible where the motion uses it; Gate 2 checks bear size and source position in the ghost overlay.
 
 **Do differently next time**
 - Avoid finales where he moves **up** with an end frame: the image model shrinks him to fit. Keep the lift small and say so, or put the height in the start frame.

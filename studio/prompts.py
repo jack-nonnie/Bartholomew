@@ -42,7 +42,10 @@ def end_keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> st
             "sun, clouds, buildings, hills, props) keeps EXACTLY the same size, shape and position as in the "
             "FIRST image, so the two images line up perfectly when laid on top of each other. The bear stays EXACTLY the same size as in the FIRST image (Scuba Day: "
             "end frames shrank him when he moved up), even when he moves to a new spot; do not zoom, "
-            "crop, shift or reframe. Change only this: "
+            "crop, shift or reframe. Every part of a prop or animal (a hole, handle, button, lid, a whale's "
+            "blowhole) stays on exactly the same spot, and anything coming out of it (water, smoke, sparkles) "
+            "comes out of that same spot (Scuba Day: the spout moved to a new spot under the bear). "
+            "Change only this: "
             f"{_fill(shot['end_keyframe'], char)}. The SECOND image only shows how the bear's fur is rendered.")
 
 
