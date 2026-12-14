@@ -55,6 +55,7 @@ shots:
     sfx: gentle lapping waves, a creak of the wooden boat, one big splash, fizzy bubbles
 
   - id: s2_fish_spin
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Fish swirl
@@ -144,6 +145,7 @@ shots:
     sfx: soft underwater ambience, a squishy rubbery "boing" as the jellyfish bounces him, gentle bubbles, a delighted little gasp
 
   - id: s5_whale_spout
+    lock_clip: true
     keyframe_pick: 3
     duration: 6
     beat: Whale spout
