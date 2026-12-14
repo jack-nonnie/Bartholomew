@@ -1,0 +1,141 @@
+title: Comic Con
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: kling_v45               # USER ASKED for a different video model this episode (candidates: kling_v45, happywan_prime)
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY: Bartholomew goes to comic con dressed as a superhero. Heroic arrival -> giant foam
+# sword topples him -> space helmet fogs up -> fan "flight" goes wrong -> photo-flash hero pose.
+# OUTFIT (same in every shot): a plain bright-red superhero cape tied at his neck (no logo,
+# no letters), nothing else. No masks, so his bead eyes always show.
+
+setting: >-
+  a bright cheerful storybook comic convention hall with a high ceiling, strings of
+  colorful paper bunting, pastel booths with plain colorful banners, big foam stars and
+  rocket-ship cutouts, and a polished light-wood floor; no people in the scene; all
+  banners, posters, comics and signs are plain shapes and colors with no readable
+  letters, words, numbers or logos anywhere
+
+shots:
+  - id: s1_hero_arrival
+    duration: 5
+    beat: Heroic arrival
+    keyframe: >-
+      {name} wearing a plain bright-red superhero cape tied at his neck,
+      standing in the middle of the light-wood floor of the comic convention
+      hall, facing the camera, his whole body visible from head to feet; the
+      colorful booths, bunting and foam stars fill the background; his paws
+      hang at his sides and his mouth is a small open "o" of amazement as he
+      looks around; he has NOT yet struck a pose
+    motion: >-
+      For the first second {name} looks left and right at the hall with wide
+      amazed eyes. Then he plants his feet apart, puts both fists on his hips
+      and puffs out his chest in a big proud superhero pose, chin up. Around
+      the three-second mark his red cape flutters out behind him in a gentle
+      breeze. For the last second he gives the camera a confident little nod
+      with a small closed-mouth smile.
+    camera: static full shot, eye level, his whole body from head to feet and the hall behind him in frame
+    continuity: there are no people or other characters in the scene; the plain red cape stays tied at his neck and stays the same red with no logo; he stays standing on the floor, never flies or jumps; no teeth show; eyes stay tiny black beads
+    sfx: a soft busy convention hall hum with no voices, a heroic little "hmph!", a soft cape flutter
+
+  - id: s2_foam_sword
+    duration: 5
+    beat: Too-big sword
+    # physical gag: he already holds the sword upright in the first frame
+    keyframe: >-
+      {name} wearing the plain bright-red superhero cape, standing in front of a
+      pastel booth in the comic convention hall, facing the camera, his whole
+      body visible from head to feet; he hugs one giant soft blue foam sword
+      with both paws, standing straight up on its tip on the floor, the sword
+      twice as tall as he is; a proud determined look; the sword is still
+      upright and has NOT yet started to tip
+    motion: >-
+      {name} heaves the giant foam sword up off the floor with both paws,
+      straining, and lifts it above his head proudly. Around the two-second
+      mark the heavy top of the sword tips backward and pulls him with it: he
+      wobbles back two little steps and plops down onto his bottom on the
+      floor, the foam sword landing flat across his lap. For the last second
+      he sits there holding it and blinks at the camera with a flat, sheepish
+      look.
+    camera: static full shot, eye level, the bear and the whole sword in frame with room above him
+    continuity: there is only ONE foam sword in the entire scene at all times; the sword stays the same blue foam sword and never breaks; the plain red cape stays tied at his neck; he falls backward and stays sitting on the floor in frame; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: convention hall ambience, a straining "nnngh", a soft foam whump, a bump as he sits down
+
+  - id: s3_space_helmet
+    duration: 5
+    beat: Foggy helmet
+    keyframe: >-
+      {name} wearing the plain bright-red superhero cape and a round clear glass
+      space helmet bubble over his whole head, the bubble resting on his
+      shoulders, standing in front of a rocket-ship booth in the comic
+      convention hall, facing the camera, seen from the knees up; the glass is
+      completely clear so his face is fully visible, a delighted excited look;
+      the glass has NOT yet fogged up
+    motion: >-
+      {name} looks around inside the helmet with excitement and takes a few
+      big happy breaths. Around the one-second mark the inside of the glass
+      starts to fog up white from his breath, spreading until his face is
+      hidden behind a white misty bubble. Around the three-second mark he
+      rubs a small round window in the fog with one paw, and for the last
+      second his tiny black bead eye and brown nose peek out through the clear
+      spot at the camera, unimpressed.
+    camera: static medium shot, eye level, the bear from the knees up and the helmet fully in frame
+    continuity: there is only ONE helmet; the helmet stays on his head the whole time; only the inside of the glass fogs, his fur stays caramel; the plain red cape stays tied at his neck; no people appear; eyes stay tiny black beads
+    sfx: muffled breathing inside a helmet, a soft squeak as his paw rubs the glass, convention hall ambience
+
+  - id: s4_fan_flight
+    duration: 5
+    beat: Flying lesson
+    # physical gag: the fan is already in the first frame, pointed at him
+    keyframe: >-
+      {name} wearing the plain bright-red superhero cape, standing on a low
+      round pastel display step in the comic convention hall, facing the
+      camera, his whole body visible from head to feet, both arms stretched
+      straight forward like a flying superhero; one big round pastel floor fan
+      stands on the floor just behind him to the side, pointed at his back;
+      his cape hangs down still and the fan is NOT yet blowing
+    motion: >-
+      Within the first second the fan starts blowing and {name}'s red cape
+      billows out behind him heroically; he leans forward in his flying pose
+      with a thrilled face. Around the two-second mark the fan blows harder
+      and the cape flips right up over his head, covering his face. He
+      staggers in a small circle on the step, arms flailing, then pulls the
+      cape back down with both paws, his head fur all fluffed up and messy,
+      and looks at the camera with a dazed little blink.
+    camera: static full shot, eye level, the bear, the step and the fan all in frame
+    continuity: there is only ONE fan in the entire scene at all times; the plain red cape stays tied at his neck and never blows away; he stays standing on the step, never flies off it; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a fan whirring up to a loud whoosh, cape flapping, a muffled "whoa", convention hall ambience
+
+  - id: s5_photo_finale
+    duration: 6
+    beat: Hero photo
+    # finale: an end frame locks the pose, the wink and the closed-mouth smile
+    keyframe: >-
+      {name} wearing the plain bright-red superhero cape, standing in the middle
+      of a small pastel photo backdrop decorated with big foam stars in the
+      comic convention hall, facing the camera, his whole body visible from
+      head to feet, his paws at his sides, a happy expectant look; he has NOT
+      yet struck a pose
+    end_keyframe: >-
+      {name} in the same place, now in a big superhero pose: one fist punched
+      straight up in the air, the other fist on his hip, his red cape
+      sweeping out to the side, one eye closed in a wink, a small soft
+      closed-mouth smile with no teeth
+    motion: >-
+      Within the first second a bright white camera flash pops, and {name}
+      blinks in surprise. Then he quickly strikes a big superhero pose: one
+      fist punched straight up in the air, the other fist on his hip, chest
+      puffed out. Around the three-second mark a second flash pops and his
+      cape sweeps out to the side. For the last second he holds the pose and
+      gives the camera a slow wink with a small soft closed-mouth smile.
+    camera: static full shot, eye level, locked off, his whole body and the star backdrop in frame
+    continuity: no camera, photographer or people appear, only the flash light; the plain red cape stays tied at his neck; he stays standing on the floor, never flies or jumps; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: camera flash pops with a shutter click, a heroic "ta-da" sting, a happy little "hm!"
+
+music:
+  duration: 26
+  mood: playful heroic superhero-cartoon music with bouncy brass, snare rolls, pizzicato strings and glockenspiel, bold and funny, building to a triumphant finale

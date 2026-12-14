@@ -48,8 +48,22 @@ def video_args(model: str, prompt: str, negative: str, image: str, duration: int
     # Kling v4 has no aspect input: the clip takes the start image's shape.
     uri = file_uri(image)
     secs = clip_seconds(model, duration)
-    if end_image and not model.startswith("kling_v4"):
-        raise ValueError(f"end frames are only wired up for Kling v4, not {model}")
+    if end_image and not model.startswith(("kling_v4", "happywan")):
+        raise ValueError(f"end frames are only wired up for Kling v4/v4.5 and HappyWan, not {model}")
+    if model == "kling_v45":
+        # 1080p only (480p is a draft mode). The prompt refers to the frames as @image_1 / @image_2.
+        a = {"prompt": "Animate @image_1. " + prompt, "start_image_url": uri, "duration": secs,
+             "resolution": "1080p"}
+        if end_image:
+            a["prompt"] += " End exactly on @image_2."
+            a["end_image_url"] = file_uri(end_image)
+        return a
+    if model.startswith("happywan"):
+        a = {"prompt": prompt, "start_image_url": uri, "duration": secs, "resolution": "720p",
+             "aspect_ratio": aspect, "audio": True}
+        if end_image:
+            a["end_image_url"] = file_uri(end_image)
+        return a
     if model.startswith("kling_v4"):
         a = {"prompt": prompt, "start_image_url": uri, "duration": secs, "resolution": "720p"}
         if end_image:
