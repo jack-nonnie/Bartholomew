@@ -11,7 +11,7 @@ Short AI-generated videos of **Bartholomew**, the user's girlfriend's real Jelly
 ## The user's standing preferences
 - **Two mandatory approval gates:** (1) the script **and exact prompts** before any paid call, and (2) keyframe picks before any video. These are enforced by `approved:` / `keyframes_approved:` in the episode yaml.
 - Offer options with a clear recommendation. State the cost before spending and the running total after.
-- Spending more early for quality is OK. Over time, drive the cost per episode down (currently about $5).
+- Spending more early for quality is OK. Over time, drive the cost per episode down (about $2 since switching to HappyWan; Kling episodes were about $5).
 - Expressive and playful bear, no on-screen text, music + sound effects (no voice), square 1:1 (since Ski Day; set per episode with `aspect:`), 15–30s.
 - The user isn't a git expert, so give exact GitHub click paths when they need to do something.
 
@@ -21,7 +21,7 @@ Short AI-generated videos of **Bartholomew**, the user's girlfriend's real Jelly
 | Look | `styles/film3d_bear_storybook_world.yaml` | The user's pick: cinematic film-3D bear with rich realistic fur, in a pastel storybook world |
 | Bear identity | `character/character.yaml` + 4 photos in `character/photos/Bartholomew/` + `character/style_refs/film_bear.png` | The photos lock his design; the style reference locks how he's rendered |
 | Keyframes | `google/nano-banana-2.1/edit` (~$0.09) | The old Nano Banana made every style look the same |
-| Video | `kling/v4/image-to-video` (~$0.79/5s, native audio) | The user's pick for its fun motion. It drifts unless the prompt has the continuity line (built in) |
+| Video | `alibaba/happy-wan/prime/image-to-video` (~$0.13/5s, native audio, end frames) | The user's pick after Knight Day (2026-12-14): kept every clip at about 1/6 of Kling's price. Fallback: `kling/v4/image-to-video` (~$0.79/5s), which has bouncier motion |
 | Music | `elevenlabs/music/v2.5` (~$0.25) | Instrumental, exact length |
 | Personality | `personalities/playful.yaml` | Swappable per episode |
 

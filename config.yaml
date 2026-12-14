@@ -24,6 +24,6 @@ audio_models:
   music_fallback: {endpoint: fal-ai/stable-audio, est_cost: 0.05}
 defaults:
   image_model: nano_banana_21
-  video_model: kling_v4
+  video_model: happywan_prime   # series default since 2026-12-14 (user pick after Knight Day); kling_v4 is the fallback
   aspect_ratio: "1:1"     # series default since 2026-12-07 (user request); an episode can set `aspect:`
   resolution: 720p

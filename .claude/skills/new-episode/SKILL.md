@@ -55,7 +55,7 @@ python -m studio.cli review keyframes <ep>            # output/<ep>/review/keyfr
 - Send the grid and say "columns = shots, rows = A/B", with a recommendation per shot.
 - After the user picks: set `keyframe_pick: N` per shot and `keyframes_approved: true`, then commit and push.
 
-## 4. Animate (~$0.79 per 5s clip, Kling 4.0)
+## 4. Animate (~$0.13 per 5s clip, HappyWan Prime; ~$0.79 with the Kling 4.0 fallback)
 ```bash
 python -m studio.cli animate <ep>                     # run_in_background: true (≈3–7 min per clip)
 ```
@@ -94,6 +94,7 @@ Edit the shot text, set `lock_clip: true` on the shots to keep, re-run only the 
 | Item | Model | Cost |
 |---|---|---|
 | Keyframe | google/nano-banana-2.1/edit | ~$0.09 |
-| 5s clip | kling/v4/image-to-video | ~$0.79 ($0.157/s) |
+| 5s clip | alibaba/happy-wan/prime/image-to-video (default) | ~$0.13 ($0.025/s) |
+| 5s clip (fallback) | kling/v4/image-to-video | ~$0.79 ($0.157/s) |
 | Music 25s | elevenlabs/music/v2.5 | ~$0.25 |
-| **Typical 5-shot episode** | | **~$5** |
+| **Typical 5-shot episode** | | **~$2 (HappyWan), ~$5 (Kling)** |
