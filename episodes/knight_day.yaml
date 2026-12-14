@@ -5,7 +5,7 @@ video_model: kling_v45               # USER ASKED for a different video model: b
 aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
-approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+approved: true                       # script approved 2026-12-14
 keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
 
 # STORY: Bartholomew becomes a knight. Helmet too big -> sword pops out of the stone ->
