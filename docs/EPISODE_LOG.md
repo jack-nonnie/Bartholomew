@@ -22,7 +22,7 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **Spend:** about $5.25 (keyframes $1.08 over 12 images including 2 end frames, clips $3.92, music $0.25). No re-rolls, the cheapest episode yet.
 
-**User verdict:** "Keep all clips" after watching the rough cut. *(Ask what they loved and what to change. Ski Day feedback is also still open.)*
+**User verdict:** "Keep all clips" after watching the rough cut; on the retro question: "Both looks good" (New York and Ski Day). No changes requested.
 
 **Do differently next time**
 - Showing a quick **rough cut** (the clips concatenated, no music) before deciding on re-rolls helped: the user judged from the real motion, not the contact sheet. Offer it by default.
@@ -52,7 +52,7 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **Code changes:** optional per-shot `end_keyframe` (Kling `end_image_url`), generated as a direct edit of the start frame; `keyframes --end-only` re-rolls just the end frames; per-episode `aspect:` with the series default now **1:1** (config, prompts, edit, review sheets).
 
-**User verdict:** "Keep take 2." Moving forward, all videos should be **1:1**. *(Ask what they loved and what to change.)*
+**User verdict:** "Keep take 2." Moving forward, all videos should be **1:1**. Retro (asked after New York): "looks good", no changes.
 
 **Do differently next time**
 - Use an end frame on any shot whose final pose matters, including finales (it would have locked the closed-mouth grin in s5).
