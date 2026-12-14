@@ -60,6 +60,7 @@ shots:
     # no other crab ever appears" ("exactly one crab" was NOT enough on Beach Day).
     continuity: EDIT e.g. the straw sun hat stays on his head the whole time
     sfx: EDIT                        # what you should hear (Kling native audio). Avoid 'giggle' - user found it overdone
+                                     # sound EFFECTS + ambience only; no music/chimes/melody words (music is added in finish)
     # keyframe_pick: 2               # set after the user chooses a variant (default 1)
     # lock_clip: true                # keep an approved clip; never re-render/re-bill it
 

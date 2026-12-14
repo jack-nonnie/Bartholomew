@@ -56,8 +56,9 @@ def video_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
         f"are the same curly caramel fur as the rest of him, with no white or lighter patches; his eyes always "
         f"stay tiny glossy black beads, with no white eye whites and no cartoon eyes. "
         f"No extra characters, animals or copies of props appear that are not in the first frame. "
-        f"Sound: {shot.get('sfx', '')}. No voice, no speech, no giggling or laughing sounds "
-        f"(at most one brief soft chuckle). "
+        f"Sound: sound effects and natural ambience only: {shot.get('sfx', '')}. NO music at all: no background "
+        f"score, no melody, no instruments, no singing (music is added separately in the edit). "
+        f"No voice, no speech, no giggling or laughing sounds (at most one brief soft chuckle). "
         f"Style: {sty['prompt']}"
     )
 

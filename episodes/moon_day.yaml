@@ -23,6 +23,7 @@ setting: >-
 
 shots:
   - id: s1_footprint
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: First footprint
@@ -48,6 +49,7 @@ shots:
     sfx: quiet airy space ambience with soft twinkling, a soft "pff" as his foot sinks into the dust, an amazed little "ooh" muffled by the helmet
 
   - id: s2_moon_bounce
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Moon bounce
@@ -74,6 +76,7 @@ shots:
     sfx: a springy boing, a slow airy whoosh as he floats, a soft dusty thump on landing, a happy muffled "wheee"-like hum with no words
 
   - id: s3_alien
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Tiny alien
@@ -102,6 +105,7 @@ shots:
     sfx: a soft "bloop" as the alien pops up, a startled little gasp from the bear, a cute high warbly alien chirp with no words, a soft pat for the high-five
 
   - id: s4_dust_angel
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Moon-dust angel
@@ -141,20 +145,19 @@ shots:
       in a deep indigo starry sky; a calm happy look; he has NOT yet raised
       his paw
     end_keyframe: >-
-      {name} in the same place, now with the whole round Earth risen just
-      above the horizon behind him, waving one paw at the camera, one eye
+      {name} in the same place, the Earth behind him unchanged, now waving one paw at the camera, one eye
       closed in a wink, a small soft closed-mouth smile with no teeth
     motion: >-
-      Slowly, over the whole shot, the round blue-and-green Earth rises above
-      the horizon behind him until it is fully round in the sky. Within the
-      first two seconds a single shooting star streaks across the sky and he
-      points up at it with a delighted look. Around the three-second mark he
-      lowers his arm, looks at the camera and slowly waves one paw goodbye.
-      For the last second he gives the camera a slow wink with a small soft
-      closed-mouth smile.
+      The big blue-and-green Earth behind him stays perfectly still for the
+      whole shot: exactly the same size, shape and position as in the first
+      frame, like a painted backdrop. Within the first two seconds a single
+      shooting star streaks across the sky and he points up at it with a
+      delighted look. Around the three-second mark he lowers his arm, looks
+      at the camera and slowly waves one paw goodbye. For the last second he
+      gives the camera a slow wink with a small soft closed-mouth smile.
     camera: static full shot, eye level, locked off, his whole body, the crater rim and the Earth in frame
-    continuity: there is only ONE Earth and ONE shooting star; he stays sitting on the crater rim at the same height and never stands or jumps; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; no people appear; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
-    sfx: quiet airy space ambience, a soft sparkling whoosh for the shooting star, a gentle twinkle chime as he winks
+    continuity: there is only ONE Earth and ONE shooting star; the Earth never moves, rises, grows, shrinks or changes shape, it stays exactly as in the first frame; he stays sitting on the crater rim at the same height and never stands or jumps; the white space vest and the clear bubble helmet stay on with his whole face visible through the glass; no people appear; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: quiet airy space ambience, a soft sparkling whoosh for the shooting star, a tiny soft sparkle sound as he winks
 
 music:
   duration: 26
