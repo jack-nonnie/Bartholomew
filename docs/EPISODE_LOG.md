@@ -4,6 +4,33 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 11: Scuba Day (2026-12-14)
+**Video:** `videos/bartholomew_scuba_day.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + steel pan/marimba/ukulele tropical music)
+**Approved keyframes:** `episodes/assets/scuba_day/` (including the finale end frame)
+**Outfit:** a clear diving mask with a teal rim (the bead eyes show through), a small yellow air tank with teal straps, yellow flippers. No snorkel or mouthpiece, so his mouth stays visible. All stayed on.
+
+**Script changes at Gate 1:** the user said "you can do better than the treasure chest and turtle ride". They were replaced with the **jellyfish trampoline** and the **whale spout launch** (picked from 3 options each).
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Cannonball off the rowboat, waves underwater | 5s | A | Both keyframes had the water in FRONT of him, so the backward roll became a forward cannonball (free motion rewrite). The camera follows him below the surface. |
+| 2 | Fish swirl: spins after the school, dizzy | 5s | B | Re-rendered at the user's request with a bigger dizzy wobble. The school briefly splits into two groups mid-spin. |
+| 3 | Pufferfish boop, it puffs up | 5s | B | Came out as written, first take. |
+| 4 | Jellyfish trampoline | 5s | A | The best gag: squish, high bounce, lands back on top. |
+| 5 | Whale spout pops him up, wave + wink | 6s | v3 (+ end v3, 4th try) | **The hard one.** Take 1: the end frame drew him ~30% smaller, so he shrank as he rose. Take 2 without an end frame: worse (the whale stretched and sank, and he still shrank). Final: a smaller lift (about a quarter of his height) + "plenty of sky, he does NOT need to be made smaller to fit". Each end-frame fix added a new glitch (buildings → no flippers → a second spout), and the last one was removed with a one-line direct edit. |
+
+**Spend:** about $3.58 (keyframes about $1.78 over 20 images, including the s5 re-rolls and end-frame fixes; clips $1.55 including 3 s5 takes and 2 s2 takes; music $0.25). About $1.60 over plan, almost all of it on s5.
+
+**User verdict:** _pending_
+
+**Do differently next time**
+- Avoid finales where he moves **up** with an end frame: the image model shrinks him to fit. Keep the lift small and say so, or put the height in the start frame.
+- Check the bear's SIZE in the end-frame ghost overlay, not just the background.
+- A keyframe that puts the water/boat on the wrong side: rewrite the motion (free) rather than re-rolling.
+
+---
+
 ## Ep 10: Wizard School (2026-12-14)
 **Video:** `videos/bartholomew_wizard_school.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + whimsical magic-school celesta/pizzicato/harp music)
 **Approved keyframes:** `episodes/assets/wizard_school/` (including the finale end frame)
