@@ -6,10 +6,10 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-14
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks A,B,B,A,v3(+end v3) approved 2026-12-14
 
 # STORY: Bartholomew goes scuba diving in a pastel tropical lagoon.
-# Backward roll off the boat -> a school of fish spins him dizzy -> he boops a pufferfish and
+# Cannonball off the boat -> a school of fish spins him dizzy -> he boops a pufferfish and
 # it puffs up -> he bounces on a jellyfish like a trampoline -> finale: a whale's spout launches
 # him high into the air, where he waves and winks. (User swapped out the treasure chest and
 # turtle ride at Gate 1.)
@@ -25,8 +25,9 @@ setting: >-
 
 shots:
   - id: s1_backroll
+    keyframe_pick: 1
     duration: 5
-    beat: Backward roll
+    beat: Cannonball
     # above water: the cause (the boat edge, the water behind him) is in frame
     keyframe: >-
       {name} wearing a clear round diving mask over his eyes (his tiny black
@@ -41,18 +42,19 @@ shots:
     motion: >-
       The boat stays still in the same place for the whole shot and never
       tips over. For the first second {name} gives a quick brave wave at the
-      camera and tucks his paws to his tummy. Around the two-second mark he
-      leans backward and tips off the edge of the boat, rolling backward over
-      the side so his yellow flippers flip up into the air, and drops into the
-      water behind the boat with one big white splash. For the last two
-      seconds the splash settles into ripples and bubbles, and one fuzzy
-      caramel paw pops up out of the water beside the boat and gives a happy
-      little wave.
+      camera, then hugs his knees to his tummy in a round cannonball tuck.
+      Around the one-and-a-half-second mark he hops forward off the edge of
+      the boat and drops straight down into the water in front of it with one
+      big white splash. Below the surface he sinks into the clear turquoise
+      water in a swirl of bubbles, uncurls, and for the last two seconds
+      floats there in front of the coral, facing the camera, giving a happy
+      little wave with a big closed-mouth grin.
     camera: static medium-wide shot at eye level, locked off, the whole boat edge and the water behind it in frame
     continuity: only ONE boat, which stays upright and in the same place; only ONE bear; the clear mask, the yellow air tank and the yellow flippers stay on the whole time; no people appear; eyes stay tiny black beads, no teeth show
     sfx: gentle lapping waves, a creak of the wooden boat, one big splash, fizzy bubbles
 
   - id: s2_fish_spin
+    keyframe_pick: 2
     duration: 5
     beat: Fish swirl
     # the fish are already in frame so they don't appear from nowhere
@@ -79,6 +81,7 @@ shots:
     sfx: soft underwater ambience, gentle bubbles rising, a quick fluttery swish of fins, a dizzy little "whoa" hum with no words
 
   - id: s3_pufferfish
+    keyframe_pick: 2
     duration: 5
     beat: Pufferfish
     # cause in frame: the fish right in front of his paw, not yet touched
@@ -105,6 +108,7 @@ shots:
     sfx: soft underwater ambience, a tiny soft "boop", a squeaky stretchy inflating sound, a surprised little gasp
 
   - id: s4_jellyfish
+    keyframe_pick: 1
     duration: 5
     beat: Jelly trampoline
     # cause in frame: the jellyfish right under his flippers, not yet touched
@@ -135,6 +139,7 @@ shots:
     sfx: soft underwater ambience, a squishy rubbery "boing" as the jellyfish bounces him, gentle bubbles, a delighted little gasp
 
   - id: s5_whale_spout
+    keyframe_pick: 3
     duration: 6
     beat: Whale spout
     # finale, above water: the whale's back and blowhole are in frame; the end frame locks him high
