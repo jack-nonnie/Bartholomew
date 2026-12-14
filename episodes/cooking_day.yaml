@@ -5,7 +5,7 @@ video_model: kling_v4                # LOCKED (standard)
 aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
-approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+approved: true                       # script approved 2026-12-14
 keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
 
 # STORY: Bartholomew makes a pizza. Ready -> dough toss flop -> too-hot sauce -> flour blow-back -> cheesy finale.
