@@ -265,6 +265,8 @@ def edit(ep_name: str, clips: list[Path], music_file: Path | None, xfade: float 
     grade = "eq=saturation=1.06:contrast=1.03,colorbalance=rs=0.02:bs=-0.02"
     inputs, filters = [], []
     durs = []
+    # per-shot `sfx_trim_db` (e.g. -5) turns a clip's native audio down, e.g. when the video model baked in music
+    trims = {sh["id"]: float(sh.get("sfx_trim_db", 0)) for sh in config.episode(ep_name)["shots"]}
     for i, c in enumerate(clips):
         inputs += ["-i", str(c)]
         d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -273,7 +275,7 @@ def edit(ep_name: str, clips: list[Path], music_file: Path | None, xfade: float 
         filters.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                        f"fps=24,format=yuv420p,{grade},setpts=PTS-STARTPTS[v{i}]")
         if has_audio(c):
-            gain = clip_gain_db(c)
+            gain = clip_gain_db(c) + trims.get(Path(c).stem, 0.0)
             filters.append(f"[{i}:a]aresample=48000,volume={gain:.1f}dB,asetpts=PTS-STARTPTS[a{i}]")
         else:
             filters.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{d}[a{i}]")

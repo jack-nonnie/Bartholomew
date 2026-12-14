@@ -24,6 +24,7 @@ setting: >-
 shots:
   - id: s1_footprint
     lock_clip: true
+    sfx_trim_db: -5               # this clip's native audio has baked-in music; keep it under the real track
     keyframe_pick: 1
     duration: 5
     beat: First footprint
@@ -50,6 +51,7 @@ shots:
 
   - id: s2_moon_bounce
     lock_clip: true
+    sfx_trim_db: -5               # this clip's native audio has baked-in music; keep it under the real track
     keyframe_pick: 2
     duration: 5
     beat: Moon bounce
@@ -77,6 +79,7 @@ shots:
 
   - id: s3_alien
     lock_clip: true
+    sfx_trim_db: -5               # this clip's native audio has baked-in music; keep it under the real track
     keyframe_pick: 1
     duration: 5
     beat: Tiny alien
@@ -106,6 +109,7 @@ shots:
 
   - id: s4_dust_angel
     lock_clip: true
+    sfx_trim_db: -5               # this clip's native audio has baked-in music; keep it under the real track
     keyframe_pick: 1
     duration: 5
     beat: Moon-dust angel

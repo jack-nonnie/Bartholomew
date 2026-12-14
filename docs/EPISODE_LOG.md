@@ -4,6 +4,35 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 9: Moon Day (2026-12-14)
+**Video:** `videos/bartholomew_moon_day.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + dreamy celesta/glockenspiel space music)
+**Approved keyframes:** `episodes/assets/moon_day/` (including the finale end frame)
+**Outfit:** a plain white puffy space vest and a clear round glass bubble helmet. Both stayed on in every clip.
+
+**Script changes at Gate 1:** none; approved as written.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | First footprint | 5s | A | The footprint and dust puff read. Arms-up cheer with an open-mouth grin instead of paws on the helmet. |
+| 2 | Moon bounce | 5s | B | The best shot: a high floaty jump and a soft landing. Neither keyframe was crouched; "bends his knees into a quick crouch" added to the motion (free) worked. |
+| 3 | Tiny alien | 5s | A | One alien, a cute wave; **no high-five** (their hands never touch). Kept. |
+| 4 | Moon-dust angel | 5s | A | The top-down angel outline formed clearly. |
+| 5 | Goodnight Earth | 6s | A (+ end frame A) | **Take 1: the Earth changed size in a weird way** ("the Earth slowly rises" in the motion). The user asked for a re-render; take 2 kept the Earth still ("like a painted backdrop") and worked. |
+
+**Spend:** about $2.13 (keyframes $1.08 over 12 images including 2 end frames, clips $0.80 including the s5 re-roll, music $0.25).
+
+**User notes:** (1) the Earth size change in s5 (fixed with a re-roll); (2) **HappyWan adds its own background music under the sound effects, which isn't wanted since music is added in `finish`.** Fixed for the future: the video prompt now asks for sound effects only with no music (built in). s1–s4 were kept with their baked-in music, turned down 5 dB via the new per-shot `sfx_trim_db`.
+
+**User verdict:** kept all clips after the rough cut ("Keep and finish"). Retro question asked; record the answer here.
+
+**Do differently next time**
+- Keep big background objects (planets, buildings) still; put the motion on the bear.
+- The style added unrequested floating soap bubbles in every frame. Say "no bubbles" in the setting if they're unwanted.
+- Interactions between two characters (the high-five) don't reliably land with HappyWan; use an end frame if the contact is the point.
+
+---
+
 ## Ep 8: Knight Day (2026-12-14)
 **Video:** `videos/bartholomew_knight_day.mp4` (24.6s, 1080×1080, **HappyWan Prime** native sound effects + medieval lute/recorder/fanfare music)
 **Approved keyframes:** `episodes/assets/knight_day/` (including the finale end frame)
