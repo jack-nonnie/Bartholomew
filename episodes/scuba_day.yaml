@@ -55,7 +55,6 @@ shots:
     sfx: gentle lapping waves, a creak of the wooden boat, one big splash, fizzy bubbles
 
   - id: s2_fish_spin
-    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Fish swirl
@@ -76,8 +75,10 @@ shots:
       follow them with his eyes and body, turning all the way around once as
       they circle, his yellow flippers kicking gently. Around the
       three-second mark the fish swim off to the side and he stops facing the
-      camera again, wobbling dizzily, his head swaying in small circles. He
-      finishes with a dizzy, happy closed-mouth smile.
+      camera again, clearly dizzy: his head sways in slow little circles, his
+      body tips gently left and then right, and his arms stretch out to the
+      sides to keep his balance. He finishes with a dizzy, happy closed-mouth
+      smile.
     camera: static full shot underwater, eye level, locked off, his whole body and the fish in frame
     continuity: only ONE school of the same small orange-and-white striped fish, no other fish appear; only ONE bear; the clear mask, the yellow air tank and the yellow flippers stay on; his fur stays curly caramel; no people appear; eyes stay tiny black beads behind the mask, no teeth show
     sfx: soft underwater ambience, gentle bubbles rising, a quick fluttery swish of fins, a dizzy little "whoa" hum with no words
@@ -143,7 +144,6 @@ shots:
     sfx: soft underwater ambience, a squishy rubbery "boing" as the jellyfish bounces him, gentle bubbles, a delighted little gasp
 
   - id: s5_whale_spout
-    use_end_frame: false             # end frames kept shrinking him (2 tries); start frame only
     keyframe_pick: 3
     duration: 6
     beat: Whale spout
@@ -165,8 +165,10 @@ shots:
     end_keyframe: >-
       {name} in the same place, the whale's back, the sea and the sky unchanged in size and position; the bear
       stays EXACTLY the same size as in the first image (same height, same width, NOT smaller: his head stays as
-      wide as in the first image, about a third of the whale's length; he is only moved UP, never shrunk), now lifted high up into the air, sitting on top of one tall straight column of white water spouting up from
-      the whale's blowhole, about twice his own height above the whale's back, a few sparkling water droplets
+      wide as in the first image, about a third of the whale's length; he is only moved UP, never shrunk), now lifted
+      a little way up, sitting on top of one short straight column of white water spouting up from the whale's
+      blowhole, about half his own height above the whale's back (there is plenty of sky above him for this, so he
+      does NOT need to be made smaller to fit); the horizon behind him stays open sea and the same pastel clouds, with NO land, NO buildings, NO trees and NO islands; both bright yellow swim flippers stay on his feet and are clearly visible, hanging down in front of the spout; a few sparkling water droplets
       around him; he raises his RIGHT paw (on the LEFT side of the image) in a happy wave, his other paw resting
       on his tummy; one eye closed in a wink behind the clear mask, a small soft closed-mouth smile with no teeth
     motion: >-
@@ -175,8 +177,8 @@ shots:
       painted backdrop; the whale never moves, dives or changes size. Within
       the first second one tall straight column of white water whooshes up out
       of the whale's blowhole right under {name} and lifts him high into the
-      air, sitting on top of the spout like a chair, about twice his own height
-      above the whale. Around the two-second mark he wobbles on top of the spout
+      air, sitting on top of the spout like a chair, about half his own height
+      above the whale; he stays exactly the same size the whole time. Around the two-second mark he wobbles on top of the spout
       with a surprised wide-eyed look, then breaks into a delighted grin as he
       balances there, bobbing gently up and down. Around the four-second mark
       he waves at the camera with one paw, and for the last second gives a slow
