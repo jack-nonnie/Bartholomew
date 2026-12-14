@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-14
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks A,B,B,A,B(+end B) approved 2026-12-14
 
 # STORY: Bartholomew becomes a knight. Helmet too big -> sword pops out of the stone ->
 # hobby-horse gallop -> toasts a marshmallow with a tiny dragon -> triumphant finale on the wall.
@@ -24,6 +24,7 @@ setting: >-
 
 shots:
   - id: s1_helmet
+    keyframe_pick: 1
     duration: 5
     beat: Too-big helmet
     keyframe: >-
@@ -46,6 +47,7 @@ shots:
     sfx: birds and a gentle breeze in a castle courtyard, a metallic clonk as the helmet slides down, a muffled "mmf!", a soft clink as he pushes it up
 
   - id: s2_sword_stone
+    keyframe_pick: 2
     duration: 5
     beat: Sword in the stone
     # physical gag: his paws already grip the handle in the first frame
@@ -71,6 +73,7 @@ shots:
     sfx: a straining "nnngh", a wooden scrape, a loud pop, a soft bump on the grass, a tiny triumphant fanfare-like "ooh"
 
   - id: s3_hobby_horse
+    keyframe_pick: 2
     duration: 5
     beat: Noble steed
     keyframe: >-
@@ -93,6 +96,7 @@ shots:
     sfx: little clip-clop hoof sounds from his feet, a playful "giddy-up"-style hum with no words, a skid on grass, a dizzy wobble
 
   - id: s4_dragon
+    keyframe_pick: 1
     duration: 5
     beat: Dragon snack
     # the dragon and the marshmallow are both in the first frame
@@ -119,6 +123,7 @@ shots:
     sfx: a curious sniff, a soft whoosh of a small flame, a sizzle, contented chewing, a happy "mmm"
 
   - id: s5_finale
+    keyframe_pick: 2
     duration: 6
     beat: Sir Bartholomew
     # finale: the end frame locks the pose, the wink and the closed-mouth smile
