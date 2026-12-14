@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-14
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks B,B,A,B,A(+end A) approved 2026-12-14
 
 # STORY: Bartholomew makes a pizza. Ready -> dough toss flop -> too-hot sauce -> flour blow-back -> cheesy finale.
 # OUTFIT (same in every shot): a small puffy white chef's hat, and a plain soft-pink apron tied
@@ -20,6 +20,7 @@ setting: >-
 
 shots:
   - id: s1_chef_ready
+    keyframe_pick: 2
     duration: 4
     beat: Chef ready
     keyframe: >-
@@ -42,6 +43,7 @@ shots:
     sfx: cozy kitchen ambience, a wooden spoon whooshing through the air, a confident little "hm!", a soft tap
 
   - id: s2_dough_toss
+    keyframe_pick: 2
     duration: 6
     beat: Dough flop
     # physical gag: the dough is already in his paws above his head
@@ -67,6 +69,7 @@ shots:
     sfx: kitchen ambience, a soft whoosh as the dough spins, a floppy splat, a muffled "mmf", a sheepish little hum
 
   - id: s3_hot_sauce
+    keyframe_pick: 1
     duration: 5
     beat: Too hot
     # the glass of milk is already on the counter for the payoff
@@ -91,6 +94,7 @@ shots:
     sfx: a gentle bubbling pot, a little slurp, a surprised "hoo hoo hoo!", fast fanning, gulping, a big relieved "ahhh"
 
   - id: s4_flour_blow
+    keyframe_pick: 2
     duration: 5
     beat: Flour poof
     # physical gag: the flour pile is right under his nose in the first frame
@@ -114,6 +118,7 @@ shots:
     sfx: a big puff of air, a soft floury poof, a tiny squeaky sneeze, quiet kitchen ambience
 
   - id: s5_pizza_finale
+    keyframe_pick: 1
     duration: 6
     beat: Cheesy finale
     # finale with an end frame that locks the bite, the wink and the closed-mouth smile
