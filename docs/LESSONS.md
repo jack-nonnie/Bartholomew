@@ -38,7 +38,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Use literal, physical pose wording, and say what is NOT happening yet.** "Standing on the rim, about to jump in" produced a bear already *in* the foam. "Standing on top of the wide wooden rim, completely dry and NOT yet in the water, knees bent" worked, after one floating miss.
 - **Always generate 2 variants per shot** (about $0.18). Roughly 1 in 3 first takes has a pose or framing problem. Variant B won all three shots in the second batch.
 - **The character description must not contradict the personality.** "No visible mouth stitching" fought against "big smiles". It now reads: "no stitched mouth at rest (a small soft mouth appears only when he smiles, laughs or gasps)".
-- Nano Banana 2.1 output is 768×1376 at 1K (9:16). For 1:1 the first square episode should check the size and that Kling keeps the square shape (Kling v4 has no aspect input; it follows the start image). That's plenty for 720p video.
+- Nano Banana 2.1 output is 768×1376 at 1K (9:16). For 1:1 (checked on New York): keyframes are 1024×1024, Kling keeps the square (940×940 clips) and the final is 1080×1080. Earlier note: check the size and that Kling keeps the square shape (Kling v4 has no aspect input; it follows the start image). That's plenty for 720p video.
 
 ## Video generation
 - **Per-shot personality:** a shot can set `personality:` (e.g. `sleepy` for a nap finale). It changes the performance text for that shot only. *(built in)*
@@ -57,6 +57,7 @@ This is a living document. **Read it before starting any episode**, and **append
   - **Hidden body parts get invented:** lying on his back, his chest was out of view; when he stood up, a white fluffy chest patch appeared. Prefer keyframes that show his front, and the continuity line now names his chest, tummy and back. *(built in: `studio/prompts.py`)*
   - **Counts:** "exactly one small red crab" still gave a second crab. "Only ONE crab in the entire scene at all times, no other crab ever appears" fixed it, and the built-in line now says no extra animals or copies of props appear. *(built in)*
 - **End frames work** (Ski Day chairlift scoop, a mechanical gag): giving Kling both the first and last frame (`end_keyframe:` → `end_image_url`) produced a clean scoop with one chair, first try. **Make the end frame as a short direct edit of the start frame** ("Edit the FIRST image. Keep everything identical. Change only: …", refs = [start frame, style ref]). The long full-scene prompt with the start frame as a middle reference failed 4 times: the chair stayed put and the bear stood beside it. *(built in: `prompts.end_keyframe_prompt`, `keyframes --end-only`)*
+- **The end frame locked the finale's closed-mouth wink** (New York s5), but Kling still added a mid-clip pop-up above the ferry railing. For a bear standing behind a rail/counter, say "stays at the same height behind the railing, never rises or jumps".
 - **Big grins show teeth and fast camera moves bring googly eyes** (Ski Day s5, both takes). For finales, ask for a "small soft closed-mouth smile, no teeth" and a static camera, or lock the final pose with an end frame.
 - **A push-in camera can swallow the action.** Use a static camera with "the whole bench in frame" when the beat is a body movement.
 - Kling sometimes swaps a topple for something bigger: a cartwheel tumble in the warm-up, or flying over the *front* of the treadmill. These were fun and kept, but if direction matters, state it ("falls backward off the rear end").
@@ -83,6 +84,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Before sending anything visual, look at it yourself first**, using a grid or contact sheet. Twice I caught problems before the user saw them: styles too similar, and a floating bear.
 - **The user spots small glitches** and wants them fixed. Treat every continuity glitch as a defect and offer the re-roll before `finish`, instead of judging it "minor" for them. *(built in: skill step 4)*
 - Tell the user honestly when results miss the brief, then fix them cheaply before asking for a decision.
+- **Offer a rough cut before deciding on re-rolls** (New York): concatenating the raw clips (no music, free) lets the user judge real motion; they kept a clip the contact sheet made look worse.
 - Run tests on 2 representative shots (one calm, one action-heavy) before spending on a full episode.
 
 ## Open ideas (try these, then record the result above)

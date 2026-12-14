@@ -21,6 +21,7 @@ setting: >-
 shots:
   - id: s1_arrival
     keyframe_pick: 2
+    lock_clip: true
     duration: 5
     beat: Arrival
     keyframe: >-
@@ -48,6 +49,7 @@ shots:
 
   - id: s2_taxi
     keyframe_pick: 2
+    lock_clip: true
     duration: 4
     beat: Taxi whoosh
     # physical gag: the cause (the ONE taxi) is in the keyframe, already approaching
@@ -75,6 +77,7 @@ shots:
 
   - id: s3_pigeon
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Pigeon hat
     # the pigeon is already in the keyframe, next to him on the bench
@@ -102,6 +105,7 @@ shots:
 
   - id: s4_subway_grate
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Subway grate puff
     # physical gag: the cause (the grate) is in the keyframe, right in front of his feet
@@ -131,6 +135,7 @@ shots:
 
   - id: s5_liberty
     keyframe_pick: 2
+    lock_clip: true
     duration: 6
     beat: Liberty pose
     # finale with an end frame that locks the pose and the closed-mouth smile

@@ -4,6 +4,34 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 6: New York (2026-12-11 to 12-14)
+**Video:** `videos/bartholomew_new_york.mp4` (23.6s, **1080×1080, the first square episode**, Kling native sound effects + jazzy big-city music)
+**Approved keyframes:** `episodes/assets/new_york/` (including the Liberty end frame)
+**Outfit:** a small bright-red baseball cap and a small brown vintage camera on a strap around his neck. Both stayed on in every clip.
+
+**Script changes at Gate 1:** the user asked for a more creative idea than the giant pretzel. Options: breakdance (recommended), subway grate puff, pizza slice. The user picked the **subway grate**. The pigeon shot moved to 3rd so the two wind gags (taxi, grate) aren't back to back.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Arrival: gazes up at the skyscrapers, plops onto his bottom | 5s | B | He didn't really lean back to look up; he wobbled sideways, kicked a leg and plopped. Still reads. Kept. |
+| 2 | Taxi whoosh: hails it, the gust spins him | 4s | B | One taxi (good). The taxi filled the frame, the spin was a blur and he ended with a flat face, no shrug. Kept. |
+| 3 | Pigeon hat: pigeon lands on his cap | 5s | A | Clean first try, one pigeon. |
+| 4 | Subway grate: fur puffs into a giant fluffball | 5s | A | The best gag; clean first try. |
+| 5 | Liberty pose: cone raised like a torch, wink | 6s | B (+ end frame B) | About 1s in he suddenly pops up taller above the railing, then sinks back. The end frame locked the closed-mouth wink. The user saw the rough cut and kept it. |
+
+**Spend:** about $5.25 (keyframes $1.08 over 12 images including 2 end frames, clips $3.92, music $0.25). No re-rolls, the cheapest episode yet.
+
+**User verdict:** "Keep all clips" after watching the rough cut. *(Ask what they loved and what to change. Ski Day feedback is also still open.)*
+
+**Do differently next time**
+- Showing a quick **rough cut** (the clips concatenated, no music) before deciding on re-rolls helped: the user judged from the real motion, not the contact sheet. Offer it by default.
+- A short "gazes up" or "glances back" beat at the start of a shot tends to get skipped or turned into something else; put the key beat in the first 1–2s.
+- City scenes fill up with taxis in the background; the "only ONE taxi" line still kept the gag taxi single.
+- Standing behind a railing: add "stays at the same height behind the railing, never rises" to stop the pop-up.
+
+---
+
 ## Ep 5: Ski Day (2026-12-07)
 **Video:** `videos/bartholomew_ski_day.mp4` (23.6s, 1080×1920, Kling native sound effects + sleigh-bell/marimba winter music). The last vertical episode: the series switched to 1:1 square afterwards.
 **Approved keyframes:** `episodes/assets/ski_day/` (including the chairlift end frame)
