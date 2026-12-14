@@ -1,7 +1,7 @@
 title: Knight Day
 style: film3d_bear_storybook_world   # LOCKED series look
 image_model: nano_banana_21          # LOCKED
-video_model: kling_v45               # USER ASKED for a different video model: bake-off kling_v45 vs happywan_prime on s2, then the winner goes here
+video_model: happywan_prime          # USER PICK 2026-12-14 after the s2 test (Kling 4.5 Preview not open to API yet)
 aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
@@ -48,6 +48,7 @@ shots:
 
   - id: s2_sword_stone
     keyframe_pick: 2
+    lock_clip: true
     duration: 5
     beat: Sword in the stone
     # physical gag: his paws already grip the handle in the first frame
