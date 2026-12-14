@@ -1,0 +1,151 @@
+title: Knight Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: kling_v45               # USER ASKED for a different video model: bake-off kling_v45 vs happywan_prime on s2, then the winner goes here
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY: Bartholomew becomes a knight. Helmet too big -> sword pops out of the stone ->
+# hobby-horse gallop -> toasts a marshmallow with a tiny dragon -> triumphant finale on the wall.
+# OUTFIT (every shot): a plain sky-blue knight's tabard (a sleeveless tunic over his tummy,
+# no emblem, no letters). From the end of s1: a small shiny silver open-face knight helmet
+# with one red feather plume, covering the top of his head and ears, his whole face showing.
+# Props: one wooden toy sword (s2 onward, except s3 where he rides the hobby horse).
+
+setting: >-
+  a sunny storybook castle courtyard with round pastel-pink and butter-yellow stone
+  towers with pointy mint-green roofs, plain colorful triangle flags with no emblems
+  fluttering on the towers, soft green grass, a few rounded cobblestones and puffy white
+  clouds in a blue sky; no people in the scene; no readable letters, words, numbers or
+  logos anywhere
+
+shots:
+  - id: s1_helmet
+    duration: 5
+    beat: Too-big helmet
+    keyframe: >-
+      {name} wearing a plain sky-blue knight's tabard over his tummy, standing
+      on the grass in the castle courtyard, facing the camera, his whole body
+      visible from head to feet; he holds one small shiny silver open-face
+      knight helmet with a single red feather plume up above his head with
+      both paws, an excited proud look; his head is still bare and the helmet
+      has NOT yet been put on
+    motion: >-
+      Within the first second {name} lowers the silver helmet onto his head.
+      It is too loose: it slides right down over his eyes and nose until only
+      his chin shows below it, the red plume wobbling. He freezes and staggers
+      one small step to the side, arms out. Around the three-second mark he
+      pushes the helmet back up with both paws so his face shows again, the
+      helmet now sitting on top of his head over his ears. For the last second
+      he gives the camera a proud closed-mouth smile and a little nod.
+    camera: static full shot, eye level, his whole body from head to feet and the courtyard behind him in frame
+    continuity: there is only ONE helmet in the entire scene at all times; it ends up on his head, open at the front so his whole face shows; the plain sky-blue tabard stays on; no people appear; he stays standing on the grass, never jumps; no teeth show; eyes stay tiny black beads
+    sfx: birds and a gentle breeze in a castle courtyard, a metallic clonk as the helmet slides down, a muffled "mmf!", a soft clink as he pushes it up
+
+  - id: s2_sword_stone
+    duration: 5
+    beat: Sword in the stone
+    # physical gag: his paws already grip the handle in the first frame
+    keyframe: >-
+      {name} wearing the plain sky-blue tabard and the small shiny silver
+      open-face helmet with one red feather plume, his whole face showing,
+      standing on the grass in the castle courtyard beside one big round grey
+      boulder, his whole body visible from head to feet, seen from the side
+      at three-quarters so his face is visible; one wooden toy sword is stuck
+      blade-down in the top of the boulder, and both his paws grip its handle,
+      feet braced, a determined straining face; the sword is still stuck in
+      the stone and has NOT yet come out
+    motion: >-
+      {name} pulls hard on the sword handle with both paws, leaning back and
+      straining, his little legs braced and wobbling, for two seconds. Around
+      the two-second mark the sword suddenly pops out of the boulder all at
+      once. He flies backward and plops down onto his bottom on the grass,
+      still holding the sword up in both paws. The boulder stays where it is.
+      For the last second he looks at the sword in his paws with wide amazed
+      eyes, then up at the camera with a delighted closed-mouth grin.
+    camera: static full shot, eye level, the bear, the whole boulder and the sword in frame with room behind him for the fall
+    continuity: there is only ONE sword and ONE boulder in the entire scene at all times; the sword stays a plain wooden toy sword and never breaks; the boulder never moves or cracks; the silver helmet stays on his head with his face showing and the plain sky-blue tabard stays on; he falls backward and stays sitting on the grass in frame; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a straining "nnngh", a wooden scrape, a loud pop, a soft bump on the grass, a tiny triumphant fanfare-like "ooh"
+
+  - id: s3_hobby_horse
+    duration: 5
+    beat: Noble steed
+    keyframe: >-
+      {name} wearing the plain sky-blue tabard and the small shiny silver
+      open-face helmet with one red feather plume, his whole face showing,
+      standing on the grass in the castle courtyard facing the camera, his
+      whole body visible from head to feet; he straddles one wooden hobby
+      horse (a stick with a soft white plush horse head with a yarn mane) held
+      in front of him with both paws, the end of the stick on the grass behind
+      him; an eager ready-to-go look; he has NOT yet started to gallop
+    motion: >-
+      Within the first second {name} starts galloping on the hobby horse,
+      bouncing up and down in a happy little circle on the grass, the red
+      plume bobbing and the tabard flapping. He makes one full circle and
+      comes back facing the camera. Around the three-second mark he skids to
+      a sudden stop, wobbles dizzily side to side with his eyes rolling in
+      tiny circles, then steadies himself and gives the camera a proud nod.
+    camera: static full shot, eye level, wide enough that the whole circle stays in frame
+    continuity: there is only ONE hobby horse in the entire scene at all times; it stays a stick toy with a plush head and never becomes a real horse; the silver helmet stays on his head with his face showing and the plain sky-blue tabard stays on; no sword in this shot; no people or animals appear; eyes stay tiny black beads, no teeth show
+    sfx: little clip-clop hoof sounds from his feet, a playful "giddy-up"-style hum with no words, a skid on grass, a dizzy wobble
+
+  - id: s4_dragon
+    duration: 5
+    beat: Dragon snack
+    # the dragon and the marshmallow are both in the first frame
+    keyframe: >-
+      {name} wearing the plain sky-blue tabard and the small shiny silver
+      open-face helmet with one red feather plume, his whole face showing,
+      standing on the grass in the castle courtyard on the left side of the
+      frame, facing right toward one small round friendly mint-green baby
+      dragon with tiny wings, about the same height as him, sitting on the
+      grass on the right; {name} holds the wooden toy sword out with both paws,
+      one fluffy white marshmallow stuck on its tip, held in front of the
+      dragon's snout; a brave but nervous look; the dragon has NOT yet
+      breathed any fire
+    motion: >-
+      The little dragon sniffs the marshmallow, then puffs out one small soft
+      orange flame that wraps around the marshmallow only. {name} flinches
+      with his eyes squeezed shut. Around the two-second mark the flame stops
+      and the marshmallow is toasted golden brown. He opens his eyes, pulls
+      the sword back, takes the marshmallow off with his paw and pops it into
+      his mouth, chewing with round puffed cheeks and a blissful look. For the
+      last second he gives the dragon a happy little nod.
+    camera: static medium-wide shot, eye level, the bear and the dragon both fully in frame side by side
+    continuity: there is only ONE dragon and ONE marshmallow in the entire scene at all times; the flame is small and only touches the marshmallow, never the bear; his fur stays clean caramel with no soot; the silver helmet stays on his head with his face showing and the plain sky-blue tabard stays on; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a curious sniff, a soft whoosh of a small flame, a sizzle, contented chewing, a happy "mmm"
+
+  - id: s5_finale
+    duration: 6
+    beat: Sir Bartholomew
+    # finale: the end frame locks the pose, the wink and the closed-mouth smile
+    keyframe: >-
+      {name} wearing the plain sky-blue tabard and the small shiny silver
+      open-face helmet with one red feather plume, his whole face showing,
+      standing on top of a low pastel stone castle wall with rounded
+      battlements, facing the camera, his whole body visible from head to
+      feet, the castle towers and blue sky behind him; he holds the wooden toy
+      sword down at his side in his right paw; a proud calm look; he has NOT
+      yet raised the sword
+    end_keyframe: >-
+      {name} in the same place, now holding the wooden toy sword straight up
+      high above his head in his right paw, his left fist on his hip, chest
+      puffed out, one eye closed in a wink, a small soft closed-mouth smile
+      with no teeth
+    motion: >-
+      Within the first second {name} puffs out his chest. Then he slowly raises
+      the wooden sword straight up high above his head as the flags flutter
+      behind him and a few sparkles twinkle around the sword tip. Around the
+      three-second mark he plants his other fist on his hip in a proud heroic
+      pose. For the last second he gives the camera a slow wink with a small
+      soft closed-mouth smile.
+    camera: static full shot, slightly low angle, locked off, his whole body, the wall and the towers in frame
+    continuity: there is only ONE sword; he stays standing on top of the wall at the same height, never jumps; the silver helmet stays on his head with his face showing and the plain sky-blue tabard stays on; no people appear; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: a breeze, flags flapping, a soft sparkle chime, a triumphant little "hm!"
+
+music:
+  duration: 26
+  mood: playful medieval storybook adventure music with lute, recorder, tabor drum and a small brass fanfare, bouncy and funny, building to a triumphant heroic finale
