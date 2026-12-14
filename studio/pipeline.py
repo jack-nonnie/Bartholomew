@@ -243,6 +243,21 @@ def music(ep_name: str) -> Path:
 
 # ---------- step 5: edit ----------
 
+SFX_TARGET_MEAN_DB = -21.0   # Kling's typical native-audio level; quieter models (HappyWan ~-30) get lifted
+
+
+def clip_gain_db(clip: Path) -> float:
+    """Gain that brings a clip's native audio to the Kling-like mean level, without pushing peaks past -1 dB."""
+    r = subprocess.run(["ffmpeg", "-i", str(clip), "-af", "volumedetect", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    try:
+        mean = float(r.split("mean_volume:")[1].split("dB")[0])
+        peak = float(r.split("max_volume:")[1].split("dB")[0])
+    except (IndexError, ValueError):
+        return 0.0
+    return max(0.0, min(SFX_TARGET_MEAN_DB - mean, -1.0 - peak))
+
+
 def edit(ep_name: str, clips: list[Path], music_file: Path | None, xfade: float = 0.4) -> Path:
     """Scale to the episode's frame (1080x1920 or 1080x1080), crossfade clips, grade, mix music under SFX."""
     out = config.out_dir(ep_name) / "final.mp4"
@@ -258,7 +273,8 @@ def edit(ep_name: str, clips: list[Path], music_file: Path | None, xfade: float 
         filters.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                        f"fps=24,format=yuv420p,{grade},setpts=PTS-STARTPTS[v{i}]")
         if has_audio(c):
-            filters.append(f"[{i}:a]aresample=48000,asetpts=PTS-STARTPTS[a{i}]")
+            gain = clip_gain_db(c)
+            filters.append(f"[{i}:a]aresample=48000,volume={gain:.1f}dB,asetpts=PTS-STARTPTS[a{i}]")
         else:
             filters.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{d}[a{i}]")
     v, a, offset = "v0", "a0", 0.0

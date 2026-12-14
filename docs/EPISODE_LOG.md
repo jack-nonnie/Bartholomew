@@ -4,6 +4,34 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 8: Knight Day (2026-12-14)
+**Video:** `videos/bartholomew_knight_day.mp4` (24.6s, 1080×1080, **HappyWan Prime** native sound effects + medieval lute/recorder/fanfare music)
+**Approved keyframes:** `episodes/assets/knight_day/` (including the finale end frame)
+**Outfit:** a plain sky-blue knight's tabard and a small silver open-face helmet with a red feather plume. Both stayed on in every clip.
+**Video model: the first episode not made with Kling.** The user asked for a different video model. We planned a bake-off on s2 between Kling 4.5 Preview and HappyWan Prime, but Kling 4.5 Preview returned 403 "API access is currently unavailable" (launch day). HappyWan's test clip was good, so the user picked it for the whole episode.
+
+**Script changes at Gate 1:** the user swapped the Comic Con idea for "Bartholomew becomes a knight" before approving. No wording changes after that.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Too-big helmet: it slides over his eyes, he pushes it up | 5s | A | Neither keyframe kept the helmet in his paws; both had it touching his head already. The slide-down still read clearly. |
+| 2 | Sword in the stone: it pops out, he plops onto his bottom | 5s | B | The best gag. Glitch: brown suede foot pads appear when he sits (the keyframe hid his soles). Kept. |
+| 3 | Stick-horse gallop, skid, dizzy wobble | 5s | B | A trot more than a bouncy gallop; a small wobble; his back turns to the camera for about 1s. Kept. |
+| 4 | Baby dragon toasts his marshmallow, he eats it | 5s | A | The flame, the toasting and the eating all read. The wooden sword's shape drifts slightly. Kept. |
+| 5 | Sir Bartholomew: sword raised on the castle wall, wink | 6s | B (+ end frame B) | The end frame locked the pose. |
+
+**Spend:** about $1.98 (keyframes $1.08 over 12 images including 2 end frames, clips $0.65 at $0.125 per 5s, music $0.25; Kling 4.5's refused request was probably not billed). **The cheapest episode yet, about 60% under the Kling episodes.**
+
+**User verdict:** kept all clips after the rough cut ("Keep all and finish"). Retro question asked; record the answer here.
+
+**Do differently next time**
+- HappyWan's native audio is about 9 dB quieter than Kling's; the first mix came out at a mean of −25 dB. Fixed in code: `edit` now raises each clip's audio toward a −21 dB mean, capped so peaks stay under −1 dB.
+- Name his feet in `continuity:` when he sits or falls ("round flat padless feet in the same curly fur, no foot pads").
+- For a bouncy action with HappyWan, ask for it more strongly ("big high bounces, both feet leave the ground") and keep him facing the camera.
+
+---
+
 ## Ep 7: Cooking Day (2026-12-14)
 **Video:** `videos/bartholomew_cooking_day.mp4` (24.6s, 1080×1080, Kling native sound effects + Italian-style mandolin/accordion kitchen music)
 **Approved keyframes:** `episodes/assets/cooking_day/` (including the finale end frame)

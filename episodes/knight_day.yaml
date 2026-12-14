@@ -24,6 +24,7 @@ setting: >-
 
 shots:
   - id: s1_helmet
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Too-big helmet
@@ -74,6 +75,7 @@ shots:
     sfx: a straining "nnngh", a wooden scrape, a loud pop, a soft bump on the grass, a tiny triumphant fanfare-like "ooh"
 
   - id: s3_hobby_horse
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Noble steed
@@ -97,6 +99,7 @@ shots:
     sfx: little clip-clop hoof sounds from his feet, a playful "giddy-up"-style hum with no words, a skid on grass, a dizzy wobble
 
   - id: s4_dragon
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Dragon snack
@@ -124,6 +127,7 @@ shots:
     sfx: a curious sniff, a soft whoosh of a small flame, a sizzle, contented chewing, a happy "mmm"
 
   - id: s5_finale
+    lock_clip: true
     keyframe_pick: 2
     duration: 6
     beat: Sir Bartholomew
