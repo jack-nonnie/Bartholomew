@@ -1,0 +1,181 @@
+title: Bear Buddies
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: happywan_prime          # series default since 2026-12-14
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY: Bartholomew wanders into a wild river valley and meets a real bear family.
+# Spots them and waves shyly -> the giant mama bear sniffs him and nudges him onto his bottom ->
+# he joins the cubs scratching their backs on a pine tree -> mama stands up tall on her hind legs and
+# he stretches up on tiptoe to match her -> finale: a cozy nap snuggled against mama's side, wink.
+# OUTFIT (every shot): a small mustard-yellow bandana neckerchief. Nothing on his head.
+# REAL BEARS: rendered as realistic wild brown bears (nature-documentary fur), clearly NOT teddy bears,
+# so the joke is the contrast: a tiny caramel plush among huge real bears. Always gentle and friendly:
+# mouths closed, no teeth, claws not shown off. The cubs are darker and bigger than him so they never
+# blend with him. Prompts call them "mama bear" and "cubs", never just "the bear" (that word means him).
+
+cast:
+  mama: >-
+    one huge real wild grizzly brown bear, a gentle mother bear, rendered like a real animal in a
+    nature documentary and NOT a teddy bear or a toy: a massive rounded body with a big muscular
+    shoulder hump, thick shaggy straight coat of coarse dark chocolate-brown fur with soft golden-tipped
+    guard hairs that glow along her back in the sunlight, a broad dish-shaped face with a lighter tawny
+    muzzle, a big wet black nose, small round furry ears and small kind dark-brown eyes; her mouth is
+    closed with a calm, friendly, curious expression and no teeth showing; she is enormous next to him:
+    her head alone is bigger than his whole body and standing on all fours her back is about four times
+    his height
+  cubs: >-
+    exactly TWO real wild brown bear cubs, playful twins rendered like real animals in a nature
+    documentary and NOT teddy bears or toys: fluffy round bodies with thick straight dark
+    chocolate-brown fur (darker and fuzzier than his curly caramel fur), each with a thin cream-white
+    collar marking around the neck, small round ears, little black noses and bright curious dark eyes,
+    mouths closed; each cub is about one and a half times his size
+
+setting: >-
+  a wild storybook river valley in early summer: a sunny meadow of soft long green grass dotted with
+  tiny white daisies, purple lupines and clumps of wild blueberry bushes; a few tall pine trees with
+  rough reddish bark and layered deep-green boughs; a clear shallow river sparkling turquoise over
+  smooth round grey stones in the middle distance; a big mossy fallen log at the edge of the meadow;
+  rolling forested hills behind, and soft blue snow-capped mountains far away under a bright pastel
+  sky with puffy white clouds; warm golden sunlight with long soft shadows and drifting dandelion
+  fluff catching the light; no people; no readable letters, words, numbers or logos anywhere
+
+shots:
+  - id: s1_spotted
+    duration: 5
+    beat: Spotted!
+    keyframe: >-
+      {name} wearing a small mustard-yellow bandana neckerchief knotted at the side of his neck with
+      two little tails sticking out, standing in the long meadow grass in the lower right of the frame,
+      facing the camera, his whole body visible from head to feet, holding one little white daisy in
+      his right paw and sniffing it with a happy dreamy look; behind him on the left, in the middle
+      distance by the sparkling river, stands {mama} on all fours, with {cubs} sitting in the grass
+      beside her front legs, all three looking calmly toward him; the bear family is in full view and
+      clearly much bigger than him even far away; warm golden sunlight rims his curly fur; he has NOT
+      yet noticed the bear family behind him
+    motion: >-
+      The bear family stays in the same spot by the river for the whole shot and the background stays
+      perfectly still; only the mama bear's ears twitch and the cubs tilt their heads curiously.
+      For the first second {name} sniffs his little daisy happily. Around the one-second mark his round
+      ears perk up, he slowly turns his head and shoulders to peek back over his shoulder and sees the
+      huge mama bear and her two cubs, and he freezes mid-sniff, his whole body going stiff. Around
+      the three-second mark he turns back to the camera with a big amazed gasp, his tiny eyes wide and
+      his mouth a small round "o", the daisy trembling in his paw. For the last second he turns back
+      toward the bears and gives them a shy little wave with his free paw, rocking up onto his toes,
+      ending with a hopeful closed-mouth smile.
+    camera: static full shot, eye level, locked off, him in the foreground and the whole bear family in frame
+    continuity: the mama bear and the cubs stay where they are by the river and never come closer; only ONE mama bear, {mama}, and only TWO cubs, {cubs}, in the entire scene at all times, no other bears ever appear; the real bears keep their straight dark-brown fur and never turn into teddy bears; the mustard-yellow neckerchief stays on; nothing on his head; only ONE daisy, in his right paw; eyes stay tiny black beads, no teeth show
+    sfx: a gentle breeze through long grass, the soft burble of the river, distant birdsong, a tiny surprised gasp
+
+  - id: s2_big_sniff
+    duration: 5
+    beat: The big sniff
+    # cause in frame: mama's nose is already right at his tummy
+    keyframe: >-
+      {name} wearing the small mustard-yellow bandana neckerchief, standing very stiffly in the meadow
+      grass on the right of the frame, facing the camera at a slight three-quarter angle so his face
+      and front are visible, his whole body visible from head to feet, arms pressed straight down by his
+      sides, eyes wide and nervous with a tiny wobbly smile; on the left of the frame is {mama}, her
+      enormous head lowered right down to his level so her big wet black nose is just a few inches from
+      his tummy, her body filling the left side of the frame and her shoulder hump rising out of frame
+      above, her mouth closed and her small kind eyes looking at him curiously; sunlight glows on the
+      golden tips of her fur; she has NOT touched him yet
+    motion: >-
+      The mama bear stays standing on all fours in the same spot with her head low for the whole shot;
+      her mouth stays closed and no teeth ever show. For the first two seconds her big black nose
+      twitches as she gives him three long slow sniffs from his tummy up to his face, and each sniff
+      ruffles his curly fur and makes the tails of his neckerchief flutter, while {name} stays frozen
+      stiff with his eyes getting wider and wider. Around the two-and-a-half-second mark she gives him
+      one gentle boop on the tummy with the tip of her nose, and he wobbles backward and plops down
+      onto his round bottom in the soft grass, legs out in front of him, facing the camera. He blinks,
+      looks up at her huge friendly face, and breaks into a big delighted closed-mouth grin at the
+      camera.
+    camera: static medium-wide shot, eye level, locked off, his whole body and the mama bear's head and front legs in frame
+    continuity: only ONE mama bear, {mama}, her mouth always closed, no teeth and no claws shown, she stays the same enormous size and never turns into a teddy bear; no cubs and no other bears in this shot; the mustard-yellow neckerchief stays on; nothing on his head; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads, no teeth show
+    sfx: three deep, snuffly bear sniffs, a soft whoosh of breath, a soft "boop", a soft thump on the grass, a gentle breeze
+
+  - id: s3_back_scratch
+    duration: 5
+    beat: Back scratch
+    # all three already have their backs against the trunk, fronts to camera
+    keyframe: >-
+      {name} wearing the small mustard-yellow bandana neckerchief, standing on his hind legs in the
+      grass with his back pressed against the rough reddish bark of one tall pine tree trunk, in the
+      middle of the frame, facing the camera, his whole body visible from head to feet; on both sides
+      of him stand {cubs}, one cub on his left and one on his right, also standing up on their hind
+      legs with their backs pressed against the same trunk and facing the camera, the cubs taller and
+      darker than him; all three have their eyes half closed and dreamy, about to scratch; dappled
+      sunlight falls through the pine boughs; nobody is wiggling yet
+    motion: >-
+      The pine tree stays rooted in the same spot and never moves. Within the first second the two
+      cubs start wiggling their backs up and down against the rough bark with blissful scrunched-up
+      faces, their fluffy dark fur bunching up. {name} peeks at the cub on his left, then the cub on
+      his right, and copies them: he rubs his back up and down the trunk in a big happy wiggle, his
+      tummy jiggling, his knees bending and straightening, his round ears flopping and the tails of
+      his neckerchief bouncing, a few loose pine needles drifting down around them. Around the
+      three-and-a-half-second mark all three stop together and sigh with relief, and he looks at the
+      camera with a blissful closed-eye smile.
+    camera: static full shot, eye level, locked off, the trunk and all three of them in frame from head to feet
+    continuity: only TWO cubs, {cubs}, one on each side of him, and no other bears ever appear; the cubs keep their straight dark chocolate-brown fur and stay bigger and darker than him, they never turn into teddy bears; only ONE pine tree in the foreground; the mustard-yellow neckerchief stays on; nothing on his head; his back is the same curly caramel fur as the rest of him; eyes stay tiny black beads, no teeth show
+    sfx: a scratchy rustle of fur against rough bark, soft creaks of the pine trunk, a few pine needles pattering down, three contented little sighs
+
+  - id: s4_stand_tall
+    duration: 5
+    beat: Stand tall
+    keyframe: >-
+      {name} wearing the small mustard-yellow bandana neckerchief, standing on all four paws in the
+      meadow grass on the right of the frame like a little bear, side-on but with his head turned to
+      face the camera so his face is visible, his whole body visible; beside him on the left, a few
+      steps away, is {mama}, also on all fours, side-on, her whole body in frame from nose to tail and
+      paws to back, with plenty of open sky above both of them; her mouth is closed and she looks out
+      across the valley; both of them are on all fours and have NOT stood up yet
+    motion: >-
+      The background stays perfectly still. Within the first two seconds the mama bear slowly rises up
+      onto her hind legs and stands tall and enormous, her front paws hanging relaxed in front of her
+      chest, her nose lifted to sniff the breeze, her mouth closed and calm, staying in the same spot.
+      {name} watches her rise with a wide-eyed "wow", then scrambles up onto his hind legs too and
+      stretches as tall as he possibly can: up on the very tips of his toes, both arms reaching straight
+      up over his head, his tummy stretched long, wobbling. He still only reaches about as high as her
+      knee. Around the four-second mark he wobbles left and right, nearly tips over, catches his
+      balance, and grins proudly at the camera.
+    camera: static wide shot, eye level, locked off, wide enough that the mama bear's whole body stays in frame when she stands up
+    continuity: only ONE mama bear, {mama}, she stays the same enormous size, always mouth closed, no teeth, paws relaxed; she never turns into a teddy bear; no cubs and no other bears in this shot; he stays the same size; the mustard-yellow neckerchief stays on; nothing on his head; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads, no teeth show
+    sfx: a gentle breeze, rustling grass, a deep snuffly bear sniff of the air, a little effortful "nnngh" as he stretches, a soft wobbly hop
+
+  - id: s5_nap_pile
+    duration: 6
+    beat: Bear nap
+    # finale: the end frame locks the closed-mouth wink
+    keyframe: >-
+      {name} wearing the small mustard-yellow bandana neckerchief, sitting in the soft meadow grass at
+      golden sunset, facing the camera, his whole body visible, snuggled against the furry belly of
+      {mama}, who lies curled up on her side asleep behind him, her huge body curving around him like
+      a big cozy brown sofa, her eyes closed and her mouth closed; {cubs} lie asleep curled up against
+      her on either side of him, their eyes closed; the sky glows peach, rose-pink and lavender, the
+      pine trees and mountains are softly silhouetted, and warm low sunlight makes every fur tip glow;
+      {name} is awake, giving a big sleepy stretch with both arms up and his eyes half closed; he has
+      NOT lain down yet
+    end_keyframe: >-
+      {name} in the same place, the bear family, the sunset sky and the glowing light unchanged and he
+      is exactly the same size, now leaning back snuggled into the mama bear's furry belly with both
+      paws resting on his round tummy, one eye closed in a slow wink at the camera and a small soft
+      closed-mouth smile with no teeth
+    motion: >-
+      The sleeping bear family and the sunset background stay perfectly still for the whole shot except
+      for slow gentle breathing: the mama bear's huge side slowly rises and falls and the cubs' fluffy
+      backs rise and fall too; their eyes stay closed and their mouths stay closed. For the first two
+      seconds {name} finishes his big sleepy stretch with a small closed-mouth yawn. Then he slowly leans
+      back and sinks into the mama bear's thick soft fur like a cushion, wiggles once to get comfy, and
+      rests both paws on his round tummy. For the last second he turns to the camera and gives a slow,
+      cozy wink with a small soft closed-mouth smile.
+    camera: static full shot, eye level, locked off, him and the whole sleeping bear family in frame
+    continuity: only ONE mama bear, {mama}, and only TWO cubs, {cubs}, all asleep and never waking or moving away; no other bears ever appear; the real bears keep their straight dark-brown fur and never turn into teddy bears; he stays sitting in the same spot and the same size; the mustard-yellow neckerchief stays on; nothing on his head; his feet are round flat padless feet in the same curly caramel fur, no foot pads; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: a gentle evening breeze, soft crickets, slow deep sleepy bear breathing, a tiny soft yawn, a contented little sigh
+
+music:
+  duration: 26
+  mood: warm gentle outdoorsy adventure music with plucky acoustic guitar, soft pizzicato strings, a playful bassoon and light woodland percussion, curious and friendly, growing into a cozy lullaby-like ending at sunset
