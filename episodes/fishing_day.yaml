@@ -95,6 +95,7 @@ shots:
     sfx: gentle pond ambience, a soft sleepy snore, a sudden plop of the bobber, a creak of the rod bending, a surprised little gasp
 
   - id: s3_tug
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Tug-of-war
