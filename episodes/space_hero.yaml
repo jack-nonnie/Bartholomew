@@ -64,9 +64,10 @@ cast:
     hanging around his neck on a short ribbon of gold and crimson stripes so it rests on the front of his
     cream tunic in the middle of his chest
 
-# Fill in after the user picks the cast reference image.
-# cast_refs:
-#   - episodes/assets/star_wars_day/cast_ref_A.png
+# Approved cast look (user picked A, 2026-12-15); passed as a reference into every keyframe.
+# Note: the knight wears a steel sword in it; the red_saber text overrides that in the shots.
+cast_refs:
+  - episodes/assets/space_hero/cast_ref_A.png
 
 setting: >-
   a faraway desert planet at sunset: endless rolling sand dunes of fine pale-gold sand
