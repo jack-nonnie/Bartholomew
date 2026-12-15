@@ -49,6 +49,7 @@ setting: >-
 
 shots:
   - id: s1_arrival
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Arrival
@@ -79,6 +80,7 @@ shots:
     sfx: a gentle warm breeze through soft leaves, distant birdsong, a faint sparkly shimmer in the air, soft clicky pebble crunches as he bounces, an amazed little gasp
 
   - id: s2_sticky
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Sticky paw
@@ -109,6 +111,7 @@ shots:
     sfx: a gentle breeze, a squishy sticky stretching sound, a stretchy "thwop" as his paw pops free, a soft thump on the grass, a curious little "mm?"
 
   - id: s3_bounce
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Gumdrop trampoline
@@ -138,6 +141,7 @@ shots:
     sfx: soft squishy "boing" bounces, a jelly wobble, a little airy whoosh at the top of each bounce, a happy little "whee" hum with no words
 
   - id: s4_gumdrop_rain
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Gumdrop rain
@@ -167,6 +171,7 @@ shots:
     sfx: a soft rustle of leaves as the tree shakes, a pitter-patter of soft little gumdrops bouncing on the grass, a soft "plip" as one lands on his head, a surprised little "oh!"
 
   - id: s5_finale
+    lock_clip: true
     keyframe_pick: 3
     duration: 6
     beat: Sweet treat
