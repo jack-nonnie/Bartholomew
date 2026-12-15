@@ -1,0 +1,184 @@
+title: Date Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: happywan_prime          # series default since 2026-12-14
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# STORY: Bartholomew takes a sweet plush bunny on a picnic date on a hilltop at golden hour.
+# Shyly gives her a pink tulip -> they share one strawberry milkshake with two straws and bump noses ->
+# an over-eager lick plops ice cream onto his nose, he goes cross-eyed and licks it off ->
+# dusk: the classic "big yawn and stretch" move to put his arm around her -> finale: she rests her head
+# on his shoulder under the fireflies, he blushes and winks at the camera.
+# OUTFIT (every shot): a small cherry-red bow tie at his neck. Nothing on his head.
+# DATE: {bunny} is a plush toy like him (rendered with the same realistic plush detail), clearly a
+# different animal and fabric: smooth cream-white velvety plush vs his curly caramel fur.
+# Prompts call her "the bunny", never "the bear" (that word means him).
+
+cast:
+  bunny: >-
+    one sweet soft plush toy bunny, his date, rendered with the same rich realistic plush detail as
+    him: a round chubby body of smooth short velvety cream-white plush fabric (smooth and silky, NOT
+    curly like his fur), two long floppy lop ears that hang down past her cheeks with soft blush-pink
+    velvet insides, a tiny pale-pink stitched triangle nose, small shiny black bead eyes, soft round
+    pink-blush cheeks, a fluffy round white cotton-ball tail, and a small satin bow in dusty rose
+    pink tied at the base of her left ear; her mouth is a tiny soft closed smile with no teeth;
+    sitting down she is just a little smaller than him, the top of her head level with his eyes
+  tulip: >-
+    one single pink tulip with a long straight bright-green stem, two slender green leaves and a
+    plump closed cup-shaped bloom of soft candy-pink petals, about as long as his arm
+  milkshake: >-
+    one tall clear glass sundae cup of thick pale-pink strawberry milkshake topped with a swirl of
+    whipped cream and one bright red cherry, with exactly TWO striped red-and-white bendy straws
+    sticking out of it, one leaning toward each side; the glass is about as tall as his head
+
+setting: >-
+  a romantic storybook hilltop picnic spot: a gently rounded hill of soft velvety green grass dotted
+  with tiny white daisies and buttercups, with a soft red-and-white gingham picnic blanket spread
+  flat on top and a small woven wicker picnic basket with a lifted lid at one corner; behind them a sweeping view
+  down over rolling pastel hills, a little winding river glinting like a silver ribbon, and a
+  shimmering lake far below; one gnarled old cherry-blossom tree beside the blanket, its branches
+  heavy with puffy pale-pink blossoms, a few soft petals drifting lazily through the air; a short
+  string of warm glowing paper lanterns looping from one low branch; a soft pastel sky in peach,
+  rose and lavender with a few fluffy golden-edged clouds; warm golden-hour sunlight from the side
+  wrapping everything in a honey glow with long soft shadows; no people and no other animals; no
+  bubbles; no readable letters, words, numbers or logos anywhere
+
+shots:
+  - id: s1_flower
+    duration: 5
+    beat: The flower
+    keyframe: >-
+      {name} wearing a small cherry-red bow tie at his neck, standing on the grass at the edge of the
+      gingham picnic blanket on the RIGHT side of the frame, his whole body visible from head to feet,
+      turned three-quarters toward {bunny}, who sits on the blanket on the LEFT side of the frame
+      facing him with her paws resting in her lap; both of his paws are tucked behind his back,
+      hiding {tulip}, with just the pink bloom peeking out from behind his hip so it is visible to
+      the camera; he has a shy, nervous little closed-mouth smile and his ears are slightly drooped
+      with bashfulness; the cherry-blossom tree and the glowing lanterns frame them from behind and
+      golden sunlight rims both of their soft fur; he has NOT yet brought the tulip out
+    motion: >-
+      The hills, the tree, the lanterns and the picnic blanket stay perfectly still for the whole
+      shot like a painted backdrop; only a few blossom petals drift down. For the first second {name}
+      rocks shyly on his heels and scuffs one round foot on the grass, looking down bashfully. Around
+      the two-second mark he swings both paws out from behind his back and holds {tulip} out toward
+      {bunny} at arm's length with both paws, doing a small polite bow from the waist, his ears
+      perking up. {bunny} gasps softly, presses both paws together under her chin, and her long
+      floppy ears lift a little with delight. For the last second he straightens up, still holding
+      the tulip out toward her, with a proud, bashful closed-mouth grin and his cheeks glowing.
+    camera: static medium-wide shot, eye level, locked off, both of them and the blanket fully in frame
+    continuity: only ONE tulip, {tulip}, in the entire scene at all times, and it stays in his paws (he never lets go of it); only ONE bunny, {bunny}, no other animals ever appear; she stays sitting on the blanket in the same spot; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: a soft warm breeze, gentle birdsong, a rustle of leaves, a soft grass scuff, a tiny delighted gasp
+
+  - id: s2_milkshake
+    duration: 5
+    beat: Two straws
+    keyframe: >-
+      {name} wearing a small cherry-red bow tie at his neck, sitting on the gingham picnic blanket on
+      the RIGHT side of the frame, and {bunny} sitting on the blanket on the LEFT side, facing each
+      other in profile with a small gap between them, both visible from head to feet; on the blanket
+      exactly between them stands {milkshake}, one straw pointing toward each of them; {tulip} lies
+      on the blanket beside the wicker basket in the back; both have their paws in their laps and
+      look at the milkshake with happy anticipation; their mouths are NOT yet on the straws; the
+      cherry-blossom tree, the lanterns and the golden hills glow softly behind them
+    motion: >-
+      The background, the blanket, the basket and the tulip stay perfectly still; the milkshake
+      glass stays standing in exactly the same spot on the blanket the whole time. For the first two
+      seconds {name} and {bunny} both lean forward at the same time and each takes their own straw
+      in their mouth, sipping happily, his cheeks puffing out round and her eyes closing with bliss,
+      the pink milkshake level dropping a little. Around the three-second mark they both lean in a
+      tiny bit too far and their noses gently boop together right above the glass. They both freeze,
+      then pull back upright in surprise, letting go of the straws; for the last second they look at
+      each other with shy, blushing, closed-mouth smiles, his ears flushing and her floppy ears
+      wiggling.
+    camera: static side-on medium shot, eye level, locked off, both of them and the glass fully in frame
+    continuity: only ONE milkshake glass, {milkshake}, with exactly TWO straws, never more, and it never tips, slides or moves; only ONE bunny, {bunny}; only ONE tulip, lying still on the blanket; both stay sitting in the same spots and the same size; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: a gentle breeze, soft birdsong, two little slurping sips through straws, a tiny soft boop, a surprised little "mm"
+
+  - id: s3_ice_cream
+    duration: 5
+    beat: Nose scoop
+    keyframe: >-
+      {name} wearing a small cherry-red bow tie at his neck, sitting on the gingham picnic blanket in
+      the CENTER of the frame facing the camera, his whole body visible from head to feet, holding
+      one crunchy golden waffle cone in his RIGHT paw (on the LEFT side of the image) topped with one
+      single big round scoop of pastel-pink strawberry ice cream, held up in front of his chest; his
+      other paw rests on his knee; {bunny} sits beside him on the blanket on the RIGHT side of the
+      frame, turned toward him and watching him with a sweet smile, her paws in her lap and no ice
+      cream of her own; he has an eager, excited open-mouth expression with a tiny pink tongue
+      peeking out, about to lick; his nose is completely clean and there is NO ice cream on his face
+      yet
+    motion: >-
+      The background, blanket and basket stay perfectly still. Within the first second {name} leans
+      in and gives the ice cream one big, over-eager lick with his little pink tongue, pushing his
+      face into it a little too hard, so the top of the round pink scoop squishes and a big soft
+      dollop of pink ice cream sticks right onto the tip of his brown suede nose. Around the two-second
+      mark he pulls back and goes comically cross-eyed, staring down at the pink blob on his own nose,
+      his ears popping straight up in surprise. {bunny} covers her mouth with both paws, her floppy
+      ears bouncing. For the last two seconds he sticks his little tongue out and up as far as it
+      goes, wiggling it, and licks the dollop clean off his nose in one swoop, then grins at the camera
+      with a happy, sheepish closed-mouth smile. The cone stays in his right paw the whole time.
+    camera: static medium shot, eye level, locked off, both of them fully in frame
+    continuity: only ONE ice-cream cone with ONE pink scoop, and it stays in his right paw the whole time; only the tip of his nose gets ice cream, the rest of his face and fur stays clean caramel; only ONE bunny, {bunny}, with no food of her own; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: a gentle breeze, birdsong, a soft wet squish, a surprised little "hm?", a quick slurpy lick, a tiny muffled laugh from the bunny
+
+  - id: s4_yawn_move
+    duration: 5
+    beat: The yawn move
+    keyframe: >-
+      Dusk on the hilltop: the sky has deepened to soft violet and rose with the first twinkling
+      stars, the paper lanterns glow warm amber on the cherry-blossom branch, and a few tiny golden
+      fireflies float in the air. {name} wearing a small cherry-red bow tie at his neck sits on the
+      gingham picnic blanket on the RIGHT side of the frame and {bunny} sits right beside him on the
+      LEFT, both facing the camera side by side and gazing up at the sky, their whole bodies visible
+      from head to feet, a small gap between them; both of his paws rest on his knees; he is
+      sneaking a sideways glance at her with a mischievous little closed-mouth smile; he has NOT yet
+      stretched and his arm is NOT around her yet
+    motion: >-
+      The sky, stars, hills, tree and lanterns stay perfectly still; only the fireflies drift slowly.
+      For the first two seconds {name} does a big, theatrical, totally fake yawn: he raises both arms
+      high above his head in a long exaggerated stretch, his mouth a small round closed "o", his eyes
+      squeezed shut, his back arching. Around the three-second mark he lowers his RIGHT arm (the one nearest her) slowly in a
+      wide sneaky arc and lets it drop down to rest gently around the shoulders of {bunny}, while his other
+      paw comes back down to his knee. {bunny} glances at his paw on her shoulder, then up at him; for
+      the last second he looks innocently up at the stars, whistling-face style with pursed lips and
+      raised eyebrows, then sneaks a sly little wink at the camera.
+    camera: static medium-wide shot, eye level, locked off, both of them fully in frame with sky above
+    continuity: only ONE bunny, {bunny}, sitting in the same spot the whole time; both stay the same size; the sky and lanterns never change; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: soft evening crickets, a gentle breeze, a big exaggerated stretchy yawn, a soft fabric rustle, a short innocent whistle
+
+  - id: s5_fireflies
+    duration: 6
+    beat: Fireflies
+    personality: cozy
+    keyframe: >-
+      Twilight on the hilltop: a deep indigo-to-rose sky full of twinkling stars and a thin silver
+      crescent moon, the paper lanterns glowing warm amber on the cherry-blossom branch, and dozens of
+      tiny golden fireflies floating softly all around them like glowing sparks. {name} wearing a small
+      cherry-red bow tie at his neck sits on the gingham picnic blanket on the RIGHT side of the
+      frame with his RIGHT arm (the one nearest her) around the shoulders of {bunny}, and {bunny} sits snuggled close beside him
+      on the LEFT, both facing the camera, their whole bodies visible from head to feet; {tulip} lies
+      in her lap; her head is still upright and NOT yet resting on him; he looks at the camera with a
+      warm, soft closed-mouth smile; warm lantern light glows on their fur
+    end_keyframe: >-
+      {bunny} now rests her head gently against his shoulder with her eyes softly closed and a tiny
+      content smile, her floppy ears draped over his arm; {name} has rosy blushing cheeks and gives the
+      camera a slow wink with a small soft closed-mouth smile; everything else is identical
+    motion: >-
+      The sky, moon, stars, hills, tree and lanterns stay perfectly still like a painted backdrop;
+      only the fireflies drift and blink slowly around them. For the first two seconds {bunny} lets
+      out a happy little sigh and slowly leans sideways, resting her head gently against his shoulder,
+      her eyes closing and her long floppy ears draping softly over his arm. {name} looks down at her
+      in surprise, then his cheeks flush rosy pink and his ears tilt bashfully. For the last two
+      seconds he turns back to the camera with a dreamy, love-struck closed-mouth smile and gives one
+      slow, cozy wink, as a few fireflies drift up past them into the starry sky.
+    camera: static medium shot, eye level, locked off, both of them and the lanterns in frame
+    continuity: only ONE bunny, {bunny}, and she stays sitting in the same spot, only leaning her head; only ONE tulip, staying in her lap; the moon stays the same size and position; his arm stays around her shoulders; both stay the same size; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: soft evening crickets, a gentle night breeze, a contented little sigh, a soft fabric rustle
+
+music:
+  duration: 26
+  mood: sweet romantic storybook music with a gentle ukulele, soft pizzicato strings, a warm vibraphone and light brushed percussion, shy and playful at first, growing warm and tender, ending as a soft twinkly lullaby under the stars
