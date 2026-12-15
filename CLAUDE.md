@@ -12,6 +12,7 @@ Short AI-generated videos of **Bartholomew**, the user's girlfriend's real Jelly
 - **Two mandatory approval gates:** (1) the script **and exact prompts** before any paid call, and (2) keyframe picks before any video. These are enforced by `approved:` / `keyframes_approved:` in the episode yaml.
 - Offer options with a clear recommendation. State the cost before spending and the running total after.
 - Spending more early for quality is OK. Over time, drive the cost per episode down (about $2 since switching to HappyWan; Kling episodes were about $5).
+- **Rich, creative, highly descriptive scene and motion text** in every script (the user, Gumdrop Forest).
 - Expressive and playful bear, no on-screen text, music + sound effects (no voice), square 1:1 (since Ski Day; set per episode with `aspect:`), 15–30s.
 - The user isn't a git expert, so give exact GitHub click paths when they need to do something.
 

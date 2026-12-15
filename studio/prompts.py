@@ -29,6 +29,9 @@ def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
         f"CHARACTER: the reference photos show {char['name']}, a real plush teddy bear; keep his exact "
         f"design: {'; '.join(char['must_keep'])}. Full description: {char['identity']} "
         f"SCENE: {_fill(shot['keyframe'], char, ep)}. "
+        # Knight Day s2 + Gumdrop Forest s5: sitting poses showed brown suede foot pads despite 'padless feet'
+        f"FEET: if the soles of his feet are visible (sitting, lying, feet up), they are covered in the same "
+        f"curly caramel fur as the rest of him, with NO brown suede foot pads and no pad shapes. "
         f"SETTING: {' '.join(ep['setting'].split())}, rendered in the world style above. "
         f"Personality: {per['label'].lower()}, expressive animated face. "
         f"{config.FRAME_WORDS[config.aspect(ep)]}, the bear clearly visible and in focus. Do not copy the backgrounds of the reference images."

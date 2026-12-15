@@ -26,7 +26,14 @@ def cast_warnings(ep: dict) -> list[str]:
             fields = {f: s.get(f, "") or "" for f in ("keyframe", "end_keyframe", "motion", "continuity")}
             text = " ".join(fields.values())
             # "no fish appear yet" is fine: only positive mentions count
-            named = re.search(rf"(?<!no )\b{re.escape(key)}\b", text.replace("{" + key + "}", ""), re.I)
+            # strip every {placeholder} first: {big_gumdrop} is not an own-words mention of 'gumdrop'
+            # (Gumdrop Forest: false positives on s2/s3)
+            # and drop plain-word mentions of a longer cast key ("the big gumdrop" refers to {big_gumdrop})
+            plain = re.sub(r"\{\w+\}", "", text)
+            for other in (ep.get("cast") or {}):
+                if other != key and key in other:
+                    plain = re.sub(re.escape(other.replace("_", " ")), "", plain, flags=re.I)
+            named = re.search(rf"(?<!no )\b{re.escape(key)}\b", plain, re.I)
             if named and "{" + key + "}" not in text:
                 out.append(f"{s['id']}: mentions '{key}' but never uses the shared {{{key}}} description")
             if "{" + key + "}" in fields["motion"] and "{" + key + "}" not in fields["keyframe"]:

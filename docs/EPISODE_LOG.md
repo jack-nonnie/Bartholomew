@@ -4,6 +4,34 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 15: Gumdrop Forest (2026-12-15)
+**Video:** `videos/bartholomew_gumdrop_forest.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + glockenspiel/ukulele candy-land music)
+**Approved keyframes:** `episodes/assets/gumdrop_forest/` (s5 v3 + end v3 = finale B with the fur-feet fix)
+**Outfit:** a small mint-green bandana neckerchief, nothing on his head (so the gumdrop "hat" in s4 reads). It stayed on in every clip. Cast: `{tree}`, `{gumdrop}`, `{big_gumdrop}` (the same giant pink gumdrop in s2, s3 and s5).
+
+**Script changes at Gate 1:** the user asked to "add a lot of detail to the description of each of these scripts and scenes, get very creative and descriptive". v2 rewrote the setting, cast and every keyframe/motion with rich sensory detail (light, textures, sugar sparkle, small expressive beats) while keeping one main action per shot. Approved as v2.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Arrival: looks back, gasps with paws on cheeks, bounces | 5s | B | First take. |
+| 2 | Sticky paw: tugs, pops free, plops on bottom, licks paw | 5s | B | First take; every step read. |
+| 3 | Gumdrop trampoline: two bounces, triumphant arms up | 5s | B | First take; A had one foot already lifted. |
+| 4 | Gumdrop rain: shakes tree, one red gumdrop lands on his head | 5s | A | First take. The crown lost nearly all its gumdrops after the shake; the user was fine with it. |
+| 5 | Sweet treat: pops a gumdrop in, blissful chew, wink | 6s | v3 (edit of B) + end v3 | **Both finale keyframes showed brown suede foot pads** while sitting; fixed with a direct edit of start + end frames ($0.18, first try). The wink landed. |
+
+**Spend:** $2.16 (keyframes $1.26 over 14 images incl. the 2 foot-fix edits, clips $0.65, music $0.25). No clip re-rolls.
+
+**User verdict:** "Looks great" / "Loved it, keep the rich descriptions next time."
+Built in: rich descriptions are now a standing preference (CLAUDE.md, LESSONS, template, skill); a FEET line in every keyframe prompt (no foot pads when soles show); the cast lint no longer flags `{big_gumdrop}` / "big gumdrop" as an own-words mention of `gumdrop`.
+
+**Do differently next time**
+- Write the rich, sensory v2-style descriptions from the first draft.
+- Sitting poses: check the soles at Gate 2 (now also in the prompt).
+- The style keeps adding a few floating soap bubbles; add "no bubbles" to the setting if a scene shouldn't have them.
+
+---
+
 ## Ep 14: Fishing Day (2026-12-15)
 **Video:** `videos/bartholomew_fishing_day.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + banjo/ukulele countryside music)
 **Approved keyframes:** `episodes/assets/fishing_day/` (s4 v3 = the fish-swap edit; `fish_ref.png` = the canonical fish)
