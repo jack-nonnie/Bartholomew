@@ -35,6 +35,10 @@ cast:
     collar marking around the neck, small round ears, little black noses and bright curious dark eyes,
     mouths closed; each cub is about one and a half times his size
 
+# Approved bear family look (user picked B, 2026-12-15); passed as a reference into every keyframe.
+cast_refs:
+  - episodes/assets/bear_buddies/family_ref_B.png
+
 setting: >-
   a wild storybook river valley in early summer: a sunny meadow of soft long green grass dotted with
   tiny white daisies, purple lupines and clumps of wild blueberry bushes; a few tall pine trees with
