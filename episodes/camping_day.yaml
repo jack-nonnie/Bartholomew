@@ -1,0 +1,155 @@
+title: Camping Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: happywan_prime          # series default since 2026-12-14
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# STORY: afternoon arrival at a lakeside campsite -> pop-up tent springs open and knocks him
+# onto his bottom -> sunset marshmallow catches fire, he blows it out and eats it anyway ->
+# dusk sleeping-bag sack-race hop that tips over -> night by the campfire, he snuggles down
+# and falls asleep under the stars.
+# OUTFIT (every shot): a small forest-green knit beanie with a cream pom-pom. PROPS: a small
+# red backpack (s1 only), one green dome tent, one long stick + one marshmallow, one puffy
+# orange sleeping bag.
+
+setting: >-
+  a storybook forest campsite: a soft grassy clearing beside a calm blue lake,
+  surrounded by tall round pine trees, with gentle hills and soft mountains in
+  the distance; no people in the scene; no bubbles; no readable letters, words,
+  numbers or logos anywhere
+
+shots:
+  - id: s1_arrival
+    duration: 5
+    beat: Arrival
+    keyframe: >-
+      {name} wearing a small forest-green knit beanie with a cream pom-pom and
+      a small red backpack with both straps over his shoulders, standing on the
+      soft grass in the middle of the clearing in warm golden afternoon light,
+      facing the camera, his whole body visible from head to feet; the calm
+      lake and tall pine trees behind him; both paws holding his backpack
+      straps; a bright excited look; the backpack is still ON his back and he
+      has NOT yet moved
+    motion: >-
+      The lake, trees and mountains stay perfectly still for the whole shot,
+      exactly the same size and position as in the first frame, like a painted
+      backdrop. For the first second {name} takes one big deep sniff of the
+      fresh forest air, his chest puffing out and his eyes closing happily.
+      Around the two-second mark he slips both straps off his shoulders and
+      sets the red backpack down on the grass right beside his feet with a
+      soft thump. For the last two seconds he flings both paws wide open
+      toward the sky, does one excited little bounce on the spot, and beams
+      at the camera with a big happy closed-mouth grin.
+    camera: static full shot, eye level, locked off, his whole body, the backpack and the lake in frame
+    continuity: only ONE backpack, the same small red backpack, which ends on the grass beside his feet; the green beanie with the cream pom-pom stays on his head the whole time; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: gentle lake lapping, birdsong, wind in the pines, a deep happy sniff, a soft thump as the backpack lands
+
+  - id: s2_tent_pop
+    duration: 5
+    beat: Pop-up tent
+    # cause in frame: the folded tent disc in his paws, open grass in front of him
+    keyframe: >-
+      {name} wearing the small forest-green knit beanie with a cream pom-pom,
+      standing on the soft grass of the clearing in warm afternoon light,
+      facing the camera, his whole body visible from head to feet, with plenty
+      of open grass in front of him; he holds one flat round folded green
+      pop-up tent, a closed flat disc about as wide as he is tall, upright in
+      front of his tummy with both paws; a curious, slightly puzzled look; the
+      tent is still folded flat and closed and has NOT popped open yet
+    motion: >-
+      Within the first second {name} gives the flat green disc a little
+      forward shove and lets go of it onto the grass in front of him. Instantly
+      it springs open with a big bouncy BOING into one small round green dome
+      tent standing on the grass right in front of him. The springing tent
+      bumps his tummy and he tips straight backward and plops down onto his
+      bottom on the grass, sitting with his legs stretched out in front of him.
+      For the last two seconds he blinks at the tent in surprise, then looks at
+      the camera and claps his paws together with a big proud closed-mouth
+      grin.
+    camera: static wide shot, eye level, locked off, his whole body and the whole tent in frame
+    continuity: only ONE tent in the entire scene at all times, the same green tent, which stays where it lands; the green beanie with the cream pom-pom stays on; his feet are round flat padless feet in the same curly caramel fur, no foot pads, even when he sits; his chest and tummy stay the same curly caramel fur; no backpack in this shot; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a loud springy "boing" and nylon whoosh as the tent pops, a soft thud as he sits down on the grass, a little surprised "oof", soft paw claps
+
+  - id: s3_marshmallow
+    duration: 5
+    beat: Marshmallow
+    # cause in frame: the marshmallow already held over the flames
+    keyframe: >-
+      {name} wearing the small forest-green knit beanie with a cream pom-pom,
+      sitting on a short round log in warm orange sunset light, facing the
+      camera at a slight three-quarter angle so his face and front are
+      visible, visible from the knees up; right in front of him is one small
+      campfire burning gently inside a neat ring of round grey stones; he holds
+      one long thin wooden stick in both paws with ONE plump white marshmallow
+      on its tip, held just above the flames; a focused, hopeful look; the
+      marshmallow is still white and is NOT on fire yet
+    motion: >-
+      Within the first second the tip of the marshmallow catches one small
+      flame. {name} gasps, his eyes going wide, and pulls the stick back toward
+      himself away from the campfire. Around the two-second mark he puffs out
+      his cheeks and blows the little flame out with one big puff; the
+      marshmallow is now toasted black all over. He stares at it for a moment,
+      gives a small shrug, pops the black marshmallow into his mouth and
+      chews happily with his eyes closed and a contented closed-mouth smile.
+    camera: static medium shot, eye level, his whole upper body, the stick and the campfire in frame
+    continuity: only ONE marshmallow and ONE stick in the entire scene at all times; the campfire stays small inside its stone ring and the stones never move; the only flame on the marshmallow is that one small flame and it goes out; his fur never burns or changes color; the green beanie with the cream pom-pom stays on; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: a crackling campfire, a soft "fwoomp" as the marshmallow catches, a surprised gasp, one big blowing puff, soft happy chewing, evening crickets
+
+  - id: s4_sleeping_bag
+    duration: 5
+    beat: Sack hop
+    keyframe: >-
+      {name} wearing the small forest-green knit beanie with a cream pom-pom,
+      standing upright on the soft grass at dusk with a pink-and-lilac sky,
+      zipped all the way up to his chin inside one puffy orange sleeping bag,
+      so only his head and beanie stick out of the top; facing the camera, the
+      whole sleeping bag visible from top to bottom; the green dome tent stands
+      on the grass a little behind him; a mischievous excited look; he is
+      standing still and has NOT started hopping yet
+    motion: >-
+      {name} hops toward the camera inside the sleeping bag like a sack race,
+      both feet together, with three bouncy hops, the bag squishing down each
+      time he lands. On the third landing, around the three-second mark, he
+      wobbles side to side, leans too far, and tips over sideways onto the
+      soft grass, lying on his side still zipped in the bag. For the last
+      second he lies there, looks at the camera and gives a big happy
+      closed-mouth grin.
+    camera: static wide shot, eye level, locked off, wide enough that his whole body, the whole sleeping bag and the tent stay in frame for every hop
+    continuity: only ONE sleeping bag, the same puffy orange bag, and he stays zipped inside it up to his chin the whole time, his paws stay inside the bag; only ONE tent, which stays still behind him; the green beanie with the cream pom-pom stays on; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: soft puffy rustling and a soft thump on each hop, evening crickets, a bigger soft flump as he tips over onto the grass
+
+  - id: s5_finale
+    duration: 6
+    beat: Starry sleep
+    personality: sleepy
+    keyframe: >-
+      {name} wearing the small forest-green knit beanie with a cream pom-pom,
+      at night under a deep blue sky full of small twinkling stars and one pale
+      crescent moon, sitting upright on the grass inside the puffy orange
+      sleeping bag, which is pulled up to his tummy, leaning his back against a
+      short round log, facing the camera, his face, chest and both paws
+      visible; the small campfire glows warmly inside its ring of round grey
+      stones beside him and the green dome tent stands behind him; a sleepy,
+      cosy look with his eyes still open; he is sitting up straight and is NOT
+      asleep yet
+    motion: >-
+      The sky, the stars, the moon, the tent and the campfire stay perfectly
+      still for the whole shot, exactly the same size and position as in the
+      first frame, like a painted backdrop. For the first two seconds {name}
+      looks up at the stars, then gives one slow, big sleepy yawn and rubs one
+      eye with his paw. Around the three-second mark he pulls the sleeping bag
+      up to his chin with both paws and slowly sinks down a little lower
+      against the log. In the last two seconds his head tilts gently to one
+      side, his eyes close, and he falls fast asleep with a small soft
+      closed-mouth smile, staying asleep and still for the rest of the shot.
+    camera: static medium-wide shot, eye level, locked off, his whole body, the campfire and the starry sky in frame
+    continuity: only ONE sleeping bag, ONE log, ONE tent and ONE campfire; the campfire stays small inside its stone ring; the stars and moon never move, grow or multiply; he stays sitting against the log and never stands up; the green beanie with the cream pom-pom stays on; his chest and tummy are the same curly caramel fur; no people appear; eyes stay tiny black beads, no teeth show even when he yawns
+    sfx: a soft crackling campfire, night crickets, a distant soft owl hoot, one big sleepy yawn, soft sleeping-bag rustle
+
+music:
+  duration: 26
+  mood: warm cosy campfire folk with gentle acoustic guitar, ukulele, light banjo and soft glockenspiel, playful and bouncy at first, winding down to a soft gentle lullaby for the sleepy finale
