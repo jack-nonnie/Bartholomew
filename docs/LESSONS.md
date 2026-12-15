@@ -54,6 +54,9 @@ This is a living document. **Read it before starting any episode**, and **append
 - **`keyframes --variants N` re-makes v1..vN whenever the prompt text changed** (the cache key changes), so a "2 more variants" re-roll after a wording fix cost double (Scuba Day s5, $0.72, not $0.36). Use `--variant N` to make only vN, e.g. `keyframes <ep> --end-only --shots s5 --variant 3` re-rolls just that end frame. *(built in: `--variant`)*
 - **Sitting poses grow brown suede foot pads** even though `character.yaml` says padless feet (Knight Day s2 in video; Gumdrop Forest s5 in both keyframes). A direct edit ("change only his feet: the soles are covered in the same curly caramel fur, no foot pads") fixed start + end frames first try ($0.18). *(built in: a FEET line in `prompts.keyframe_prompt`)*
 - **The storybook world style adds a few floating soap bubbles** in most scenes (Wizard School, Gumdrop Forest). Harmless so far; add "no bubbles" to `setting:` when unwanted.
+- **A plush companion works with `cast_refs:`** (Date Day): a cream-white plush bunny, described as "rendered with the same rich realistic plush detail as him" but with clearly different smooth fabric, matched the reference in all 10 keyframes and 5 clips. After the user picks the reference, **change the cast text to match it** (the bow came out on the other ear).
+- **Match the text to a good keyframe instead of re-rolling** (Date Day s3): the cone landed in his other paw; rewriting the keyframe/motion/continuity to that paw was free and the clip held it the whole time.
+- **Shared ground props (a picnic blanket) go in `setting:`, not `cast:`**: as a cast member every plain mention of "blanket" trips the `[cast check]` lint.
 - **Per-shot `use_end_frame: false`** animates from the start frame only while keeping the `end_keyframe:` text. *(built in)*
 
 ## Video generation
@@ -84,6 +87,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - **A push-in camera can swallow the action.** Use a static camera with "the whole bench in frame" when the beat is a body movement.
 - Kling sometimes swaps a topple for something bigger: a cartwheel tumble in the warm-up, or flying over the *front* of the treadmill. These were fun and kept, but if direction matters, state it ("falls backward off the rear end").
 - **Kling exaggerates coating effects** (Cooking Day s4: "face dusted with flour" became his whole body white). When a later shot has to match, limit the effect explicitly ("only his face, hat and apron; the rest of his fur stays caramel").
+- **Puffed cheeks can render as a pink ball** (Date Day s2, HappyWan): "his cheeks puffing out round" while sipping became a round pink blob on his face, and the sip itself didn't read. Write "his cheeks puff out slightly, still the same curly caramel fur, nothing pink on his face" and give the sip its own clear step.
 - **Lock good clips.** `lock_clip: true` keeps an approved take when prompt text changes, which otherwise changes the cache key and re-bills. *(built in)*
 - After rendering, **always run `review clips` and look at the contact sheet** before showing the user. Re-roll at most one bad shot without asking; ask before spending more.
 

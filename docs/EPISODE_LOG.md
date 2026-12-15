@@ -4,6 +4,33 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 17: Date Day (2026-12-15)
+**Video:** `videos/bartholomew_date_day.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + ukulele/vibraphone romantic music)
+**Approved keyframes:** `episodes/assets/date_day/` (`bunny_ref_A.png` = the canonical date bunny, passed into every keyframe via `cast_refs:`)
+**Outfit:** a small cherry-red bow tie, nothing on his head; it stayed on in every clip. Cast: `{bunny}` (a cream-white plush lop-eared bunny with a dusty-pink bow), `{tulip}`, `{milkshake}`. The picnic blanket and basket went into `setting:` instead of `cast:` (the cast lint flagged every "blanket" mention).
+
+**Script changes at Gate 1:** none; approved v1 as written. Before keyframes I made a bunny reference image (2 options, $0.18; the user picked A).
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | The flower: shy scuff, reveals a tulip, she clasps her paws | 5s | A | First take. |
+| 2 | Two straws: sipping one milkshake, nose boop | 5s | v3 (B + fur-feet fix) | The boop landed, but his puffed cheek became a **round pink ball** and he never really sipped his straw. The user kept it. |
+| 3 | Nose scoop: ice cream on his nose, cross-eyed, licks it off | 5s | v3 (B + fur-feet fix) | First take, every step read. The keyframe put the cone in the other paw, so I changed the text to match (free) instead of re-rolling. |
+| 4 | The yawn move: fake stretch, arm around her, wink | 5s | A | First take. |
+| 5 | Fireflies: her head on his shoulder, blush, wink | 6s | A + end A | First take; B's end frame lost the tulip. |
+
+**Spend:** $2.34 (bunny reference $0.18, keyframes $1.26 over 14 images incl. 2 foot fixes, clips $0.65, music $0.25). No clip re-rolls.
+
+**User verdict:** "Looks great."
+
+**Do differently next time**
+- Puffed cheeks: write "his cheeks puff out slightly, still the same caramel fur, no pink" (HappyWan drew a pink ball).
+- After picking a cast reference, update the cast text to match it (the bow was on her right ear, not the left the script said).
+- Sitting poses still grew foot pads in 2 of 5 picks despite the FEET line; the direct edit remains the reliable fix.
+
+---
+
 ## Ep 16: Bear Buddies (2026-12-15)
 **Video:** `videos/bartholomew_bear_buddies.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + acoustic-guitar/bassoon woodland music)
 **Approved keyframes:** `episodes/assets/bear_buddies/` (`family_ref_B.png` = the canonical bear family, passed into every keyframe via `cast_refs:`)
