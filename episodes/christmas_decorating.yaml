@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-14 (shot 3 swapped to tinsel wig)
-keyframes_approved: false            # GATE 2
+keyframes_approved: true             # picks A,A,A,B,A(+end A) approved 2026-12-15
 
 # STORY: Bartholomew decorates his cosy cottage for Christmas.
 # Opens the box of decorations -> gets tangled in a string of fairy lights (they blink on) ->
@@ -25,6 +25,7 @@ setting: >-
 
 shots:
   - id: s1_box
+    keyframe_pick: 1
     duration: 5
     beat: The box
     keyframe: >-
@@ -48,6 +49,7 @@ shots:
     sfx: cosy crackling fire, cardboard flaps rustling open, a soft sparkle sound as the glow appears, an amazed little gasp
 
   - id: s2_tangled_lights
+    keyframe_pick: 1
     duration: 5
     beat: Tangled lights
     # cause in frame: the light string already in his paws and trailing to the floor
@@ -74,6 +76,7 @@ shots:
     sfx: soft padding footsteps on the rug, the rustle and clink of the light string, a gentle electric hum as the bulbs switch on, a surprised little "oh!"
 
   - id: s3_tinsel_wig
+    keyframe_pick: 1
     duration: 5
     beat: Tinsel wig
     # cause in frame: the tinsel strand already in his paws, its other end caught in the box
@@ -101,6 +104,7 @@ shots:
     sfx: a cardboard rustle, a springy "fwip" as the tinsel pops free, a soft shimmery rustle as it lands, a swishy tinsel toss
 
   - id: s4_star
+    keyframe_pick: 2
     duration: 5
     beat: Wobbly star
     # height is in the start frame (he's already on the stool), so nothing has to grow or shrink
@@ -126,6 +130,7 @@ shots:
     sfx: a creaky wooden stool wobble, rustling pine needles, a soft relieved sigh, a little click as the star goes on
 
   - id: s5_finale
+    keyframe_pick: 1
     duration: 6
     beat: Lights on
     # finale: the end frame locks the lit tree, the wink and the closed-mouth smile
