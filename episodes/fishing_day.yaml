@@ -1,0 +1,168 @@
+title: Fishing Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: happywan_prime          # series default since 2026-12-14
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY: Bartholomew goes fishing off a little wooden dock on a lily-pad pond.
+# Proud cast -> dozes off waiting, the bobber dips and jolts him awake -> big tug-of-war that
+# ends with him on his bottom and a TINY fish flying out of the water -> deadpan look at the
+# tiny catch -> finale: he lets it go, it leaps up and flicks a splash on his nose, he laughs and winks.
+# OUTFIT (every shot): a small sunny-yellow bucket hat. PROPS: one simple wooden fishing rod
+# with a thin line and one small round red-and-white bobber; one tiny orange fish (s3-s5).
+
+setting: >-
+  a calm storybook pond on a sunny morning: still blue-green water dotted with
+  round green lily pads and a few pink water lilies, soft reeds and cattails
+  along the banks, rounded willow trees and gentle green hills behind; one small
+  weathered wooden dock reaching out over the water; no boats; no people in the
+  scene; no bubbles; no readable letters, words, numbers or logos anywhere
+
+shots:
+  - id: s1_cast
+    duration: 5
+    beat: Proud cast
+    # side view: the water he casts into is already in frame on the left
+    keyframe: >-
+      {name} wearing a small sunny-yellow bucket hat, standing at the very end
+      of the small wooden dock in the right half of the frame, his whole body
+      visible from his hat to his feet, turned three-quarters toward the camera
+      and facing the open water on the left side of the frame; he holds one
+      simple wooden fishing rod in both paws, raised back over his right
+      shoulder ready to cast; one small round red-and-white bobber hangs on a
+      short thin line just below the rod tip; a determined, excited look with
+      his tongue poking out a tiny bit; he has NOT yet cast and the water on the
+      left is completely calm with no bobber on it
+    motion: >-
+      The pond, the lily pads, the willows and the hills stay perfectly still
+      for the whole shot, like a painted backdrop. In the first second {name}
+      swings the fishing rod forward over his head in one big wind-up, his
+      whole body leaning into it and one foot lifting off the dock. The thin
+      line whips out over the water and the little red-and-white bobber flies
+      in an arc and lands with a small plop on the calm water on the left,
+      between two lily pads, sending out gentle ripples. Around the
+      two-and-a-half-second mark he plants his foot back down, holds the rod
+      out in one paw, and turns his head to the camera with a proud puffed-up
+      chest and a big closed-mouth grin. For the last second the bobber
+      floats still on the water.
+    camera: static wide shot at eye level from the side, locked off, the end of the dock and the water on the left in frame
+    continuity: only ONE fishing rod and only ONE red-and-white bobber in the entire scene at all times; only ONE bear; the yellow bucket hat stays on his head the whole time; the dock stays in the same place; no fish appear yet; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: gentle pond ambience with soft birdsong, a whooshing swish of the rod, the whiz of the line, a small plop on the water
+
+  - id: s2_doze
+    duration: 5
+    beat: Dozing
+    # camera looks across the water at him, so his front shows and the bobber is in the foreground
+    keyframe: >-
+      {name} wearing the small sunny-yellow bucket hat, sitting on the edge of
+      the small wooden dock facing the camera across the water, his legs
+      dangling over the edge above the pond, his whole body visible; he holds
+      the simple wooden fishing rod loosely in both paws, resting across his
+      lap and pointing out toward the camera; the thin line runs down to the
+      one small red-and-white bobber floating on the calm water in the lower
+      foreground, clearly visible; his eyes are closed and his head droops
+      sleepily to one side, a peaceful dozing look; the bobber is still
+      floating on top of the water and has NOT yet dipped
+    motion: >-
+      The dock, the willows and the hills stay perfectly still. For the first
+      two seconds {name} dozes, his head slowly nodding down and bobbing back
+      up, his hat tipping forward a little. Around the two-and-a-half-second
+      mark the red-and-white bobber in the foreground suddenly dips under the
+      water with a plop and the thin line pulls tight. {name} jolts awake: his
+      eyes pop open, his ears twitch, he sits bolt upright and grips the rod
+      with both paws as its tip bends down toward the water. For the last
+      second he stares at the spot where the bobber went under with a
+      wide-eyed, excited open-mouth gasp.
+    camera: static medium-wide shot, low over the water looking at the dock, locked off, his whole body and the bobber in frame
+    continuity: only ONE fishing rod and only ONE red-and-white bobber; only ONE bear, who stays sitting on the dock edge; the yellow bucket hat stays on his head; no fish is visible; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: gentle pond ambience, a soft sleepy snore, a sudden plop of the bobber, a creak of the rod bending, a surprised little gasp
+
+  - id: s3_tug
+    duration: 5
+    beat: Tug-of-war
+    # the bent rod and taut line are the visible cause; the tiny fish is still under water
+    keyframe: >-
+      {name} wearing the small sunny-yellow bucket hat, standing on the small
+      wooden dock about one step back from its edge, facing the camera across
+      the water, his whole body visible from his hat to his feet; he grips the
+      simple wooden fishing rod with both paws and leans far back with his
+      feet braced against the planks, straining hard with his cheeks puffed out;
+      the rod is bent into a deep curve and its thin line runs taut straight
+      down into the water just in front of the dock, where the water swirls a
+      little; no fish is visible yet and the line has NOT yet come out of the
+      water
+    motion: >-
+      The dock, the willows and the hills stay perfectly still. For the first
+      two seconds the taut line tugs him forward in little jerks and {name}
+      skids forward on his heels toward the edge of the dock, his arms
+      stretched out, leaning back with all his might. Around the
+      two-and-a-half-second mark he gives one huge heave backward: the rod
+      springs straight, and one tiny orange fish no bigger than his paw pops
+      up out of the water on the end of the line with a small splash and
+      swings up into the air in front of him. At the same moment he tumbles
+      backward and lands sitting on his bottom on the dock, the rod still in
+      his paws, the tiny fish dangling from the line. For the last second he
+      blinks up at it with a surprised look.
+    camera: static wide shot, low over the water looking at the dock, locked off, his whole body, the dock edge and the water in front in frame
+    continuity: only ONE fishing rod; only ONE fish in the entire scene at all times, a tiny orange fish no bigger than his paw, no other fish ever appears; only ONE bear; the yellow bucket hat stays on his head; he stays on the dock and never falls into the water; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: gentle pond ambience, creaking of the bending rod, scuffing feet on wooden planks, a small splash, a soft thump as he sits down
+
+  - id: s4_tiny_catch
+    duration: 5
+    beat: Tiny catch
+    # the reveal: the tiny fish is already on the line, right in front of his face
+    keyframe: >-
+      {name} wearing the small sunny-yellow bucket hat, sitting on his bottom on
+      the small wooden dock facing the camera, legs stretched out in front of
+      him, visible from his hat to his feet; he holds the simple wooden fishing
+      rod upright in both paws; one tiny orange fish no bigger than his paw
+      dangles on the end of the thin line right in front of his face at nose
+      height, wriggling a little; the pond and lily pads behind him; he stares
+      at the tiny fish with wide eyes and a small round open mouth, NOT yet
+      looking at the camera
+    motion: >-
+      The dock, the pond and the trees stay perfectly still. For the first
+      second {name} stares at the tiny wriggling fish in front of his nose,
+      leaning in close. Around the one-and-a-half-second mark he slowly turns
+      his head and looks straight at the camera with a flat, unimpressed,
+      deadpan look, his ears drooping. Around the three-second mark he gives a
+      big slow shrug with both shoulders and his eyebrows raised, then a
+      little lopsided closed-mouth smile. The tiny fish keeps wriggling on the
+      line the whole time and stays the same size.
+    camera: static medium shot at eye level, locked off, his whole upper body and the tiny fish in frame
+    continuity: only ONE fish in the entire scene at all times, the same tiny orange fish no bigger than his paw, which stays the same size; only ONE fishing rod; only ONE bear; the yellow bucket hat stays on his head; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: gentle pond ambience with soft birdsong, a tiny wet flipping sound from the fish, a soft deflated sigh hum with no words
+
+  - id: s5_release
+    duration: 6
+    beat: Finale
+    # the fish is in his paws over the water, so the splash source is in frame
+    keyframe: >-
+      {name} wearing the small sunny-yellow bucket hat, sitting on the edge of
+      the small wooden dock facing the camera across the water, his legs
+      dangling over the edge, his whole body visible; the fishing rod lies
+      beside him on the planks; he holds the one tiny orange fish gently in
+      both cupped paws just above the calm water below his feet; a kind,
+      gentle smile; he has NOT yet let the fish go
+    motion: >-
+      The dock, the willows and the hills stay perfectly still, like a painted
+      backdrop. In the first second {name} lowers his cupped paws and gently
+      lets the tiny orange fish go; it drops into the water with a little plop
+      and ripples spread out. Around the two-second mark the same tiny fish
+      leaps up out of the water right in front of him, flicks its tail and
+      splashes a small spray of water onto his nose, then drops back into the
+      water and is gone. {name} blinks, scrunches his face and wipes his nose
+      with one paw. For the last two seconds he laughs with his shoulders
+      shaking, then looks at the camera and gives a slow wink with a small
+      soft closed-mouth smile.
+    camera: static medium-wide shot, low over the water looking at the dock, locked off, his whole body and the water below him in frame
+    continuity: only ONE fish in the entire scene at all times, the same tiny orange fish, no other fish ever appears; only ONE fishing rod, which stays lying on the dock; only ONE bear, who stays sitting on the dock edge; the yellow bucket hat stays on his head; only his nose and face get a little wet, the rest of his fur stays dry and caramel; no people appear; eyes stay tiny black beads, no teeth show
+    sfx: gentle pond ambience with soft birdsong, a little plop, a playful splash, a soft chuckle
+
+music:
+  duration: 26
+  mood: lazy sunny countryside fishing music with plucky banjo, soft ukulele, whistle-like woodwinds and gentle pizzicato, playful and relaxed, a little tense during the tug, ending warm and happy
