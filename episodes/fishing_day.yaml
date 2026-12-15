@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-15
-keyframes_approved: true             # picks B,A,B,B,A approved 2026-12-15
+keyframes_approved: true             # picks B,A,B,v3,A approved 2026-12-15
 
 # STORY: Bartholomew goes fishing off a little wooden dock on a lily-pad pond.
 # Proud cast -> dozes off waiting, the bobber dips and jolts him awake -> big tug-of-war that
@@ -126,7 +126,7 @@ shots:
     sfx: gentle pond ambience, creaking of the bending rod, scuffing feet on wooden planks, a small splash, a soft thump as he sits down
 
   - id: s4_tiny_catch
-    keyframe_pick: 2
+    keyframe_pick: 3                 # v3 = v2 with the fish swapped to the s5 goldfish (approved 2026-12-15)
     duration: 5
     beat: Tiny catch
     # the reveal: the tiny fish is already on the line, right in front of his face
