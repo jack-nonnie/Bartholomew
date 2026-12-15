@@ -14,7 +14,7 @@ def _fill(text: str, char: dict, ep: dict | None = None) -> str:
     return " ".join(text.format(name=char["name"], **cast).split())
 
 
-def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
+def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None, cast_ref_count: int = 0) -> str:
     """Style first (so the model commits to the look), then character, then the shot."""
     char = config.character()
     sty = config.style(style_id or ep["style"])
@@ -29,6 +29,11 @@ def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
         f"CHARACTER: the reference photos show {char['name']}, a real plush teddy bear; keep his exact "
         f"design: {'; '.join(char['must_keep'])}. Full description: {char['identity']} "
         f"SCENE: {_fill(shot['keyframe'], char, ep)}. "
+        + (f"CAST REFERENCE: the {cast_ref_count} reference image(s) just before the LAST one show the recurring "
+           f"characters of this episode ({', '.join((ep.get('cast') or {}).keys())}). Wherever they appear in this scene, "
+           f"copy them EXACTLY from that reference: the same fur color, markings, face, ears and body shape, and the same "
+           f"size compared to {char['name']}. Only their pose may change. Use that reference only for them, not for the "
+           f"background. " if cast_ref_count and any("{" + k + "}" in shot['keyframe'] for k in (ep.get('cast') or {})) else "") +
         # Knight Day s2 + Gumdrop Forest s5: sitting poses showed brown suede foot pads despite 'padless feet'
         f"FEET: if the soles of his feet are visible (sitting, lying, feet up), they are covered in the same "
         f"curly caramel fur as the rest of him, with NO brown suede foot pads and no pad shapes. "

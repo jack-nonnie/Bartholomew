@@ -127,11 +127,17 @@ def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None
     out = config.out_dir(ep_name) / "keyframes" / f"{style_id}_{image_model}"
     log = config.out_dir(ep_name) / "cost.json"
     refs = _ref_images(style_id)
+    # Bear Buddies: `cast_refs:` = approved crops of recurring animals/props, inserted before the style
+    # reference (which must stay LAST), so the same animals look identical in every shot.
+    cast_refs = [r for r in (ep.get("cast_refs") or []) if (config.ROOT / r).exists()]
+    if cast_refs:
+        n_style = len(config.style(style_id).get("style_refs", []))
+        refs = refs[:len(refs) - n_style] + cast_refs + refs[len(refs) - n_style:]
     files = []
     for shot in ep["shots"]:
         if shot_ids and shot["id"] not in shot_ids:
             continue
-        p = prompts.keyframe_prompt(shot, ep, style_id)
+        p = prompts.keyframe_prompt(shot, ep, style_id, cast_ref_count=len(cast_refs))
         # only_variant: (re)make just vN (e.g. one end frame) instead of v1..vN, so nothing else is re-billed
         for v in ([only_variant - 1] if only_variant else range(variants)):
             start = out / f"{shot['id']}_v{v + 1}.png"
