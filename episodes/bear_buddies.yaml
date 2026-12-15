@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script v1 approved 2026-12-15 (user: keep the bears consistent in every scene)
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks A, v3, B, v3, A approved 2026-12-15
 
 # STORY: Bartholomew wanders into a wild river valley and meets a real bear family.
 # Spots them and waves shyly -> the giant mama bear sniffs him and nudges him onto his bottom ->
@@ -50,6 +50,7 @@ setting: >-
 
 shots:
   - id: s1_spotted
+    keyframe_pick: 1
     duration: 5
     beat: Spotted!
     keyframe: >-
@@ -76,6 +77,7 @@ shots:
     sfx: a gentle breeze through long grass, the soft burble of the river, distant birdsong, a tiny surprised gasp
 
   - id: s2_big_sniff
+    keyframe_pick: 3
     duration: 5
     beat: The big sniff
     # cause in frame: mama's nose is already right at his tummy
@@ -104,6 +106,7 @@ shots:
     sfx: three deep, snuffly bear sniffs, a soft whoosh of breath, a soft "boop", a soft thump on the grass, a gentle breeze
 
   - id: s3_back_scratch
+    keyframe_pick: 2
     duration: 5
     beat: Back scratch
     # all three already have their backs against the trunk, fronts to camera
@@ -129,6 +132,7 @@ shots:
     sfx: a scratchy rustle of fur against rough bark, soft creaks of the pine trunk, a few pine needles pattering down, three contented little sighs
 
   - id: s4_stand_tall
+    keyframe_pick: 3
     duration: 5
     beat: Stand tall
     keyframe: >-
@@ -154,6 +158,7 @@ shots:
     sfx: a gentle breeze, rustling grass, a deep snuffly bear sniff of the air, a little effortful "nnngh" as he stretches, a soft wobbly hop
 
   - id: s5_nap_pile
+    keyframe_pick: 1
     duration: 6
     beat: Bear nap
     # finale: the end frame locks the closed-mouth wink
