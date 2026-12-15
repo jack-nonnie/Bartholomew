@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script v1 approved 2026-12-15
-keyframes_approved: false            # GATE 2
+keyframes_approved: true             # picks A, v3, v3, A, A + end A approved 2026-12-15
 
 # STORY: Bartholomew takes a sweet plush bunny on a picnic date on a hilltop at golden hour.
 # Shyly gives her a pink tulip -> they share one strawberry milkshake with two straws and bump noses ->
@@ -54,6 +54,7 @@ setting: >-
 
 shots:
   - id: s1_flower
+    keyframe_pick: 1
     duration: 5
     beat: The flower
     keyframe: >-
@@ -79,6 +80,7 @@ shots:
     sfx: a soft warm breeze, gentle birdsong, a rustle of leaves, a soft grass scuff, a tiny delighted gasp
 
   - id: s2_milkshake
+    keyframe_pick: 3
     duration: 5
     beat: Two straws
     keyframe: >-
@@ -104,6 +106,7 @@ shots:
     sfx: a gentle breeze, soft birdsong, two little slurping sips through straws, a tiny soft boop, a surprised little "mm"
 
   - id: s3_ice_cream
+    keyframe_pick: 3
     duration: 5
     beat: Nose scoop
     keyframe: >-
@@ -131,6 +134,7 @@ shots:
     sfx: a gentle breeze, birdsong, a soft wet squish, a surprised little "hm?", a quick slurpy lick, a tiny muffled laugh from the bunny
 
   - id: s4_yawn_move
+    keyframe_pick: 1
     duration: 5
     beat: The yawn move
     keyframe: >-
@@ -156,6 +160,7 @@ shots:
     sfx: soft evening crickets, a gentle breeze, a big exaggerated stretchy yawn, a soft fabric rustle, a short innocent whistle
 
   - id: s5_fireflies
+    keyframe_pick: 1
     duration: 6
     beat: Fireflies
     personality: cozy
