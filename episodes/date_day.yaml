@@ -25,7 +25,7 @@ cast:
     curly like his fur), two long floppy lop ears that hang down past her cheeks with soft blush-pink
     velvet insides, a tiny pale-pink stitched triangle nose, small shiny black bead eyes, soft round
     pink-blush cheeks, a fluffy round white cotton-ball tail, and a small satin bow in dusty rose
-    pink tied at the base of her left ear; her mouth is a tiny soft closed smile with no teeth;
+    pink tied at the base of her right ear; her mouth is a tiny soft closed smile with no teeth;
     sitting down she is just a little smaller than him, the top of her head level with his eyes
   tulip: >-
     one single pink tulip with a long straight bright-green stem, two slender green leaves and a
@@ -34,6 +34,11 @@ cast:
     one tall clear glass sundae cup of thick pale-pink strawberry milkshake topped with a swirl of
     whipped cream and one bright red cherry, with exactly TWO striped red-and-white bendy straws
     sticking out of it, one leaning toward each side; the glass is about as tall as his head
+
+
+# Approved bunny look (user picked A, 2026-12-15); passed as a reference into every keyframe.
+cast_refs:
+  - episodes/assets/date_day/bunny_ref_A.png
 
 setting: >-
   a romantic storybook hilltop picnic spot: a gently rounded hill of soft velvety green grass dotted
@@ -70,7 +75,7 @@ shots:
       floppy ears lift a little with delight. For the last second he straightens up, still holding
       the tulip out toward her, with a proud, bashful closed-mouth grin and his cheeks glowing.
     camera: static medium-wide shot, eye level, locked off, both of them and the blanket fully in frame
-    continuity: only ONE tulip, {tulip}, in the entire scene at all times, and it stays in his paws (he never lets go of it); only ONE bunny, {bunny}, no other animals ever appear; she stays sitting on the blanket in the same spot; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE tulip, {tulip}, in the entire scene at all times, and it stays in his paws (he never lets go of it); only ONE bunny, {bunny}, no other animals ever appear; she stays sitting on the blanket in the same spot; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her right ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
     sfx: a soft warm breeze, gentle birdsong, a rustle of leaves, a soft grass scuff, a tiny delighted gasp
 
   - id: s2_milkshake
@@ -95,7 +100,7 @@ shots:
       each other with shy, blushing, closed-mouth smiles, his ears flushing and her floppy ears
       wiggling.
     camera: static side-on medium shot, eye level, locked off, both of them and the glass fully in frame
-    continuity: only ONE milkshake glass, {milkshake}, with exactly TWO straws, never more, and it never tips, slides or moves; only ONE bunny, {bunny}; only ONE tulip, lying still on the blanket; both stay sitting in the same spots and the same size; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE milkshake glass, {milkshake}, with exactly TWO straws, never more, and it never tips, slides or moves; only ONE bunny, {bunny}; only ONE tulip, lying still on the blanket; both stay sitting in the same spots and the same size; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her right ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
     sfx: a gentle breeze, soft birdsong, two little slurping sips through straws, a tiny soft boop, a surprised little "mm"
 
   - id: s3_ice_cream
@@ -122,7 +127,7 @@ shots:
       goes, wiggling it, and licks the dollop clean off his nose in one swoop, then grins at the camera
       with a happy, sheepish closed-mouth smile. The cone stays in his right paw the whole time.
     camera: static medium shot, eye level, locked off, both of them fully in frame
-    continuity: only ONE ice-cream cone with ONE pink scoop, and it stays in his right paw the whole time; only the tip of his nose gets ice cream, the rest of his face and fur stays clean caramel; only ONE bunny, {bunny}, with no food of her own; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE ice-cream cone with ONE pink scoop, and it stays in his right paw the whole time; only the tip of his nose gets ice cream, the rest of his face and fur stays clean caramel; only ONE bunny, {bunny}, with no food of her own; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her right ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
     sfx: a gentle breeze, birdsong, a soft wet squish, a surprised little "hm?", a quick slurpy lick, a tiny muffled laugh from the bunny
 
   - id: s4_yawn_move
@@ -147,7 +152,7 @@ shots:
       the last second he looks innocently up at the stars, whistling-face style with pursed lips and
       raised eyebrows, then sneaks a sly little wink at the camera.
     camera: static medium-wide shot, eye level, locked off, both of them fully in frame with sky above
-    continuity: only ONE bunny, {bunny}, sitting in the same spot the whole time; both stay the same size; the sky and lanterns never change; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE bunny, {bunny}, sitting in the same spot the whole time; both stay the same size; the sky and lanterns never change; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her right ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
     sfx: soft evening crickets, a gentle breeze, a big exaggerated stretchy yawn, a soft fabric rustle, a short innocent whistle
 
   - id: s5_fireflies
@@ -176,7 +181,7 @@ shots:
       seconds he turns back to the camera with a dreamy, love-struck closed-mouth smile and gives one
       slow, cozy wink, as a few fireflies drift up past them into the starry sky.
     camera: static medium shot, eye level, locked off, both of them and the lanterns in frame
-    continuity: only ONE bunny, {bunny}, and she stays sitting in the same spot, only leaning her head; only ONE tulip, staying in her lap; the moon stays the same size and position; his arm stays around her shoulders; both stay the same size; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her left ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE bunny, {bunny}, and she stays sitting in the same spot, only leaning her head; only ONE tulip, staying in her lap; the moon stays the same size and position; his arm stays around her shoulders; both stay the same size; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her right ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
     sfx: soft evening crickets, a gentle night breeze, a contented little sigh, a soft fabric rustle
 
 music:
