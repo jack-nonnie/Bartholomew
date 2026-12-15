@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script v4 (original characters) approved 2026-12-15
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks A, A, A, A, B (+ end B) approved 2026-12-15
 
 # STORY (user: "Bartholomew saves star wars" -> "make it about actual star wars" -> "add a ton of detail"
 # -> fal's content filter blocked the real franchise characters, so "use original characters").
@@ -82,6 +82,7 @@ setting: >-
 
 shots:
   - id: s1_twin_suns
+    keyframe_pick: 1
     duration: 5
     beat: Twin suns
     keyframe: >-
@@ -108,6 +109,7 @@ shots:
     sfx: a soft whistling desert wind, sand hissing across the dune, frantic little robot beeps and whistles, a whirring head swivel, a small surprised gasp, a heavy wool cloak flapping
 
   - id: s2_ignite
+    keyframe_pick: 1
     duration: 5
     beat: Laser sword
     keyframe: >-
@@ -134,6 +136,7 @@ shots:
     sfx: the deep snap-hiss of a laser sword switching on, a steady low electric hum, two big humming swooshes through the air, a tiny startled "eep", a relieved little sigh, a soft desert wind
 
   - id: s3_duel
+    keyframe_pick: 1
     duration: 5
     beat: The duel
     setting: &fortress_hall >-
@@ -171,6 +174,7 @@ shots:
     sfx: two steady humming laser swords, a loud crackling laser sword clash with sizzling sparks, a low rumbling hum and creaking armor, a little straining grunt, one heavy boot step on a metal floor, a cape swishing
 
   - id: s4_force_hug
+    keyframe_pick: 1
     duration: 6
     beat: The hug
     setting: *fortress_hall
@@ -198,6 +202,7 @@ shots:
     sfx: a low rumbling hum and creaking armor, a soft squeezy plush hug, a long heavy sigh echoing inside the helmet, two soft metal-gauntlet pats on fur, the faint hum of the station
 
   - id: s5_medal
+    keyframe_pick: 2
     duration: 5
     beat: Galaxy saved
     setting: >-
