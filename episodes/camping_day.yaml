@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-15
-keyframes_approved: false            # GATE 2
+keyframes_approved: true             # picks A,B,B,A,B approved 2026-12-15
 
 # STORY: afternoon arrival at a lakeside campsite -> pop-up tent springs open and knocks him
 # onto his bottom -> sunset marshmallow catches fire, he blows it out and eats it anyway ->
@@ -24,6 +24,7 @@ setting: >-
 
 shots:
   - id: s1_arrival
+    keyframe_pick: 1
     duration: 5
     beat: Arrival
     keyframe: >-
@@ -49,6 +50,7 @@ shots:
     sfx: gentle lake lapping, birdsong, wind in the pines, a deep happy sniff, a soft thump as the backpack lands
 
   - id: s2_tent_pop
+    keyframe_pick: 2
     duration: 5
     beat: Pop-up tent
     # cause in frame: the folded tent disc in his paws, open grass in front of him
@@ -75,6 +77,7 @@ shots:
     sfx: a loud springy "boing" and nylon whoosh as the tent pops, a soft thud as he sits down on the grass, a little surprised "oof", soft paw claps
 
   - id: s3_marshmallow
+    keyframe_pick: 2
     duration: 5
     beat: Marshmallow
     # cause in frame: the marshmallow already held over the flames
@@ -100,6 +103,7 @@ shots:
     sfx: a crackling campfire, a soft "fwoomp" as the marshmallow catches, a surprised gasp, one big blowing puff, soft happy chewing, evening crickets
 
   - id: s4_raccoon
+    keyframe_pick: 1
     duration: 5
     beat: Raccoon surprise
     # source of the surprise in frame: the closed tent door right beside his face
@@ -130,6 +134,7 @@ shots:
     sfx: evening crickets, a long zipper zip, a soft nylon flap, two startled little gasps at once, a tiny curious raccoon chitter
 
   - id: s5_finale
+    keyframe_pick: 2
     duration: 6
     beat: Starry sleep
     personality: sleepy
