@@ -11,72 +11,100 @@ keyframes_approved: false            # GATE 2: set true ONLY after the user pick
 # STORY: Bartholomew explores a candy forest where gumdrops grow on trees.
 # Arrives and gasps -> his paw gets stuck on a giant sticky gumdrop, pops free, lands on his bottom ->
 # bounces on a giant squishy gumdrop like a trampoline -> shakes a gumdrop tree, gumdrops rain down
-# and one lands on his head -> finale: sits on a giant gumdrop munching one, cheeks full, wink.
+# and one lands on his head -> finale: sits on a giant gumdrop at sunset munching one, cheeks full, wink.
 # OUTFIT (every shot): a small mint-green bandana neckerchief tied around his neck. Nothing on his head.
+# v2 (2026-12-15): the user asked for much more creative, descriptive detail in every scene.
 
 cast:
   tree: >-
-    a gumdrop tree with a twisty white-and-pink striped candy trunk and a round fluffy
-    pastel-green crown dotted with many small shiny gumdrops in red, orange, yellow, green
-    and purple
+    a whimsical gumdrop tree about four times his height, with a thick twisty trunk that spirals
+    upward like a candy cane in glossy white and soft bubblegum-pink stripes, and a big round fluffy
+    crown of puffy pastel-green foliage shaped like a cloud, studded all over with dozens of small
+    shiny sugar-dusted gumdrops in cherry red, tangerine orange, lemon yellow, lime green and grape
+    purple that hang from the leaves like glowing jewel-bright fruit
   gumdrop: >-
-    a small dome-shaped gumdrop about the size of his paw, glossy see-through jewel-colored
-    jelly coated in sparkly white sugar crystals, with a flat bottom
+    a small dome-shaped gumdrop about the size of his paw, made of glossy see-through jewel-colored
+    jelly that glows softly where the light shines through it, coated all over in tiny sparkly white
+    sugar crystals that glint like frost, with a smooth flat bottom
   big_gumdrop: >-
-    one giant soft dome-shaped gumdrop as tall as his tummy and twice as wide as him, glossy
-    see-through raspberry-pink jelly coated in sparkly white sugar crystals, with a flat bottom
+    one giant soft dome-shaped gumdrop as tall as his tummy and about twice as wide as him, made of
+    glossy see-through raspberry-pink jelly that glows warmly from within where the light passes
+    through it, its rounded surface coated in a thick crust of sparkly white sugar crystals that
+    glitter like snow, with a wide flat bottom resting firmly on the grass and a soft squishy wobble
+    like a giant jelly cushion
 
 setting: >-
-  a storybook gumdrop forest: gumdrop trees with twisty white-and-pink striped candy trunks and
-  round fluffy pastel-green crowns dotted with small shiny colorful gumdrops, soft rolling
-  mint-green hills, little paths of pastel pebbles, giant sugar-coated gumdrops dotted around
-  the grass like boulders, puffy cotton-candy clouds in a soft pink-and-blue sky; no people in
-  the scene; no readable letters, words, numbers or logos anywhere
+  a magical storybook gumdrop forest that looks good enough to eat: gumdrop trees with thick twisty
+  trunks striped glossy white and bubblegum pink like candy canes, and big round cloud-like crowns
+  of puffy pastel-green foliage studded with small shiny sugar-dusted gumdrops in cherry red,
+  tangerine, lemon yellow, lime and grape purple; soft rolling hills of velvety mint-green grass
+  sprinkled with tiny rainbow sprinkles like wildflowers; winding little paths of smooth round
+  pastel pebbles that look like sugar-coated candies; giant sugar-frosted gumdrops in pink, orange
+  and lavender resting on the grass like friendly boulders; clusters of little lollipop flowers with
+  swirly spiral heads on thin white stems; a glittering stream of clear pale-blue syrup winding
+  between the hills in the distance; puffy cotton-candy clouds in pink and baby blue floating in a
+  soft dreamy pastel sky, with warm golden sunlight filtering through the trees and catching the
+  sugar crystals so everything sparkles gently; no people and no animals in the scene; no readable
+  letters, words, numbers or logos anywhere
 
 shots:
   - id: s1_arrival
     duration: 5
     beat: Arrival
     keyframe: >-
-      {name} wearing a small mint-green bandana neckerchief tied around his neck, standing on a
-      pastel pebble path in the lower middle of the frame, facing the camera, his whole body
-      visible from head to feet, his paws down by his sides; behind him the gumdrop forest:
-      several of {tree} on soft green hills and a few giant sugar-coated gumdrops on the grass;
-      a curious little smile; he has NOT yet turned around to look at the forest
+      {name} wearing a small mint-green bandana neckerchief knotted at the side of his neck with two
+      little tails sticking out, standing on a winding path of smooth round pastel candy pebbles in
+      the lower middle of the frame, facing the camera, his whole body visible from head to feet,
+      his paws down by his sides; behind him the gumdrop forest opens up like a wonderland: several
+      trees, each {tree}, rising from soft mint-green hills sprinkled with rainbow sprinkles, a few
+      giant sugar-frosted gumdrops resting on the grass like boulders, little swirly lollipop flowers
+      beside the path, the pale-blue syrup stream glittering in the distance, and cotton-candy clouds
+      drifting in the pastel sky; warm golden sunlight from behind lights up the edge of his curly
+      fur like a soft halo and makes the sugar crystals everywhere twinkle; he has a curious,
+      wondering little smile and has NOT yet turned around to look at the forest
     motion: >-
-      The forest behind him stays perfectly still for the whole shot, exactly the same size,
-      shape and position as in the first frame, like a painted backdrop. Within the first
-      second {name} turns his head and shoulders to look back over his shoulder at the gumdrop
-      trees. Around the two-second mark he turns back to face the camera with a big amazed gasp,
-      his eyes wide and his mouth a small round "o", both paws pressed to his cheeks. For the
-      last two seconds he does two excited little bounces on the spot, both feet leaving the
-      ground, and finishes with a happy closed-mouth grin.
+      The forest behind him stays perfectly still for the whole shot, exactly the same size, shape
+      and position as in the first frame, like a painted backdrop; only the sugar crystals twinkle
+      softly in the sunlight. Within the first second {name} slowly turns his head and shoulders to
+      peek back over his shoulder at the candy-striped gumdrop trees, his round ears perking up and
+      his little nose giving a curious sniff of the sweet air. Around the two-second mark he swings
+      back to face the camera with a huge amazed gasp, his tiny eyes wide and his mouth a small round
+      "o", both paws flying up to press against his fluffy cheeks in pure delight. For the last two
+      seconds he does two excited little bounces on the spot, both round feet leaving the candy
+      pebbles, his tummy jiggling and the tails of his neckerchief flapping, and he lands with a
+      happy closed-mouth grin, practically glowing with excitement.
     camera: static full shot, eye level, locked off, his whole body and the trees in frame
-    continuity: the trees and hills never move, grow or change; the mint-green neckerchief stays tied around his neck the whole time; nothing on his head; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
-    sfx: a gentle breeze, soft birdsong, soft pebble crunches as he bounces, an amazed little gasp
+    continuity: the trees, hills, gumdrop boulders and clouds never move, grow or change; the mint-green neckerchief stays tied around his neck the whole time; nothing on his head; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people or animals appear; eyes stay tiny black beads, no teeth show
+    sfx: a gentle warm breeze through soft leaves, distant birdsong, a faint sparkly shimmer in the air, soft clicky pebble crunches as he bounces, an amazed little gasp
 
   - id: s2_sticky
     duration: 5
     beat: Sticky paw
     # cause in frame: his paw is already pressed into the big gumdrop
     keyframe: >-
-      {name} wearing the small mint-green bandana neckerchief, standing on the grass in the
-      gumdrop forest right beside {big_gumdrop}, the gumdrop on the left of the frame and him on
-      the right, his side turned slightly so his face and front are visible to the camera, his
-      whole body visible; his left paw is pressed flat into the side of the big gumdrop and
-      stuck to it; he is leaning back a little and looking at his stuck paw with a puzzled frown;
-      he has NOT yet started pulling hard
+      {name} wearing the small mint-green bandana neckerchief, standing on velvety mint-green grass
+      in a sunny clearing of the gumdrop forest right beside {big_gumdrop}, the big gumdrop on the
+      left of the frame and him on the right, his body turned slightly so his face and front are
+      visible to the camera, his whole body visible from head to feet; his left paw is pressed flat
+      into the sugary side of the big gumdrop and sunk in a little, stuck fast, the sugar crystals
+      around his paw pushed aside so the shiny pink jelly shows through; he leans back slightly with
+      his other paw raised in confusion, looking at his stuck paw with a puzzled frown, one ear
+      tilted; behind them candy-striped gumdrop trees and swirly lollipop flowers in soft focus; he
+      has NOT yet started pulling hard
     motion: >-
-      The big gumdrop stays planted on the ground in the same spot for the whole shot and never
-      moves, slides or changes size. Within the first two seconds {name} leans back and tugs on
-      his stuck paw, harder and harder, the sugary jelly stretching a little where his paw
-      touches it. Around the two-second mark his paw pops free with a stretchy snap, he stumbles
-      backwards two small steps and plops down onto his bottom on the grass, facing the camera.
-      He looks at his paw, gives it a curious lick, and his face lights up into a delighted
-      closed-mouth grin at the camera.
+      The big gumdrop stays planted on the grass in exactly the same spot for the whole shot and
+      never moves, slides or changes size. Within the first two seconds {name} plants his feet,
+      leans back and tugs on his stuck paw, harder and harder, his cheeks puffing with effort, while
+      the soft pink jelly stretches out a little in a glossy gooey string where his paw is stuck and
+      the big gumdrop wobbles like a jelly. Around the two-second mark his paw pops free with a
+      stretchy snap, a little shower of sugar crystals sparkling off it, and he stumbles backwards
+      two small wobbly steps and plops down onto his round bottom on the soft grass, facing the
+      camera, his legs out in front of him. He blinks, raises his sugar-dusted paw to his face, gives
+      it one curious lick, and his whole face lights up into a delighted closed-mouth grin at the
+      camera as if to say "it's delicious!".
     camera: static medium-wide shot, eye level, locked off, his whole body and the whole big gumdrop in frame
-    continuity: only ONE big gumdrop, {big_gumdrop}, and it never moves, grows or changes color; no pieces come off it; the mint-green neckerchief stays on; nothing on his head; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
-    sfx: a gentle breeze, a squishy sticky stretching sound, a stretchy "plop" as his paw pops free, a soft thump on the grass, a curious little "mm"
+    continuity: only ONE big gumdrop, {big_gumdrop}, and it never moves, grows or changes color; no pieces come off it, only a few sparkling sugar crystals; the mint-green neckerchief stays on; nothing on his head; his paw stays the same caramel color; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people or animals appear; eyes stay tiny black beads, no teeth show
+    sfx: a gentle breeze, a squishy sticky stretching sound, a stretchy "thwop" as his paw pops free, a soft thump on the grass, a curious little "mm?"
 
   - id: s3_bounce
     duration: 5
@@ -84,69 +112,87 @@ shots:
     # he already stands on top of the squishy gumdrop, front visible
     keyframe: >-
       {name} wearing the small mint-green bandana neckerchief, standing on top of {big_gumdrop}
-      in the gumdrop forest, the gumdrop under him in the middle of the frame, facing the camera,
-      his whole body and the whole gumdrop visible, his knees slightly bent and his arms out to
-      the sides for balance, an excited wobbly look; he has NOT jumped yet and both feet are on
-      top of the gumdrop
+      in a sunny meadow of the gumdrop forest, the big gumdrop under him in the middle of the frame,
+      facing the camera, his whole body and the whole big gumdrop visible, with plenty of open
+      pastel sky above his head; the top of the gumdrop dimples softly under his round feet; his
+      knees are slightly bent and his arms stretched out wide to the sides for balance like a little
+      tightrope walker, his tongue NOT out, an excited wobbly look with his eyebrows raised; behind
+      him candy-striped gumdrop trees, rolling mint hills and cotton-candy clouds; he has NOT jumped
+      yet and both feet are on top of the gumdrop
     motion: >-
-      The big gumdrop stays in the same spot on the ground for the whole shot. Within the first
-      second {name} bends his knees and the top of the soft gumdrop squishes down under his feet
-      like a trampoline, then springs back up and bounces him into the air about his own height,
-      his ears flapping. He lands back on top of the gumdrop, it squishes down again, and he
-      bounces a second time, a little higher, with his arms up in the air. Around the
-      four-second mark he lands back on top, wobbles, finds his balance, and throws both arms up
-      with a big happy closed-mouth grin at the camera.
+      The big gumdrop stays in exactly the same spot on the ground for the whole shot. Within the
+      first second {name} bends his knees deep and the top of the soft gumdrop squishes down under
+      his feet like a jelly trampoline, the whole gumdrop wobbling and jiggling, then springs back
+      up and launches him into the air about his own height, his round ears flopping up, his
+      neckerchief tails fluttering and a little puff of sugar crystals sparkling off the gumdrop in
+      the sunlight. He drops back down onto the top of the gumdrop, it squishes deep again with a
+      jiggle, and he bounces a second time a little higher, both arms flung up in the air with joy.
+      Around the four-second mark he lands back on top, wobbles left and right with his arms
+      windmilling, finds his balance, and throws both arms up in triumph with a big happy
+      closed-mouth grin at the camera.
     camera: static wide shot, eye level, locked off, wide enough that his whole body and the whole gumdrop stay in frame at the top of each bounce
-    continuity: only ONE big gumdrop, {big_gumdrop}, the same one the whole time; it squishes and springs back but never moves away, grows or changes color; he always lands back on top of it; he keeps facing the camera; the trees in the background stay perfectly still; the mint-green neckerchief stays on; nothing on his head; no people appear; eyes stay tiny black beads, no teeth show
-    sfx: soft boingy squishy bounces, a little whoosh at the top of each bounce, a happy little "whee" hum with no words
+    continuity: only ONE big gumdrop, {big_gumdrop}, the same one the whole time; it squishes and springs back but never moves away, grows or changes color; he always lands back on top of it; he stays the same size and keeps facing the camera; the trees and clouds in the background stay perfectly still; the mint-green neckerchief stays on; nothing on his head; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people or animals appear; eyes stay tiny black beads, no teeth show
+    sfx: soft squishy "boing" bounces, a jelly wobble, a little airy whoosh at the top of each bounce, a happy little "whee" hum with no words
 
   - id: s4_gumdrop_rain
     duration: 5
     beat: Gumdrop rain
     keyframe: >-
-      {name} wearing the small mint-green bandana neckerchief, standing on the grass in the
-      gumdrop forest right beside the trunk of one {tree}, the trunk on the left of the frame and
-      him on the right, facing the camera at a slight three-quarter angle so his face and front
-      are visible, his whole body and the lower part of the tree crown visible; both paws hold
-      the twisty candy-striped trunk, ready to shake it; a mischievous little smile; nothing is
-      falling yet and nothing is on his head
+      {name} wearing the small mint-green bandana neckerchief, standing on velvety mint-green grass
+      right beside the trunk of one {tree}, the spiraling candy-striped trunk on the left of the
+      frame and him on the right, facing the camera at a slight three-quarter angle so his face and
+      front are visible, his whole body visible from head to feet and the lower part of the fluffy
+      green crown visible above him, with many small jewel-colored gumdrops, each {gumdrop},
+      hanging from its leaves; dappled sunlight falls through the crown onto his fur in soft golden
+      spots; both paws are wrapped around the glossy striped trunk, ready to shake it, and he gives
+      the camera a sly mischievous little smile with one eyebrow raised; nothing is falling yet and
+      nothing is on his head
     motion: >-
-      The tree stays rooted in the same spot for the whole shot and never grows or changes.
-      Within the first second {name} gives the candy-striped trunk two quick shakes with both
-      paws and the round green crown wobbles. Around the two-second mark a gentle shower of small
-      colorful gumdrops, each {gumdrop}, falls from the crown and bounces softly on the grass
-      around him. One single red gumdrop lands right on top of his head and sits there like a
-      tiny hat. He looks up at it with wide eyes, then looks at the camera with a big delighted
-      closed-mouth grin, the gumdrop still on his head.
+      The tree stays rooted in exactly the same spot for the whole shot and never grows, moves or
+      changes. Within the first second {name} grips the candy-striped trunk and gives it two quick
+      wiggly shakes with both paws, and the round fluffy green crown above him wobbles and rustles
+      like a jelly. Around the two-second mark a gentle sparkling shower of small colorful gumdrops,
+      each {gumdrop}, tumbles down from the crown in cherry red, tangerine, lemon, lime and grape,
+      bouncing softly and harmlessly on the grass around his feet like candy rain, glinting in the
+      sunlight. One single cherry-red gumdrop lands right on top of his head, between his ears, and
+      sits there perfectly balanced like a tiny jewel hat. He freezes, rolls his eyes upward to look
+      at it with wide surprised eyes, then looks at the camera and breaks into a big delighted
+      closed-mouth grin, the red gumdrop still balanced on his head.
     camera: static full shot, eye level, locked off, his whole body, the trunk and the lower crown in frame
-    continuity: only ONE tree in the foreground, {tree}; the falling gumdrops are all small, about the size of his paw, never bigger; exactly ONE red gumdrop ends up on his head and stays there; the mint-green neckerchief stays on; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people appear; eyes stay tiny black beads, no teeth show
-    sfx: a soft rustle of leaves as the tree shakes, a pitter-patter of soft little gumdrops bouncing on the grass, a soft "plip" as one lands on his head, a surprised little "oh"
+    continuity: only ONE tree in the foreground, {tree}; the falling gumdrops are all small, about the size of his paw, never bigger; exactly ONE red gumdrop ends up on his head and stays there; the mint-green neckerchief stays on; his feet are round flat padless feet in the same curly caramel fur, no foot pads; no people or animals appear; eyes stay tiny black beads, no teeth show
+    sfx: a soft rustle of leaves as the tree shakes, a pitter-patter of soft little gumdrops bouncing on the grass, a soft "plip" as one lands on his head, a surprised little "oh!"
 
   - id: s5_finale
     duration: 6
     beat: Sweet treat
     # finale: the end frame locks the full cheeks, wink and closed-mouth smile
     keyframe: >-
-      {name} wearing the small mint-green bandana neckerchief, sitting on top of
-      {big_gumdrop} in the gumdrop forest at golden sunset, facing the camera, his whole body
-      and the whole big gumdrop visible, his feet dangling over its front; he holds one small
-      red gumdrop, {gumdrop}, in both paws in front of his tummy, looking at it with a happy
-      hungry look; his mouth is closed and he has NOT taken a bite yet
+      {name} wearing the small mint-green bandana neckerchief, sitting on top of {big_gumdrop}
+      on a gentle hilltop of the gumdrop forest at golden sunset, facing the camera, his whole body
+      and the whole big gumdrop visible, his round feet dangling over its glowing front; behind him
+      the candy-striped gumdrop trees are silhouetted against a dreamy sunset sky of peach, rose-pink
+      and lavender with glowing cotton-candy clouds, and the warm low sun makes the big pink gumdrop
+      glow from inside like a lantern and sets the sugar crystals sparkling like tiny stars; he holds
+      one small cherry-red gumdrop, {gumdrop}, in both paws in front of his tummy, gazing down at it
+      with a happy, hungry, dreamy look; his mouth is closed and he has NOT taken a bite yet
     end_keyframe: >-
-      {name} in the same place on top of the same big gumdrop, the forest and sky unchanged and
-      he is exactly the same size, now holding his empty paws on his tummy, his cheeks puffed
-      out round and full, one eye closed in a wink, a small soft closed-mouth smile with no teeth
+      {name} in the same place on top of the same big gumdrop, the forest, the sunset sky and the
+      glowing light unchanged and he is exactly the same size, now resting both empty paws on his
+      round tummy, his cheeks puffed out round and full, one eye closed in a wink, a small soft
+      closed-mouth smile with no teeth
     motion: >-
-      The forest, the sky and the big gumdrop he sits on stay perfectly still for the whole shot,
-      exactly the same size and position as in the first frame, like a painted backdrop. Within
-      the first two seconds {name} lifts the small red gumdrop to his mouth and pops it in whole.
-      His cheeks puff out round as he chews slowly with his eyes closed in bliss, his feet
-      swinging happily. For the last second he pats his tummy with both paws, looks at the
-      camera and gives a slow wink with a small soft closed-mouth smile.
+      The forest, the sunset sky and the big gumdrop he sits on stay perfectly still for the whole
+      shot, exactly the same size and position as in the first frame, like a painted backdrop; only
+      the sugar crystals twinkle softly in the golden light. Within the first two seconds {name}
+      lifts the small cherry-red gumdrop up to his mouth with both paws and pops it in whole. His
+      cheeks puff out round as he chews slowly and happily with his eyes closed in pure bliss, his
+      ears relaxed and his round feet swinging back and forth over the edge of the glowing pink
+      gumdrop. For the last second he pats his round tummy with both paws, opens his eyes, looks
+      straight at the camera and gives a slow, cheeky wink with a small soft closed-mouth smile.
     camera: static full shot, eye level, locked off, his whole body and the whole big gumdrop in frame
-    continuity: only ONE big gumdrop under him, {big_gumdrop}, and it never moves, grows or changes; only ONE small red gumdrop, which goes into his mouth and does not come back; he stays sitting in the same spot and never jumps; the mint-green neckerchief stays on; nothing on his head; no people appear; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
-    sfx: a gentle evening breeze, soft crickets, a soft chewy munching sound, a contented little "mmm"
+    continuity: only ONE big gumdrop under him, {big_gumdrop}, and it never moves, grows or changes; only ONE small red gumdrop, which goes into his mouth and does not come back; he stays sitting in the same spot and never jumps; the mint-green neckerchief stays on; nothing on his head; no people or animals appear; his mouth stays a small soft plush mouth, no teeth ever show; eyes stay tiny black beads
+    sfx: a gentle warm evening breeze, soft crickets, a soft chewy munching sound, a contented little "mmm"
 
 music:
   duration: 26
-  mood: sweet whimsical candy-land music with glockenspiel, plucky pizzicato strings, soft ukulele and light bouncy percussion, playful and bubbly, ending warm and cozy
+  mood: sweet whimsical candy-land music with sparkly glockenspiel, plucky pizzicato strings, bouncy ukulele, soft bubbly marimba and light playful percussion, cheerful and magical, slowing to a warm cozy golden-hour ending
