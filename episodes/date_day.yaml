@@ -81,6 +81,7 @@ shots:
     sfx: a soft warm breeze, gentle birdsong, a rustle of leaves, a soft grass scuff, a tiny delighted gasp
 
   - id: s2_milkshake
+    lock_clip: true
     keyframe_pick: 3
     duration: 5
     beat: Two straws
