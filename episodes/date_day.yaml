@@ -109,7 +109,7 @@ shots:
     keyframe: >-
       {name} wearing a small cherry-red bow tie at his neck, sitting on the gingham picnic blanket in
       the CENTER of the frame facing the camera, his whole body visible from head to feet, holding
-      one crunchy golden waffle cone in his RIGHT paw (on the LEFT side of the image) topped with one
+      one crunchy golden waffle cone in his LEFT paw (on the RIGHT side of the image, nearest the bunny) topped with one
       single big round scoop of pastel-pink strawberry ice cream, held up in front of his chest; his
       other paw rests on his knee; {bunny} sits beside him on the blanket on the RIGHT side of the
       frame, turned toward him and watching him with a sweet smile, her paws in her lap and no ice
@@ -125,9 +125,9 @@ shots:
       his ears popping straight up in surprise. {bunny} covers her mouth with both paws, her floppy
       ears bouncing. For the last two seconds he sticks his little tongue out and up as far as it
       goes, wiggling it, and licks the dollop clean off his nose in one swoop, then grins at the camera
-      with a happy, sheepish closed-mouth smile. The cone stays in his right paw the whole time.
+      with a happy, sheepish closed-mouth smile. The cone stays in his left paw the whole time.
     camera: static medium shot, eye level, locked off, both of them fully in frame
-    continuity: only ONE ice-cream cone with ONE pink scoop, and it stays in his right paw the whole time; only the tip of his nose gets ice cream, the rest of his face and fur stays clean caramel; only ONE bunny, {bunny}, with no food of her own; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her right ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE ice-cream cone with ONE pink scoop, and it stays in his left paw (on the right side of the image) the whole time; only the tip of his nose gets ice cream, the rest of his face and fur stays clean caramel; only ONE bunny, {bunny}, with no food of her own; the red bow tie stays at his neck; nothing on his head; her pink bow stays on her right ear; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
     sfx: a gentle breeze, birdsong, a soft wet squish, a surprised little "hm?", a quick slurpy lick, a tiny muffled laugh from the bunny
 
   - id: s4_yawn_move
