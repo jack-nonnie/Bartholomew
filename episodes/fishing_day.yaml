@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
 approved: true                       # script approved 2026-12-15
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks B,A,B,B,A approved 2026-12-15
 
 # STORY: Bartholomew goes fishing off a little wooden dock on a lily-pad pond.
 # Proud cast -> dozes off waiting, the bobber dips and jolts him awake -> big tug-of-war that
@@ -24,6 +24,7 @@ setting: >-
 
 shots:
   - id: s1_cast
+    keyframe_pick: 2
     duration: 5
     beat: Proud cast
     # side view: the water he casts into is already in frame on the left
@@ -43,17 +44,18 @@ shots:
       swings the fishing rod forward over his head in one big wind-up, his
       whole body leaning into it and one foot lifting off the dock. The thin
       line whips out over the water and the little red-and-white bobber flies
-      in an arc and lands with a small plop on the calm water on the left,
+      in an arc and lands with a small plop on the calm water in front of the dock,
       between two lily pads, sending out gentle ripples. Around the
       two-and-a-half-second mark he plants his foot back down, holds the rod
       out in one paw, and turns his head to the camera with a proud puffed-up
       chest and a big closed-mouth grin. For the last second the bobber
       floats still on the water.
-    camera: static wide shot at eye level from the side, locked off, the end of the dock and the water on the left in frame
+    camera: static wide shot at eye level from the side, locked off, the end of the dock and the water around it in frame
     continuity: only ONE fishing rod and only ONE red-and-white bobber in the entire scene at all times; only ONE bear; the yellow bucket hat stays on his head the whole time; the dock stays in the same place; no fish appear yet; no people appear; eyes stay tiny black beads, no teeth show
     sfx: gentle pond ambience with soft birdsong, a whooshing swish of the rod, the whiz of the line, a small plop on the water
 
   - id: s2_doze
+    keyframe_pick: 1
     duration: 5
     beat: Dozing
     # camera looks across the water at him, so his front shows and the bobber is in the foreground
@@ -82,6 +84,7 @@ shots:
     sfx: gentle pond ambience, a soft sleepy snore, a sudden plop of the bobber, a creak of the rod bending, a surprised little gasp
 
   - id: s3_tug
+    keyframe_pick: 2
     duration: 5
     beat: Tug-of-war
     # the bent rod and taut line are the visible cause; the tiny fish is still under water
@@ -112,6 +115,7 @@ shots:
     sfx: gentle pond ambience, creaking of the bending rod, scuffing feet on wooden planks, a small splash, a soft thump as he sits down
 
   - id: s4_tiny_catch
+    keyframe_pick: 2
     duration: 5
     beat: Tiny catch
     # the reveal: the tiny fish is already on the line, right in front of his face
@@ -138,6 +142,7 @@ shots:
     sfx: gentle pond ambience with soft birdsong, a tiny wet flipping sound from the fish, a soft deflated sigh hum with no words
 
   - id: s5_release
+    keyframe_pick: 1
     duration: 6
     beat: Finale
     # the fish is in his paws over the water, so the splash source is in frame
