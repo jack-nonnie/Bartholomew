@@ -4,6 +4,34 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 14: Fishing Day (2026-12-15)
+**Video:** `videos/bartholomew_fishing_day.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + banjo/ukulele countryside music)
+**Approved keyframes:** `episodes/assets/fishing_day/` (s4 v3 = the fish-swap edit; `fish_ref.png` = the canonical fish)
+**Outfit:** a small sunny-yellow bucket hat; it stayed on in every clip. Props: one wooden rod, one red-and-white bobber, one tiny orange goldfish (s3–s5).
+
+**Script changes at Gate 1:** none; approved as written.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Proud cast, bobber plops onto the water | 5s | B | First take. The pick held the rod to the other side, so "water on the left" became "in front of the dock" (free). |
+| 2 | Dozing, bobber dips, he wakes | 5s | A | First take; he grins rather than gasps. |
+| 3 | Tug-of-war, falls on bottom, fish flies out | 5s | B | **3 takes.** Take 1: a big scaly carp. Take 2 (with `cast:`): the right goldfish but ~3× too big. Take 3: "stays TINY, no longer than his paw, much smaller than his head", closer. |
+| 4 | Tiny catch: deadpan, shrug | 5s | v3 (edit of B) | Keyframe B's fish was a slim plain fish; edited to the s5 goldfish with a crop of it as reference ($0.09, first try). The re-render also added the missing shrug. |
+| 5 | Release, fish splashes his nose, laugh + wink | 6s | A | First take. The fish briefly reappears in his paws after the drop; the user was fine with it. |
+
+**Spend:** $2.27 (keyframes $0.99 over 11 images, clips $1.03 including 2 extra s3 takes and 1 extra s4 take, music $0.25). About $0.47 over plan, all on the fish.
+
+**User verdict:** "Looks good." The only issue: **the fish was a different fish in s3, s4 and s5**; "make sure when using an object or animal for multiple shots to have consistency in the description and make sure they are the same." In the retro: "make sure consistency of consistent objects/characters."
+Built in: episode `cast:` block + `{key}` placeholders (`prompts._fill`), a `[cast check]` lint in `script` (own-words mentions, and cast members that appear only mid-clip), template comment, and skill Gate 1 / Gate 2 checks.
+
+**Do differently next time**
+- Define every recurring animal/prop in `cast:` before writing the shots, and crop-compare it across keyframes at Gate 2.
+- When a cast member first appears mid-clip (s3's fish came out of the water), state its size against him in the motion, or give the shot an end frame that shows it.
+- Audio mean was −24 dB (a bit under the −16 to −22 target); ask whether the mix sounds quiet.
+
+---
+
 ## Ep 11: Scuba Day (2026-12-14)
 **Video:** `videos/bartholomew_scuba_day.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + steel pan/marimba/ukulele tropical music)
 **Approved keyframes:** `episodes/assets/scuba_day/` (including the finale end frame)

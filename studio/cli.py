@@ -14,6 +14,27 @@ from pathlib import Path
 from . import config, prompts, pipeline
 
 
+def cast_warnings(ep: dict) -> list[str]:
+    """Consistency lint for recurring animals/props (Fishing Day: the fish came out different in 3 shots).
+    1) a shot names a cast member in its own words instead of the shared {key} description;
+    2) a cast member appears only in the motion, not the keyframe, so the video model redraws it
+       from text alone (Fishing Day s3: the fish came out 3x too big)."""
+    import re
+    out = []
+    for key in (ep.get("cast") or {}):
+        for s in ep["shots"]:
+            fields = {f: s.get(f, "") or "" for f in ("keyframe", "end_keyframe", "motion", "continuity")}
+            text = " ".join(fields.values())
+            # "no fish appear yet" is fine: only positive mentions count
+            named = re.search(rf"(?<!no )\b{re.escape(key)}\b", text.replace("{" + key + "}", ""), re.I)
+            if named and "{" + key + "}" not in text:
+                out.append(f"{s['id']}: mentions '{key}' but never uses the shared {{{key}}} description")
+            if "{" + key + "}" in fields["motion"] and "{" + key + "}" not in fields["keyframe"]:
+                out.append(f"{s['id']}: {{{key}}} appears mid-clip but is not in the keyframe; the video model "
+                           f"will redraw it from text, so check its size/look against the other shots")
+    return out
+
+
 def script(ep_name: str, style_id: str | None = None) -> Path:
     ep = config.episode(ep_name)
     char = config.character()
@@ -27,6 +48,11 @@ def script(ep_name: str, style_id: str | None = None) -> Path:
          f"**Estimated cost (first pass):** ~${est['total_first_pass']} "
          f"(keyframes ${est['keyframes']:.2f}, video ${est['video']:.2f}, audio ${est['audio']:.2f})", "",
          "## Story", ""]
+    warns = cast_warnings(ep)
+    for w in warns:
+        print("  [cast check]", w)
+    if warns:
+        L[-2:-2] = ["**Consistency check (recurring cast):**", *[f"- {w}" for w in warns], ""]
     for i, s in enumerate(ep["shots"], 1):
         L.append(f"{i}. **{s['beat']}** ({s['duration']}s): {prompts._fill(s['motion'], char, ep)}")
     L += ["", f"**Music:** {prompts.music_prompt(ep)}", "",

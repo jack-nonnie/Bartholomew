@@ -38,6 +38,7 @@ bash scripts/check_env.sh
 ```bash
 python -m studio.cli script <ep>     # writes output/<ep>/script_<style>.md
 ```
+- Fix every `[cast check]` line it prints before sending (own-words mentions of a cast member; a cast member that only appears mid-clip needs a size line against him).
 - Send the file (SendUserFile, `display: render`) with a 3–5 line summary: the story beats, length, and estimated cost.
 - Iterate on wording until the user approves. **Then** set `approved: true` in the yaml, commit and push.
 
