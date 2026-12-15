@@ -28,7 +28,7 @@ def script(ep_name: str, style_id: str | None = None) -> Path:
          f"(keyframes ${est['keyframes']:.2f}, video ${est['video']:.2f}, audio ${est['audio']:.2f})", "",
          "## Story", ""]
     for i, s in enumerate(ep["shots"], 1):
-        L.append(f"{i}. **{s['beat']}** ({s['duration']}s): {' '.join(s['motion'].format(name=char['name']).split())}")
+        L.append(f"{i}. **{s['beat']}** ({s['duration']}s): {prompts._fill(s['motion'], char, ep)}")
     L += ["", f"**Music:** {prompts.music_prompt(ep)}", "",
           "## Exact prompts", "",
           "The character and style text repeats in every shot on purpose; it keeps the bear consistent.", ""]

@@ -15,6 +15,15 @@ keyframes_approved: true             # picks B,A,B,B,A approved 2026-12-15
 # OUTFIT (every shot): a small sunny-yellow bucket hat. PROPS: one simple wooden fishing rod
 # with a thin line and one small round red-and-white bobber; one tiny orange fish (s3-s5).
 
+# CAST: recurring animals/props, described ONCE and pasted into every shot as {fish}
+# (Fishing Day: three different wordings gave three different fish). Matches the s5 keyframe fish.
+cast:
+  fish: >-
+    one tiny round bright-orange cartoon goldfish about the size of his paw,
+    with a soft peach belly, one big round glossy black eye on each side, small
+    rounded orange fins and a short fan-shaped orange tail, smooth and shiny
+    with no scale pattern
+
 setting: >-
   a calm storybook pond on a sunny morning: still blue-green water dotted with
   round green lily pads and a few pink water lilies, soft reeds and cattails
@@ -24,6 +33,7 @@ setting: >-
 
 shots:
   - id: s1_cast
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Proud cast
@@ -55,6 +65,7 @@ shots:
     sfx: gentle pond ambience with soft birdsong, a whooshing swish of the rod, the whiz of the line, a small plop on the water
 
   - id: s2_doze
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Dozing
@@ -104,14 +115,14 @@ shots:
       skids forward on his heels toward the edge of the dock, his arms
       stretched out, leaning back with all his might. Around the
       two-and-a-half-second mark he gives one huge heave backward: the rod
-      springs straight, and one tiny orange fish no bigger than his paw pops
+      springs straight, and {fish} pops
       up out of the water on the end of the line with a small splash and
       swings up into the air in front of him. At the same moment he tumbles
       backward and lands sitting on his bottom on the dock, the rod still in
       his paws, the tiny fish dangling from the line. For the last second he
       blinks up at it with a surprised look.
     camera: static wide shot, low over the water looking at the dock, locked off, his whole body, the dock edge and the water in front in frame
-    continuity: only ONE fishing rod; only ONE fish in the entire scene at all times, a tiny orange fish no bigger than his paw, no other fish ever appears; only ONE bear; the yellow bucket hat stays on his head; he stays on the dock and never falls into the water; no people appear; eyes stay tiny black beads, no teeth show
+    continuity: only ONE fishing rod; only ONE fish in the entire scene at all times, {fish}, no other fish ever appears, and it never grows; only ONE bear; the yellow bucket hat stays on his head; he stays on the dock and never falls into the water; no people appear; eyes stay tiny black beads, no teeth show
     sfx: gentle pond ambience, creaking of the bending rod, scuffing feet on wooden planks, a small splash, a soft thump as he sits down
 
   - id: s4_tiny_catch
@@ -123,7 +134,7 @@ shots:
       {name} wearing the small sunny-yellow bucket hat, sitting on his bottom on
       the small wooden dock facing the camera, legs stretched out in front of
       him, visible from his hat to his feet; he holds the simple wooden fishing
-      rod upright in both paws; one tiny orange fish no bigger than his paw
+      rod upright in both paws; {fish}
       dangles on the end of the thin line right in front of his face at nose
       height, wriggling a little; the pond and lily pads behind him; he stares
       at the tiny fish with wide eyes and a small round open mouth, NOT yet
@@ -138,10 +149,11 @@ shots:
       little lopsided closed-mouth smile. The tiny fish keeps wriggling on the
       line the whole time and stays the same size.
     camera: static medium shot at eye level, locked off, his whole upper body and the tiny fish in frame
-    continuity: only ONE fish in the entire scene at all times, the same tiny orange fish no bigger than his paw, which stays the same size; only ONE fishing rod; only ONE bear; the yellow bucket hat stays on his head; no people appear; eyes stay tiny black beads, no teeth show
+    continuity: only ONE fish in the entire scene at all times, {fish}, which stays the same size; only ONE fishing rod; only ONE bear; the yellow bucket hat stays on his head; no people appear; eyes stay tiny black beads, no teeth show
     sfx: gentle pond ambience with soft birdsong, a tiny wet flipping sound from the fish, a soft deflated sigh hum with no words
 
   - id: s5_release
+    lock_clip: true
     keyframe_pick: 1
     duration: 6
     beat: Finale
@@ -150,7 +162,7 @@ shots:
       {name} wearing the small sunny-yellow bucket hat, sitting on the edge of
       the small wooden dock facing the camera across the water, his legs
       dangling over the edge, his whole body visible; the fishing rod lies
-      beside him on the planks; he holds the one tiny orange fish gently in
+      beside him on the planks; he holds {fish} gently in
       both cupped paws just above the calm water below his feet; a kind,
       gentle smile; he has NOT yet let the fish go
     motion: >-
@@ -165,7 +177,7 @@ shots:
       shaking, then looks at the camera and gives a slow wink with a small
       soft closed-mouth smile.
     camera: static medium-wide shot, low over the water looking at the dock, locked off, his whole body and the water below him in frame
-    continuity: only ONE fish in the entire scene at all times, the same tiny orange fish, no other fish ever appears; only ONE fishing rod, which stays lying on the dock; only ONE bear, who stays sitting on the dock edge; the yellow bucket hat stays on his head; only his nose and face get a little wet, the rest of his fur stays dry and caramel; no people appear; eyes stay tiny black beads, no teeth show
+    continuity: only ONE fish in the entire scene at all times, {fish}, no other fish ever appears; only ONE fishing rod, which stays lying on the dock; only ONE bear, who stays sitting on the dock edge; the yellow bucket hat stays on his head; only his nose and face get a little wet, the rest of his fur stays dry and caramel; no people appear; eyes stay tiny black beads, no teeth show
     sfx: gentle pond ambience with soft birdsong, a little plop, a playful splash, a soft chuckle
 
 music:

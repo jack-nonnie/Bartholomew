@@ -15,6 +15,15 @@ personality: playful                 # playful | cozy | diva  (files in personal
 approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
 keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
 
+# CAST (optional): any animal or prop that appears in MORE THAN ONE shot. Describe it ONCE here in
+# full detail (shape, colors, eyes, markings, size compared to him) and write {key} in every keyframe,
+# motion and continuity line instead of re-describing it. Fishing Day: three wordings of "a tiny orange
+# fish" gave three different fish.
+# cast:
+#   fish: >-
+#     one tiny round bright-orange cartoon goldfish about the size of his paw, with a soft peach belly,
+#     one big round glossy black eye on each side, small rounded fins and a short fan-shaped tail
+
 # One sentence describing the world. It is rendered in the storybook style automatically,
 # so describe *what is there*, not the art style.
 setting: >-

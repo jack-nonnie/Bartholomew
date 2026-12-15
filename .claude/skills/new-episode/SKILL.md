@@ -33,6 +33,7 @@ bash scripts/check_env.sh
 - Will the motion reveal a part of him the keyframe hides (lying → standing)? Prefer a keyframe that shows his front, or name the hidden part in `continuity:`.
 - Every single animal or prop: "only ONE X in the entire scene at all times, no other X ever appears".
 - The outfit is spelled out in every keyframe and every `continuity:`.
+- **Any animal or prop in more than one shot** is defined once in `cast:` and referenced as `{key}` everywhere (Fishing Day: the fish came out different in 3 shots). Never re-describe it in your own words per shot.
 
 ```bash
 python -m studio.cli script <ep>     # writes output/<ep>/script_<style>.md
@@ -50,7 +51,8 @@ python -m studio.cli review keyframes <ep>            # output/<ep>/review/keyfr
   - the pose matching the shot;
   - props present;
   - the storybook world style;
-  - nothing floating or merged.
+  - nothing floating or merged;
+  - **recurring cast members match across shots:** crop each `cast:` animal/prop from every keyframe and compare side by side. If one differs, fix it with a direct edit, passing the good keyframe's crop as the second reference.
 - **End frames: Read `output/<ep>/review/end_frames_ghost.png`** (start and end laid on top of each other). The background must be sharp. A doubled edge on a planet, building or hill means the end frame moved or resized it, and the video WILL morph it (Moon Day s5). Re-roll that end frame (`--end-only --shots <id> --variant N`) before showing it. Also check in the overlay that **(a) the bear is the same size** (Scuba Day s5: he shrank) and **(b) the source of any effect (a blowhole, hole, nozzle, wand tip) is on the same spot in both images**, and that it's visible in the START frame where the motion needs it. If the start frame put it somewhere else, re-roll the start frame or move the action to where it is. Never "fix" an end frame by erasing the real source (Scuba Day s5: the spout at the real blowhole was removed and the one under him kept, so the blowhole jumped in the video).
 - Re-roll a clearly broken shot (`--shots <id> --variants 3` adds a v3) **before** showing it. Fix the prompt wording if the same mistake repeats.
 - Send the grid and say "columns = shots, rows = A/B", with a recommendation per shot.

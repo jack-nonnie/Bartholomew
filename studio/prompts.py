@@ -6,8 +6,12 @@ style text is identical in every shot of every episode; only the shot text chang
 from . import config
 
 
-def _fill(text: str, char: dict) -> str:
-    return " ".join(text.format(name=char["name"]).split())
+def _fill(text: str, char: dict, ep: dict | None = None) -> str:
+    """Fill {name} and any recurring cast member, e.g. {fish}, from the episode's `cast:` block.
+    Fishing Day: the fish was described differently in s3/s4/s5 and came out as three different fish.
+    One shared description pasted into every shot keeps a recurring animal or prop identical."""
+    cast = {k: " ".join(str(v).split()) for k, v in ((ep or {}).get("cast") or {}).items()}
+    return " ".join(text.format(name=char["name"], **cast).split())
 
 
 def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
@@ -24,7 +28,7 @@ def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
         look +
         f"CHARACTER: the reference photos show {char['name']}, a real plush teddy bear; keep his exact "
         f"design: {'; '.join(char['must_keep'])}. Full description: {char['identity']} "
-        f"SCENE: {_fill(shot['keyframe'], char)}. "
+        f"SCENE: {_fill(shot['keyframe'], char, ep)}. "
         f"SETTING: {' '.join(ep['setting'].split())}, rendered in the world style above. "
         f"Personality: {per['label'].lower()}, expressive animated face. "
         f"{config.FRAME_WORDS[config.aspect(ep)]}, the bear clearly visible and in focus. Do not copy the backgrounds of the reference images."
@@ -46,7 +50,7 @@ def end_keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> st
             "blowhole) stays on exactly the same spot, and anything coming out of it (water, smoke, sparkles) "
             "comes out of that same spot (Scuba Day: the spout moved to a new spot under the bear). "
             "Change only this: "
-            f"{_fill(shot['end_keyframe'], char)}. The SECOND image only shows how the bear's fur is rendered.")
+            f"{_fill(shot['end_keyframe'], char, ep)}. The SECOND image only shows how the bear's fur is rendered.")
 
 
 def video_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
@@ -54,11 +58,11 @@ def video_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
     sty = config.style(style_id or ep["style"])
     per = config.personality(shot.get("personality") or ep["personality"])
     return (
-        f"{_fill(shot['motion'], char).rstrip('.')}. "
+        f"{_fill(shot['motion'], char, ep).rstrip('.')}. "
         f"Camera: {shot['camera']}. "
         f"Character performance: {per['motion']}; expressive face with {per['expressions']}. "
         f"Continuity: keep everything from the first frame; the same outfit and props stay on the whole time, "
-        f"same framing and size. {shot.get('continuity', '').rstrip('.')}. "
+        f"same framing and size. {_fill(shot.get('continuity', ''), char, ep).rstrip('.')}. "
         f"The bear keeps the same curly caramel fur and brown suede nose throughout; his chest, tummy and back "
         f"are the same curly caramel fur as the rest of him, with no white or lighter patches; his eyes always "
         f"stay tiny glossy black beads, with no white eye whites and no cartoon eyes. "
