@@ -51,6 +51,7 @@ setting: >-
 shots:
   - id: s1_spotted
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Spotted!
     keyframe: >-
@@ -78,6 +79,7 @@ shots:
 
   - id: s2_big_sniff
     keyframe_pick: 3
+    lock_clip: true
     duration: 5
     beat: The big sniff
     # cause in frame: mama's nose is already right at his tummy
@@ -107,6 +109,7 @@ shots:
 
   - id: s3_back_scratch
     keyframe_pick: 2
+    lock_clip: true
     duration: 5
     beat: Back scratch
     # all three already have their backs against the trunk, fronts to camera
@@ -133,6 +136,7 @@ shots:
 
   - id: s4_stand_tall
     keyframe_pick: 3
+    lock_clip: true
     duration: 5
     beat: Stand tall
     keyframe: >-
@@ -159,6 +163,7 @@ shots:
 
   - id: s5_nap_pile
     keyframe_pick: 1
+    lock_clip: true
     duration: 6
     beat: Bear nap
     # finale: the end frame locks the closed-mouth wink
