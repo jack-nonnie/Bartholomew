@@ -5,7 +5,7 @@ video_model: happywan_prime          # series default since 2026-12-14
 aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
-approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+approved: true                       # script v3 approved 2026-12-15
 keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
 
 # STORY (user: "Bartholomew saves star wars", then "make it about actual star wars", then "add a ton of
