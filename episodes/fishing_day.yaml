@@ -122,10 +122,11 @@ shots:
       his paws, the tiny fish dangling from the line. For the last second he
       blinks up at it with a surprised look.
     camera: static wide shot, low over the water looking at the dock, locked off, his whole body, the dock edge and the water in front in frame
-    continuity: only ONE fishing rod; only ONE fish in the entire scene at all times, {fish}, no other fish ever appears, and it never grows; only ONE bear; the yellow bucket hat stays on his head; he stays on the dock and never falls into the water; no people appear; eyes stay tiny black beads, no teeth show
+    continuity: only ONE fishing rod; only ONE fish in the entire scene at all times, {fish}, no other fish ever appears; the fish stays TINY the whole time, no longer than his paw and much smaller than his head, and it never grows; only ONE bear; the yellow bucket hat stays on his head; he stays on the dock and never falls into the water; no people appear; eyes stay tiny black beads, no teeth show
     sfx: gentle pond ambience, creaking of the bending rod, scuffing feet on wooden planks, a small splash, a soft thump as he sits down
 
   - id: s4_tiny_catch
+    lock_clip: true
     keyframe_pick: 3                 # v3 = v2 with the fish swapped to the s5 goldfish (approved 2026-12-15)
     duration: 5
     beat: Tiny catch
