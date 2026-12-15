@@ -54,6 +54,7 @@ setting: >-
 
 shots:
   - id: s1_flower
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: The flower
@@ -106,6 +107,7 @@ shots:
     sfx: a gentle breeze, soft birdsong, two little slurping sips through straws, a tiny soft boop, a surprised little "mm"
 
   - id: s3_ice_cream
+    lock_clip: true
     keyframe_pick: 3
     duration: 5
     beat: Nose scoop
@@ -134,6 +136,7 @@ shots:
     sfx: a gentle breeze, birdsong, a soft wet squish, a surprised little "hm?", a quick slurpy lick, a tiny muffled laugh from the bunny
 
   - id: s4_yawn_move
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: The yawn move
@@ -160,6 +163,7 @@ shots:
     sfx: soft evening crickets, a gentle breeze, a big exaggerated stretchy yawn, a soft fabric rustle, a short innocent whistle
 
   - id: s5_fireflies
+    lock_clip: true
     keyframe_pick: 1
     duration: 6
     beat: Fireflies
