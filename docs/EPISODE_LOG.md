@@ -4,6 +4,35 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 16: Bear Buddies (2026-12-15)
+**Video:** `videos/bartholomew_bear_buddies.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + acoustic-guitar/bassoon woodland music)
+**Approved keyframes:** `episodes/assets/bear_buddies/` (`family_ref_B.png` = the canonical bear family, passed into every keyframe via `cast_refs:`)
+**Outfit:** a small mustard-yellow neckerchief, nothing on his head; it stayed on in every clip. Cast: `{mama}` (a huge real grizzly) and `{cubs}` (two dark-brown cubs with cream collars, 1.5× his size), rendered as real wild bears, never teddy bears.
+
+**Script changes at Gate 1:** none. The user approved with one request: "make sure there is consistency between the bears for each scene". So before any keyframe, I made a **bear family reference image** (2 options, $0.18; the user picked B) and added `cast_refs:` so it is passed into every keyframe.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Spotted: sniffs a daisy, turns, gasps, shy wave | 5s | A | First take. B dropped one cub. |
+| 2 | Big sniff: mama sniffs him, boops him onto his bottom | 5s | v3 | A/B had mama standing beside him, not sniffing; re-rolled with "head LOW at his tummy height, nose a finger's width away". First take. |
+| 3 | Back scratch with the cubs on a pine trunk | 5s | B | The cubs scratched, but he stepped forward with his arms out instead of rubbing his back. The user kept it. A had a stray storybook cottage. |
+| 4 | Stand tall: mama rears up, he stretches on tiptoe | 5s | v3 | A/B had mama filling the frame (no room to stand); re-rolled with "fills only the LOWER HALF, empty sky above taller than she is". First take; she stayed in frame. |
+| 5 | Bear nap: snuggles into sleeping mama, wink | 6s | A + end v1 | First take; the wink landed. |
+
+**Spend:** $2.34 (bear reference $0.18, keyframes $1.26 over 14 images incl. 2 re-rolls, clips $0.65, music $0.25). No clip re-rolls.
+
+**User verdict:** "Loved it."
+Built in: `cast_refs:` (episode-level reference images for recurring animals/props, inserted before the style ref plus a CAST REFERENCE line in the keyframe prompt), template comment, skill step.
+
+**Do differently next time**
+- For any recurring animal, make the cast reference image first (worth the $0.18): the bears matched in all 14 keyframes and all 5 clips.
+- A shot where a big animal will stand up or grow needs headroom written into the keyframe.
+- "Nose almost touching him" must be written as a low head position and a distance, or the animal just stands beside him.
+- A copy-the-others gag (back scratch) needs his own movement spelled out against the trunk ("his back stays pressed to the bark the whole time").
+
+---
+
 ## Ep 15: Gumdrop Forest (2026-12-15)
 **Video:** `videos/bartholomew_gumdrop_forest.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + glockenspiel/ukulele candy-land music)
 **Approved keyframes:** `episodes/assets/gumdrop_forest/` (s5 v3 + end v3 = finale B with the fur-feet fix)

@@ -44,6 +44,7 @@ python -m studio.cli script <ep>     # writes output/<ep>/script_<style>.md
 - Iterate on wording until the user approves. **Then** set `approved: true` in the yaml, commit and push.
 
 ## 3. Keyframes → GATE 2 (~$0.09/image)
+- **Recurring animals (or a hero prop) in `cast:`:** first make a cast reference image (2 options, ~$0.18): one clean picture of them side by side with him for scale, built with `prompts.keyframe_prompt` on a throwaway shot dict. Let the user pick, save it to `episodes/assets/<ep>/`, and list it under `cast_refs:`. It's then passed into every keyframe (Bear Buddies: the bears matched in every shot).
 ```bash
 python -m studio.cli keyframes <ep> --variants 2      # ~$0.18 per shot
 python -m studio.cli review keyframes <ep>            # output/<ep>/review/keyframes_grid.png

@@ -24,6 +24,12 @@ keyframes_approved: false            # GATE 2: set true ONLY after the user pick
 #     one tiny round bright-orange cartoon goldfish about the size of his paw, with a soft peach belly,
 #     one big round glossy black eye on each side, small rounded fins and a short fan-shaped tail
 
+# CAST REFERENCE IMAGE (recommended whenever cast: has an animal; Bear Buddies): before the keyframes, make one
+# clean picture of the recurring animals side by side with him for scale, let the user pick, save it in
+# episodes/assets/<ep>/ and list it here. It is passed into every keyframe so they look identical in every shot.
+# cast_refs:
+#   - episodes/assets/<ep>/family_ref_B.png
+
 # One sentence describing the world. It is rendered in the storybook style automatically,
 # so describe *what is there*, not the art style.
 setting: >-
