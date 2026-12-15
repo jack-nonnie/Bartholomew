@@ -5,7 +5,7 @@ video_model: happywan_prime          # series default since 2026-12-14
 aspect: "1:1"                        # series default since 2026-12-07
 personality: playful
 
-approved: false                      # GATE 1
+approved: true                       # script v1 approved 2026-12-15
 keyframes_approved: false            # GATE 2
 
 # STORY: Bartholomew takes a sweet plush bunny on a picnic date on a hilltop at golden hour.
