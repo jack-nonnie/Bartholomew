@@ -1,0 +1,191 @@
+title: Star Wars Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED
+video_model: happywan_prime          # series default since 2026-12-14
+aspect: "1:1"                        # series default since 2026-12-07
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY (user: "Bartholomew saves star wars", then "make it about actual star wars"). A private fan
+# video. Jedi Bartholomew on Tatooine under the twin suns: R2-D2 rushes up beeping, the Death Star hangs
+# in the sky -> he ignites his green lightsaber (and nearly singes his own ear) -> aboard the Death Star
+# he duels a towering Darth Vader, blocking a huge overhead strike -> he switches off his saber and saves
+# the galaxy the teddy-bear way: a big hug around Vader's leg, and Vader pats his head -> finale: medal
+# ceremony in the Rebel temple hall, R2 beeping, Vader slow-clapping at the side, wink.
+# OUTFIT (every shot): Jedi robes: a cream wrap tunic with a brown leather belt, and a brown hooded
+# Jedi cloak with the hood DOWN on his back (his ears must show). Nothing on his head.
+# No human faces anywhere (no Luke, Leia or Han): only masked or non-human characters.
+# Prompts call them "R2-D2" and "Darth Vader", never "the bear" (that word means him).
+# Settings: the episode `setting:` is Tatooine (s1-s2); s3-s5 set their own `setting:`.
+
+cast:
+  r2: >-
+    R2-D2, the little astromech droid from Star Wars, movie-accurate: a short barrel-shaped white body
+    with royal-blue panels and silver trim, a domed silver head with one round black eye lens and a small
+    red-and-blue indicator light, two side legs and a small center foot; he is as tall as Bartholomew's
+    shoulders; a real metal droid, not fluffy
+  vader: >-
+    Darth Vader from Star Wars, movie-accurate: a towering figure about three times as tall as Bartholomew,
+    in his glossy black helmet and black face mask, black armor chest panel with small colored buttons,
+    long flowing black cape, black gloves and boots; his face is never shown, only the black mask; his
+    lightsaber has a black-and-silver handle and a glowing red blade
+  lightsaber: >-
+    Bartholomew's Jedi lightsaber: a short brushed-silver handle with black grip ridges, and when it is
+    on, a long straight glowing green blade with a bright white core, about as long as his whole body
+  medal: >-
+    one round shiny gold medal about the size of his paw, hanging around his neck on a short gold-and-red
+    ribbon so it rests on his chest
+
+# Fill in after the user picks the cast reference image.
+# cast_refs:
+#   - episodes/assets/star_wars_day/cast_ref_A.png
+
+setting: >-
+  the desert planet Tatooine from Star Wars at sunset: rolling soft golden sand dunes with fine
+  wind-rippled sand, a few weathered sandstone rocks, and far in the distance a small white domed desert
+  homestead with a round doorway; a huge sky glowing in warm apricot, rose and lilac, with the famous TWIN
+  SUNS, one larger golden and one smaller orange, sitting low and side by side near the horizon on the
+  left; long soft violet shadows and a warm golden rim light on everything; no people; no bubbles; no
+  readable letters, words, numbers or logos anywhere
+
+shots:
+  - id: s1_twin_suns
+    duration: 5
+    beat: Twin suns
+    keyframe: >-
+      {name} wearing his Jedi robes (a cream wrap tunic with a brown leather belt and a brown hooded Jedi
+      cloak with the hood DOWN on his back, his ears showing), standing on the golden sand in the LEFT
+      half of the frame, his whole body visible from head to feet, facing the camera and gazing dreamily
+      at the twin suns with a calm little closed-mouth smile, his paws relaxed at his sides; {lightsaber}'s
+      silver handle hangs switched OFF from his belt, with NO blade; {r2} stands on the sand right beside
+      him on the RIGHT, his dome turned toward him; high in the upper-right sky hangs the Death Star, a
+      small grey round battle station like a moon with its round dish dent, clearly visible but far away;
+      he has NOT yet noticed it
+    motion: >-
+      The dunes, the twin suns, the homestead and the Death Star stay perfectly still like a painted
+      backdrop the whole shot, exactly the same size and position. For the first two seconds {r2} rocks
+      urgently side to side on his legs, his dome spinning and his indicator light flashing, beeping
+      frantically and tilting toward the Death Star. {name} follows his look up into the sky, spots the
+      Death Star, and around the two-second mark gasps with a small round open mouth, his ears shooting
+      straight up and his paws flying up to his cheeks. For the last two seconds he lowers his paws, narrows
+      his bead eyes with a brave determined closed-mouth frown, and grips the lightsaber handle on his belt
+      with one paw, his cloak flapping in the warm desert breeze.
+    camera: static medium-wide shot, eye level, locked off, him, R2-D2 and the Death Star all fully in frame
+    continuity: only ONE R2-D2, {r2}, staying on the sand beside him; only ONE Death Star, which never moves or changes size; the lightsaber stays on his belt, switched off with no blade; the Jedi robes stay on with the hood DOWN, his ears always showing; nothing on his head; the twin suns never move; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: a soft desert wind, sand hissing, frantic R2-D2-style droid beeps and whistles, a small surprised gasp, a cloak flapping
+
+  - id: s2_ignite
+    duration: 5
+    beat: Lightsaber
+    keyframe: >-
+      {name} wearing his Jedi robes (a cream wrap tunic with a brown leather belt and a brown hooded Jedi
+      cloak with the hood DOWN on his back, his ears showing), standing on the golden sand in the CENTER of
+      the frame, his whole body visible from head to feet, facing the camera with his feet planted wide in a
+      brave Jedi stance; he holds the silver handle of {lightsaber} upright in front of his chest with BOTH
+      paws; the blade is NOT yet on, so only the short silver handle shows, nothing glowing; he has a
+      serious focused closed-mouth expression with narrowed eyes; the twin suns glow low behind him on the
+      left
+    motion: >-
+      The dunes and the twin suns stay perfectly still. Within the first second the glowing green blade
+      snaps straight up out of the top of the handle to its full length, about as long as his body, lighting
+      his fur and face with a green glow; his eyes go wide with delight. For the next two seconds he swings
+      the lightsaber in one big swooshing circle over his head with both paws, showing off, but the glowing
+      blade swings a little too close past his own right ear, which flattens down in alarm as he flinches
+      and squeezes his eyes shut. For the last second he peeks one eye open, checks his ear is fine, then
+      holds the lightsaber proudly upright in front of him with a relieved, cheeky closed-mouth grin at the
+      camera.
+    camera: static medium-wide shot, eye level, locked off, him and the whole length of the blade in frame
+    continuity: only ONE lightsaber, {lightsaber}, staying in both of his paws the whole time, with only ONE green blade that never touches him; his ears stay on his head and his fur never burns or changes color; the Jedi robes stay on with the hood DOWN; nothing on his head; the twin suns never move; no other characters in this shot; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: the classic deep snap-hiss of a lightsaber switching on, a steady low electric hum, two big humming swooshes, a tiny startled "eep", a relieved little sigh
+
+  - id: s3_duel
+    duration: 5
+    beat: The duel
+    setting: &death_star >-
+      inside the Death Star from Star Wars: a vast glossy dark-grey metal hall with a polished black floor
+      reflecting the light, tall grey walls lined with rows of glowing white and pale-blue light panels,
+      and one huge round window on the back wall looking out on a starry purple space nebula; cool blue-grey
+      light with dramatic soft glows from the lightsabers; no people; no bubbles; no readable letters, words,
+      numbers or logos anywhere
+    keyframe: >-
+      {name} wearing his Jedi robes (a cream wrap tunic with a brown leather belt and a brown hooded Jedi
+      cloak with the hood DOWN on his back, his ears showing), standing on the polished floor on the LEFT
+      side of the frame, his whole body visible from head to feet, holding {lightsaber} with its green
+      blade glowing, raised up over his head in both paws, angled to block; {vader} towers on the RIGHT side
+      of the frame, his whole body visible from boots to helmet, about three times as tall as him, holding
+      his glowing red lightsaber up high in both gloved hands, about to swing it down; the two blades are NOT
+      yet touching; {name} looks up at him with a brave, determined closed-mouth frown; plenty of space
+      between them on the floor
+    motion: >-
+      The hall, the light panels and the round window stay perfectly still. For the first second {vader}
+      swings his red blade down in one heavy slow arc, and it clashes against the raised green blade of
+      {name} right above his head, the two blades crossing in an X with a burst of bright white sparks. Around
+      the two-second mark {name}'s knees wobble and bend under the weight, his ears flattening and his
+      cheeks straining, the blades sizzling together. For the last two seconds he plants his feet, gives one
+      big brave shove upward, and pushes the red blade away; {vader} takes one surprised step back, and
+      {name} holds his green lightsaber ready in front of him with a proud, determined closed-mouth smile.
+    camera: static wide shot, eye level, locked off, both of them fully in frame from feet to the top of the helmet
+    continuity: only ONE Darth Vader, {vader}, the same towering size the whole time, his face never shown; only ONE red blade and ONE green blade; the lightsaber stays in both of his paws; the Jedi robes stay on with the hood DOWN; nothing on his head; the room never changes; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: two steady humming lightsabers, a loud crackling lightsaber clash with sizzling sparks, deep mechanical breathing, a little straining grunt, a heavy boot step
+
+  - id: s4_force_hug
+    duration: 6
+    beat: The hug
+    setting: *death_star
+    keyframe: >-
+      {name} wearing his Jedi robes (a cream wrap tunic with a brown leather belt and a brown hooded Jedi
+      cloak with the hood DOWN on his back, his ears showing), standing on the polished floor in the CENTER
+      of the frame, his whole body visible from head to feet, his {lightsaber} switched OFF and hanging from
+      his belt with no blade; both of his little arms are held wide open for a hug and he has a sweet, warm
+      closed-mouth smile; {vader} stands right in front of him on the RIGHT, his whole body visible from boots
+      to helmet, towering about three times as tall as him, looking down at him; Vader's red lightsaber is
+      switched OFF and hangs at his belt with no blade; Vader's gloved hands hang at his sides; nobody is
+      touching yet
+    motion: >-
+      The hall, the light panels and the round window stay perfectly still. For the first two seconds {name}
+      waddles one step forward and wraps both arms around Darth Vader's black boot and lower leg in a big
+      squeezy hug, pressing his cheek against it and closing his eyes happily. {vader} freezes, his helmet
+      tilting down slowly in surprise, his cape still. Around the three-second mark Vader's shoulders sag
+      with a long breath, and he lowers one black gloved hand and gently pats {name} on the top of his head
+      twice, between his ears. For the last second {name} looks up at him with a big happy closed-mouth
+      smile, still hugging his leg.
+    camera: static wide shot, eye level, locked off, both of them fully in frame from feet to the top of the helmet
+    continuity: only ONE Darth Vader, {vader}, the same towering size the whole time, his face never shown, his helmet always on; both lightsabers stay switched off on their belts with no blades; the Jedi robes stay on with the hood DOWN, his ears always showing; nothing on his head; the room never changes; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: deep slow mechanical breathing, a soft squeezy plush hug, a long heavy sigh through the mask, two soft gloved pats
+
+  - id: s5_medal
+    duration: 5
+    beat: Galaxy saved
+    setting: >-
+      the grand Rebel ceremony hall from Star Wars: a huge ancient stone temple hall with tall grey stone
+      walls, long rows of soft-orange banners hanging high up, a wide stone staircase in the middle, and warm
+      golden sunlight pouring down from high windows in soft hazy beams; no people; no bubbles; no readable
+      letters, words, numbers or logos anywhere
+    keyframe: >-
+      {name} wearing his Jedi robes (a cream wrap tunic with a brown leather belt and a brown hooded Jedi
+      cloak with the hood DOWN on his back, his ears showing) and {medal}, standing proudly on the top step
+      of the stone staircase in the CENTER of the frame, his whole body visible from head to feet, facing the
+      camera with a proud closed-mouth smile and both eyes open, one paw touching the medal on his chest; his
+      {lightsaber} hangs switched OFF from his belt with no blade; {r2} stands on the step beside him on the
+      LEFT; {vader} stands off to the far RIGHT of the frame, a little behind, his whole body visible, his
+      gloved hands held together in front of his chest as if about to clap; the golden light beams shine
+      down on {name}
+    end_keyframe: >-
+      {name} now gives the camera a slow wink with a small soft closed-mouth smile and rosy proud cheeks,
+      still touching the medal on his chest; Darth Vader's gloved hands are now apart, mid-clap; everything
+      else is identical
+    motion: >-
+      The stone hall, the banners and the light beams stay perfectly still like a painted backdrop. For the
+      first two seconds {r2} rocks happily side to side on his legs, his dome spinning and his light
+      flashing, beeping with joy, while {vader} gives a few slow, solemn claps with his black gloved hands.
+      {name} puffs out his chest and polishes the shiny medal proudly with his paw. For the last two seconds
+      he turns to the camera and gives one slow, cheeky wink with a small soft closed-mouth smile.
+    camera: static wide shot, eye level, locked off, him, R2-D2 and Darth Vader all fully in frame
+    continuity: only ONE R2-D2, {r2}, and only ONE Darth Vader, {vader}, both staying in their spots, Vader's face never shown; only ONE medal, {medal}, staying around his neck; the lightsaber stays switched off on his belt; the Jedi robes stay on with the hood DOWN, his ears always showing; nothing on his head; he stays standing on the top step at the same size; his feet are round flat padless feet in the same curly caramel fur, no foot pads; eyes stay tiny black beads; no teeth ever show
+    sfx: a big echoing stone hall, happy R2-D2-style droid beeps and whistles, slow heavy gloved claps, deep mechanical breathing
+
+music:
+  duration: 26
+  mood: epic heroic orchestral space-opera adventure music in a cute storybook style, bold brass fanfares, soaring strings, timpani rolls and a playful glockenspiel, mysterious and windswept at first, then a dramatic duel, then warm and tender, ending in a triumphant victory march
