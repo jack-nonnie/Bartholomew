@@ -25,6 +25,7 @@ setting: >-
 
 shots:
   - id: s1_box
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: The box
@@ -49,6 +50,7 @@ shots:
     sfx: cosy crackling fire, cardboard flaps rustling open, a soft sparkle sound as the glow appears, an amazed little gasp
 
   - id: s2_tangled_lights
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Tangled lights
@@ -93,17 +95,21 @@ shots:
       The window, the tree and the room stay perfectly still, like a painted
       backdrop. Within the first second {name} gives one big tug and the tinsel
       strand pops free from the box. It springs up into the air and flops down
-      right over the top of his head, draping over his Santa hat and hanging down
-      over his face and shoulders like a long shaggy shiny silver wig. Around the
+      right over the top of his head. It drapes around the red Santa hat, which
+      stays on top of his head and stays clearly visible the whole time: the red
+      hat, its white trim and its white pompom poke out above the silver strands,
+      and the tinsel hangs down from under the hat brim over his face and
+      shoulders like a long shaggy shiny silver wig. Around the
       two-second mark he blinks through the silver strands, then sweeps the front
       strands aside off his face with one paw. For the last two seconds he puts
       his other paw on his hip, gives a slow sassy head toss so the silver "hair"
       swishes, and strikes a glamorous pose with a proud closed-mouth smile.
     camera: static medium shot, eye level, locked off, his whole upper body, the box and the space above his head in frame
-    continuity: only ONE tinsel strand, silver only, which ends up draped over his head and stays there; the red Santa hat with white pompom stays on his head under the tinsel and the green scarf stays on; only ONE box, which stays on the floor; only ONE tree, which never moves; no people appear; eyes stay tiny black beads, no teeth show
+    continuity: only ONE tinsel strand, silver only, which ends up draped over his head and stays there; the red Santa hat with its white trim and white pompom stays on top of his head and stays clearly visible above the tinsel the whole time, it never disappears or turns silver and the green scarf stays on; only ONE box, which stays on the floor; only ONE tree, which never moves; no people appear; eyes stay tiny black beads, no teeth show
     sfx: a cardboard rustle, a springy "fwip" as the tinsel pops free, a soft shimmery rustle as it lands, a swishy tinsel toss
 
   - id: s4_star
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Wobbly star
@@ -130,6 +136,7 @@ shots:
     sfx: a creaky wooden stool wobble, rustling pine needles, a soft relieved sigh, a little click as the star goes on
 
   - id: s5_finale
+    lock_clip: true
     keyframe_pick: 1
     duration: 6
     beat: Lights on
