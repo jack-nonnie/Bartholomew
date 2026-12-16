@@ -83,6 +83,7 @@ setting: >-
 shots:
   - id: s1_twin_suns
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Twin suns
     keyframe: >-
@@ -110,6 +111,7 @@ shots:
 
   - id: s2_ignite
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: Laser sword
     keyframe: >-
@@ -137,6 +139,7 @@ shots:
 
   - id: s3_duel
     keyframe_pick: 1
+    lock_clip: true
     duration: 5
     beat: The duel
     setting: &fortress_hall >-
@@ -175,6 +178,7 @@ shots:
 
   - id: s4_force_hug
     keyframe_pick: 1
+    lock_clip: true
     duration: 6
     beat: The hug
     setting: *fortress_hall
@@ -203,6 +207,7 @@ shots:
 
   - id: s5_medal
     keyframe_pick: 2
+    lock_clip: true
     duration: 5
     beat: Galaxy saved
     setting: >-
