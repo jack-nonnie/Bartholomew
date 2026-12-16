@@ -161,6 +161,7 @@ shots:
 
   - id: s5_big_jump
     keyframe_pick: 2                  # redo: B (clear ramp lip, end frame keeps the ramp)
+    lock_clip: true                   # user: "Keep it" (2026-12-16)
     duration: 6
     beat: Big jump
     # redo 2026-12-16 (user: "the ramp disappears out of nowhere"): the reframed keyframe had him riding the

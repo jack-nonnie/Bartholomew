@@ -18,7 +18,7 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **Spend:** about $5.85 (28 images $2.52 incl. 2 failed end frames + 1 fixed, 25 clips $3.08, Spa music $0.25), about $1.17 per episode. The Kling originals cost $5–7 each.
 
-**User verdict:** "The rest of them are great", except Ski Day's jump: "the ramp disappears out of nowhere". The reframed s5 keyframe had him riding the ramp straight at the camera, so HappyWan had no clear direction and erased the ramp about 2.5s in. **Redo:** a new side-view keyframe (ramp on the left with a clear upturned lip, open landing snow on the right) plus an end frame with the ramp unchanged (B of 2, $0.36 + $0.15 clip). The ramp stayed put. Reshoot total about $6.36.
+**User verdict:** "The rest of them are great", except Ski Day's jump: "the ramp disappears out of nowhere". The reframed s5 keyframe had him riding the ramp straight at the camera, so HappyWan had no clear direction and erased the ramp about 2.5s in. **Redo:** a new side-view keyframe (ramp on the left with a clear upturned lip, open landing snow on the right) plus an end frame with the ramp unchanged (B of 2, $0.36 + $0.15 clip). The ramp stayed put. Reshoot total about $6.36. The user: "Keep it."
 
 ---
 
