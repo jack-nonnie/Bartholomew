@@ -22,7 +22,7 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **Spend:** $2.16 (cast reference $0.18, keyframes $1.08 over 12 images, clips $0.65, music $0.25). No re-rolls; 3 blocked calls were not billed.
 
-**User verdict:** (pending)
+**User verdict:** "Looks good."
 
 **Do differently next time**
 - Franchise characters: fal's image model blocks movie-accurate designs, by name or by description. Propose original look-alikes up front, and say so at Gate 1.
