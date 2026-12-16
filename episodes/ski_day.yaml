@@ -160,35 +160,49 @@ shots:
     sfx: a crackling fireplace through the lodge window, a long slurp, a contented "mmm" sigh, soft wind, a little lick
 
   - id: s5_big_jump
-    keyframe_pick: 1                  # v1 = reframed square version of the original pick
+    keyframe_pick: 2                  # redo: B (clear ramp lip, end frame keeps the ramp)
     duration: 6
     beat: Big jump
-    # finale: one trick (a star jump in the air), then a hockey stop that sprays snow at the camera
+    # redo 2026-12-16 (user: "the ramp disappears out of nowhere"): the reframed keyframe had him riding the
+    # ramp straight at the camera, so HappyWan had no clear direction and erased the ramp mid-clip.
+    # Now a SIDE VIEW (ramp on the left, landing on the right) + an end frame that keeps the ramp in place.
     keyframe: >-
-      {name} wearing the red knitted bobble hat with the white pom-pom and the
-      short mint-green scarf, skiing fast up a smooth curved snow ramp on his
-      small red skis, crouched low, a red pole in each paw, a fierce,
-      determined grin, a clear blue sky and pastel mountain peaks ahead of the
-      ramp, the snowy landing slope visible beyond it; he is on the ramp and
-      has NOT yet jumped
-    # take 2: take 1 rose and landed back ON the ramp (read as a hop), and the final grin showed teeth
+      a wide side view of a sunny snowy ski slope seen from the side, like a
+      stage: on the LEFT half of the frame is one smooth curved snow ramp,
+      shaped like a gentle wave that rises from the left and ends in a short
+      upturned lip at the middle of the frame; on the RIGHT half of the frame
+      is a wide open flat snowy landing area with nothing on it; {name}
+      wearing the red knitted bobble hat with the white pom-pom and the short
+      mint-green knitted scarf is at the bottom LEFT of the ramp, skiing
+      toward the right up the ramp on his small red skis, seen from the side
+      with his body and face turned toward the camera, crouched low, a red
+      pole in each paw, a determined little closed-mouth smile; a clear blue
+      sky with puffy clouds and pastel mountain peaks fill the top half of the
+      frame, with plenty of empty sky above the ramp; he is on the ramp and
+      has NOT yet jumped; there is only ONE ramp
+    end_keyframe: >-
+      {name} has moved to the RIGHT half of the frame: he now stands on the
+      open flat snowy landing area on the right, well to the right of the
+      ramp's lip, both red skis flat on the snow and turned sideways after a
+      hockey stop, a little spray of powder snow settling around his skis,
+      both red poles planted in the snow, his body and face turned to the
+      camera with a big proud closed-mouth smile and one paw raised in a
+      little triumphant wave; the ramp on the left is completely unchanged,
+      with nobody on it; he is exactly the same size as in the first image
     motion: >-
-      {name} speeds up the ramp crouching low. Around the one-second mark he
-      shoots off the very end of the ramp and flies FORWARD, high into the
-      blue sky, far past the end of the ramp, the skis stuck to his feet, and
-      spreads his arms and legs wide into a big star shape with the poles out
-      to the sides, beaming with a small soft closed-mouth smile. He sails
-      over a gap of empty air and comes down on the open snowy slope BEYOND
-      and BELOW the ramp, closer to the camera, with a soft puff of powder;
-      he never lands back on the ramp. He bends his knees and skis toward the
-      camera. Around the four-second mark he swings both skis sideways in a
-      sharp hockey stop right in front of the camera, spraying a big
-      glittering wave of powder snow toward the lens. For the last second,
-      through the falling sparkles, he plants his poles and gives the camera
-      a big proud closed-mouth grin and a little triumphant wave.
-    camera: static wide shot, eye level, the ramp, the sky above it and the landing slope in front of the camera all in frame with room for the jump
-    continuity: he jumps forward off the end of the ramp and lands on the slope beyond it, never back on the ramp; the red bobble hat with the white pom-pom and the mint-green scarf stay on even in the air and the scarf stays short and snug; there is exactly one pair of red skis, always on his feet, and exactly two red poles, one in each paw; there is only one ramp; his mouth stays a small soft plush mouth, no teeth ever show
-    sfx: a fast swish up the ramp, a whoosh as he launches, a sparkly swish in the air, a soft powder landing, a big crunchy spraying skid of the hockey stop, a cheerful "ha!"
+      {name} skis up the ramp from left to right, crouching low. Around the
+      one-second mark he shoots off the upturned lip of the ramp and flies to
+      the RIGHT in a high arc through the blue sky, the skis stuck to his
+      feet, spreading his arms and legs wide into a big star shape with the
+      poles out to the sides and a small soft closed-mouth smile. He comes
+      down on the flat snowy landing area on the right with a soft puff of
+      powder, bends his knees, and around the four-second mark swings both
+      skis sideways in a sharp hockey stop, spraying a glittering wave of
+      powder snow. For the last second he plants his poles and gives the
+      camera a big proud closed-mouth smile and a little triumphant wave.
+    camera: static locked-off wide side shot, eye level; the camera never moves, pans or cuts, and the ramp, the landing area and the sky stay in frame the whole time
+    continuity: there is only ONE ramp and it stays in exactly the same place, size and shape on the left side of the frame for the whole clip, it never disappears or flattens; he jumps to the right and lands on the flat snow on the right, never back on the ramp; the red bobble hat with the white pom-pom and the mint-green scarf stay on even in the air; exactly one pair of red skis, always on his feet, and exactly two red poles, one in each paw; his eyes stay tiny black beads even in the air
+    sfx: a fast swish up the ramp, a whoosh as he launches, a soft powder landing, a big crunchy spraying skid of the hockey stop, a cheerful "ha!"
 
 music:
   duration: 25
