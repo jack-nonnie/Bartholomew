@@ -1,12 +1,12 @@
 title: Gym Day
 style: film3d_bear_storybook_world   # LOCKED series look
 image_model: nano_banana_21          # LOCKED
-video_model: kling_v4                # LOCKED
-aspect: "9:16"                       # vertical (made before the 1:1 switch)
+video_model: happywan_prime          # square reshoot 2026-12-16 (was kling_v4, 9:16)
+aspect: "1:1"                        # square reshoot 2026-12-16 (originals were 9:16)
 personality: playful
 
 approved: true                       # script approved 2026-11-25
-keyframes_approved: true             # GATE 2: picks B,A,A,A,A approved 2026-11-25
+keyframes_approved: true             # square reshoot: the user approved reframed keyframes in advance (auto-approval, 2026-12-16)
 
 setting: >-
   a bright, cheerful little gym with mint-green and peach exercise equipment, a
@@ -16,8 +16,7 @@ setting: >-
 shots:
   - id: s1_warm_up
     duration: 5
-    lock_clip: true
-    keyframe_pick: 2
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Warm-up
     keyframe: >-
       {name} wearing a red terry-cloth sweatband headband and matching red
@@ -33,15 +32,14 @@ shots:
     sfx: soft gym ambience, squeaky mat, a little surprised "oof", soft plop
   - id: s2_big_lift
     duration: 5
-    lock_clip: true
-    keyframe_pick: 1
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Big lift
     keyframe: >-
       {name} wearing a red sweatband headband and red wristbands, standing on a
       floor mat gripping a small shiny silver barbell with both paws at chest
       height; a big translucent red gummy bear is stuck on the left end of the
       bar and a big translucent green gummy bear on the right end, as the
-      weights; determined puffed-cheek face, the barbell NOT yet lifted overhead
+      weights; determined scrunched-up face, cheeks the same caramel fur, the barbell NOT yet lifted overhead
     motion: >-
       {name} pushes the barbell proudly up over his head, then the red gummy
       bear slowly slides off the left end and lands on the mat with a wobbly
@@ -52,8 +50,7 @@ shots:
     sfx: squishy jelly wobble, rubbery bounce, soft thud on the mat, mat squeak
   - id: s3_treadmill
     duration: 5
-    lock_clip: true
-    keyframe_pick: 1
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Treadmill
     keyframe: >-
       {name} wearing a red sweatband headband and red wristbands, standing on
@@ -72,8 +69,7 @@ shots:
     sfx: treadmill whir speeding up, quick little footsteps, a soft face-plant flump, a little squeak as he slides onto the mat
   - id: s4_jump_rope
     duration: 5
-    lock_clip: true
-    keyframe_pick: 1
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Jump rope
     keyframe: >-
       {name} wearing a red sweatband headband and red wristbands, standing on a
@@ -91,8 +87,7 @@ shots:
     sfx: rope whip-whip-whip speeding up, a quick tangle swish, little hops on the mat
   - id: s5_tuckered_out
     duration: 5
-    lock_clip: true                   # take 2 approved
-    keyframe_pick: 1
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Tuckered out
     personality: sleepy               # per-shot override (user request)
     keyframe: >-

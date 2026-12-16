@@ -62,6 +62,22 @@ def end_keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> st
             f"{_fill(shot['end_keyframe'], char, ep)}. The SECOND image only shows how the bear's fur is rendered.")
 
 
+def reframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
+    """Re-shape an approved keyframe from another aspect (the vertical Ep 1-5) into this episode's aspect,
+    as a direct edit (refs: [old keyframe, style ref]), so the approved pose and scene are kept."""
+    char = config.character()
+    return ("Edit the FIRST image. Recompose it as a " + config.FRAME_WORDS[config.aspect(ep)] + " picture of "
+            "the exact same moment: the same bear, pose, facial expression, outfit, props, animals, lighting, "
+            "camera angle and storybook world, all kept identical. Extend the scene naturally to the sides to "
+            "fill the new frame, and trim a little empty sky or floor at the top and bottom if needed. The whole "
+            "bear (ears, hat, paws and feet) and every prop in the scene stay fully inside the frame, at the same "
+            "size compared to the scenery. Do not add any new characters, animals or props, and no copies of "
+            "existing ones. The bear keeps his exact look: curly caramel fur, tiny glossy black bead eyes, brown "
+            "suede nose; if the soles of his feet are visible they are covered in the same curly caramel fur, with "
+            "NO brown foot pads. The scene shows: " + _fill(shot['keyframe'], char, ep) + ". "
+            "The SECOND image only shows how the bear's fur is rendered.")
+
+
 def video_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
     char = config.character()
     sty = config.style(style_id or ep["style"])
@@ -75,6 +91,9 @@ def video_prompt(shot: dict, ep: dict, style_id: str | None = None) -> str:
         f"The bear keeps the same curly caramel fur and brown suede nose throughout; his chest, tummy and back "
         f"are the same curly caramel fur as the rest of him, with no white or lighter patches; his eyes always "
         f"stay tiny glossy black beads, with no white eye whites and no cartoon eyes. "
+        # Ski Day s5 (teeth in both grins) + Knight Day s2 / Date Day (foot pads when sitting): recurring, so built in
+        f"His smiles and grins are a small soft plush mouth, closed or only slightly open, never showing teeth. "
+        f"The soles of his feet are the same curly caramel fur, with no brown suede foot pads. "
         f"No extra characters, animals or copies of props appear that are not in the first frame. "
         f"Only what the motion describes changes: the background (sky, planets, moon, sun, clouds, buildings, "
         f"hills, scenery) stays completely fixed, with every object keeping exactly the same size, shape and "

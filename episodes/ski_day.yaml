@@ -1,12 +1,12 @@
 title: Ski Day
 style: film3d_bear_storybook_world   # LOCKED series look
 image_model: nano_banana_21          # LOCKED
-video_model: kling_v4                # LOCKED (standard; user decides Flash vs standard per episode at Gate 1)
-aspect: "9:16"                       # vertical (made before the 1:1 switch)
+video_model: happywan_prime          # square reshoot 2026-12-16 (was kling_v4, 9:16)
+aspect: "1:1"                        # square reshoot 2026-12-16 (originals were 9:16)
 personality: playful
 
 approved: true                       # script approved 2026-12-07
-keyframes_approved: true             # picks A,B,A(+end A),B,B approved 2026-12-07
+keyframes_approved: true             # square reshoot: the user approved reframed keyframes in advance (auto-approval, 2026-12-16)
 
 # OUTFIT (same in every shot): a red knitted bobble hat with a big white pom-pom,
 # a short mint-green knitted scarf tied snugly around his neck, a pair of small red skis
@@ -19,8 +19,7 @@ setting: >-
 
 shots:
   - id: s1_push_off
-    keyframe_pick: 1
-    lock_clip: true
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 4
     beat: Push off
     keyframe: >-
@@ -46,8 +45,7 @@ shots:
     sfx: soft wind, crunchy snow, a swish of skis on powder, a happy little "hoo!", distant birds
 
   - id: s2_snowball
-    keyframe_pick: 2
-    lock_clip: true
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 5
     beat: Snowball
     # physical gag: the cause (the snow mound) is in the keyframe, right in front of his ski tips
@@ -74,8 +72,7 @@ shots:
     sfx: swish of skis, a soft "flumpf" into snow, rolling crunching snow getting bigger, a muffled "whoa-oa-oa", a soft thud as it stops
 
   - id: s3_chairlift
-    keyframe_pick: 1
-    lock_clip: true
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 5
     beat: Chairlift scoop
     # CAUTION (mechanical gag, Kling's weakest area): ONE simple bench chair on ONE straight cable, the
@@ -132,8 +129,7 @@ shots:
     sfx: a low humming lift cable, a soft wooden "bonk" as the seat hits his knees, a surprised "oof!", red skis clacking together, gentle wind, a creak of the chair rising
 
   - id: s4_cocoa
-    keyframe_pick: 2
-    lock_clip: true
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 5
     beat: Cocoa break
     # the whipped cream is visible in the keyframe, so the moustache has a cause
@@ -160,8 +156,7 @@ shots:
     sfx: a crackling fireplace through the lodge window, a long slurp, a contented "mmm" sigh, soft wind, a little lick
 
   - id: s5_big_jump
-    keyframe_pick: 2
-    lock_clip: true                   # take 2 kept by user (brief googly eyes mid-air, teeth in final grin)
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 6
     beat: Big jump
     # finale: one trick (a star jump in the air), then a hockey stop that sprays snow at the camera

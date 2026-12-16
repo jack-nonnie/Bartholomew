@@ -160,6 +160,35 @@ def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None
     return files
 
 
+def reframe(ep_name: str, src_dir: str, shot_ids: list[str] | None = None) -> list[Path]:
+    """Re-shape approved keyframes (e.g. Ep 1-5's vertical ones in episodes/assets/<ep>/) into the episode's
+    current `aspect:`, as v1 start frames. End frames are then re-made with `keyframes --end-only`, so they
+    line up with the new start frame. ~$0.09 per shot."""
+    ep = config.episode(ep_name)
+    cfg = config.models()
+    image_model = ep.get("image_model") or cfg["defaults"]["image_model"]
+    m = cfg["image_models"][image_model]
+    out = config.ROOT / default_dirs(ep_name)["keyframes"]
+    log = config.out_dir(ep_name) / "cost.json"
+    style_refs = config.style(ep["style"]).get("style_refs", [])
+    src = config.ROOT / src_dir
+    files = []
+    for shot in ep["shots"]:
+        if shot_ids and shot["id"] not in shot_ids:
+            continue
+        cands = sorted(f for f in src.glob(f"{shot['id']}*.png") if "_end" not in f.name)
+        pick = [f for f in cands if f.stem.endswith(f"_v{shot.get('keyframe_pick', 1)}")]
+        if not cands:
+            raise SystemExit(f"No source keyframe for {shot['id']} in {src}")
+        source = (pick or cands)[-1]
+        print(f"  {shot['id']}: from {source.name}")
+        r = run(m["endpoint"], image_args(image_model, prompts.reframe_prompt(shot, ep), [str(source)] + style_refs,
+                                          config.aspect(ep)), est_cost=m["est_cost"], log=log,
+                label=f"reframe {shot['id']}")
+        files.append(download(first_url(r, "images", "image"), out / f"{shot['id']}_v1.png"))
+    return files
+
+
 # ---------- step 3: animate ----------
 
 def animate(ep_name: str, keyframe_dir: str, video_model: str | None = None,

@@ -1,12 +1,12 @@
 title: Beach Day
 style: film3d_bear_storybook_world   # LOCKED series look
 image_model: nano_banana_21          # LOCKED
-video_model: kling_v4                # LOCKED (user chose standard over Flash for this episode, 2026-11-28)
-aspect: "9:16"                       # vertical (made before the 1:1 switch)
+video_model: happywan_prime          # square reshoot 2026-12-16 (was kling_v4, 9:16)
+aspect: "1:1"                        # square reshoot 2026-12-16 (originals were 9:16)
 personality: playful
 
 approved: true                       # script approved 2026-11-28
-keyframes_approved: true             # picks A,A,A,A,A approved 2026-11-28
+keyframes_approved: true             # square reshoot: the user approved reframed keyframes in advance (auto-approval, 2026-12-16)
 
 # OUTFIT (same in every shot, user request): red-and-white striped swim trunks,
 # small round straw sun hat with a pink ribbon, white stripe of sunblock across his nose.
@@ -18,8 +18,7 @@ setting: >-
 
 shots:
   - id: s1_hot_sand
-    keyframe_pick: 2                  # redo keyframe B, approved 2026-11-28
-    lock_clip: true
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 3
     beat: Hot sand
     # redo: take 1 started on a boardwalk and Kling invented sand under him; now he starts ON the sand
@@ -34,7 +33,7 @@ shots:
       the sea behind him; he has NOT noticed the heat yet
     motion: >-
       {name} stands on the hot sand with a happy grin. Within the first second
-      his eyes squeeze and his cheeks puff out as he feels the scorching sand
+      his eyes squeeze and his whole body stiffens as he feels the scorching sand
       under his feet. He hops quickly from one foot to the other on the same
       spot, knees high, the rolled towel bouncing under his arm, then sprints
       away across the sand toward the sea in fast little tiptoe steps, glancing
@@ -43,8 +42,7 @@ shots:
     continuity: the ground is golden sand the whole time, no boardwalk or planks appear; the red-and-white striped swim trunks stay on, the straw sun hat with the pink ribbon stays on his head, the white sunblock stripe stays on his nose, and the striped towel stays rolled under his arm, all keeping their colors
     sfx: seagulls, gentle waves, quick soft sandy footsteps, a little surprised "hoo-hoo"
   - id: s2_sandcastle
-    keyframe_pick: 1
-    lock_clip: true
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 5
     beat: Sandcastle
     # physical gag: the cause (the incoming wave) is visible in the keyframe
@@ -71,8 +69,7 @@ shots:
     continuity: the water only ever reaches his tummy, his head, hat and arms stay completely dry and no water drips from his hat; the red-and-white striped swim trunks, the straw sun hat with the pink ribbon and the white sunblock stripe on his nose all stay on; the bucket stays red; there is only one sandcastle and it only melts down, it never moves or floats away
     sfx: waves, a big rushing whoosh of a wave, fizzing foam, a soft sandy slump, water draining back out, seagulls
   - id: s3_crab_pinch
-    keyframe_pick: 1
-    lock_clip: true                   # take 2 accepted by user (small white chest patch)
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 5
     beat: Crab pinch
     keyframe: >-
@@ -89,14 +86,13 @@ shots:
       straight up onto his feet, hopping on one leg while holding the other foot
       up with the crab dangling from his toe. He shakes his foot hard and the crab
       lets go, drops onto the sand and scuttles away sideways. For the last
-      second he clutches his toe, then glares after the crab with a grumpy,
-      puffed-cheek pout.
+      second he clutches his toe, then glares after the crab with a grumpy
+      little pout, his muzzle the same caramel fur, nothing pink on his face.
     camera: static medium-wide shot, eye level, the whole towel, the umbrella and the crab in frame
     continuity: the red-and-white striped swim trunks, the straw sun hat with the pink ribbon and the white sunblock stripe on his nose all stay on; there is only ONE crab in the entire scene at all times, no other crab ever appears, and it stays crab sized; the towel stays blue-and-white striped
     sfx: gentle waves, tiny clicking crab claws, a squeaky "eep!", soft thumping hops on sand, seagulls
   - id: s4_seagull_thief
-    keyframe_pick: 1
-    lock_clip: true
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 5
     beat: Seagull thief
     # physical gag: the seagull (the cause) is already standing right behind him in the keyframe
@@ -123,8 +119,7 @@ shots:
     continuity: the red-and-white striped swim trunks, the straw sun hat with the pink ribbon and the white sunblock stripe on his nose all stay on; there is exactly one seagull, white with a yellow beak, ordinary seagull sized; there is exactly one sandwich
     sfx: seagull squawks, flapping wings, a stretchy tugging creak of bread, a soft sandy flump, waves
   - id: s5_surfs_up
-    keyframe_pick: 1
-    lock_clip: true
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     duration: 5
     beat: Surf's up
     # finale: one big trick (a spinning aerial off the wave lip); board stays under his feet
@@ -146,9 +141,9 @@ shots:
       board. He lands back on the wave face with a big splash, bends his knees,
       steadies himself, and for the last two seconds glides down the wave in a
       cool relaxed stance, one paw raised in a "hang loose" wave at the camera
-      with a huge proud grin.
+      with a big proud closed-mouth smile, no teeth.
     camera: static wide shot, eye level, the whole wave, the bear and the sky above the wave all in frame with room for the jump
-    continuity: the red-and-white striped swim trunks, the straw sun hat with the pink ribbon and the white sunblock stripe on his nose all stay on, even during the spin; there is exactly one surfboard, it stays pastel mint green and stays under his feet the whole time
+    continuity: the red-and-white striped swim trunks, the straw sun hat with the pink ribbon and the white sunblock stripe on his nose all stay on, even during the spin; there is exactly one surfboard, it stays pastel mint green and stays under his feet the whole time; his eyes stay tiny black beads even during the spin; his mouth stays a small soft plush mouth, no teeth
     sfx: a rushing roar of the wave, a whoosh as he launches, a sparkly swish during the spin, a big splash landing, waves, distant seagulls
 
 music:

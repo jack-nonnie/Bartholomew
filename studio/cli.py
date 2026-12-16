@@ -215,6 +215,8 @@ def main():
     s.add_argument("--end-only", action="store_true", help="re-roll only end frames, from the existing start frames")
     s.add_argument("--image-model"); s.add_argument("--shots"); s.add_argument("--variants", type=int, default=1)
     s.add_argument("--variant", type=int, help="make ONLY this variant number (e.g. re-roll just v3's end frame); others are not re-billed")
+    s = sub.add_parser("reframe", help="re-shape approved keyframes from another aspect into the episode's aspect (v1)")
+    s.add_argument("episode"); s.add_argument("--from", dest="src", required=True); s.add_argument("--shots")
     s = sub.add_parser("animate"); s.add_argument("episode"); s.add_argument("--keyframes")
     s.add_argument("--video-model"); s.add_argument("--shots"); s.add_argument("--style")
     s.add_argument("--test", action="store_true", help="bake-off mode: skip keyframe approval gate")
@@ -234,6 +236,9 @@ def main():
             print(f)
     elif a.cmd == "keyframes":
         for f in pipeline.keyframes(a.episode, a.image_model, a.style, shots, a.variants, a.end_only, getattr(a, 'variant', None)):
+            print(f)
+    elif a.cmd == "reframe":
+        for f in pipeline.reframe(a.episode, a.src, shots):
             print(f)
     elif a.cmd == "animate":
         kdir = a.keyframes or pipeline.default_dirs(a.episode)["keyframes"]

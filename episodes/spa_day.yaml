@@ -1,11 +1,13 @@
 title: Spa Day
 style: film3d_bear_storybook_world   # chosen 2026-11-21: option-2 bear + option-4 world
 image_model: nano_banana_21
-video_model: kling_v4         # chosen 2026-11-21 after bake-off
-aspect: "9:16"                       # vertical (made before the 1:1 switch)
+video_model: happywan_prime          # square reshoot 2026-12-16 (was kling_v4, 9:16)
+aspect: "1:1"                        # square reshoot 2026-12-16 (originals were 9:16)
 personality: playful    # any file in personalities/
 approved: true          # script approved 2026-11-21
-keyframes_approved: true   # keyframes approved 2026-11-21 (B picks for s2, s4, s5)
+# square reshoot 2026-12-16: motion/continuity/sfx rewritten with the series lessons (rich step-by-step motion,
+# per-shot continuity, sfx with no music words, closed-mouth finale). Keyframes reframed from episodes/assets/spa_day/.
+keyframes_approved: true             # square reshoot: the user approved reframed keyframes in advance (auto-approval, 2026-12-16)
 setting: >-
   a bright, cozy boutique day spa with cream walls, light wood, eucalyptus
   plants, rolled white towels, candles and soft natural light
@@ -18,29 +20,42 @@ shots:
       spa's wooden reception counter, only head, ears and paws visible,
       wide-eyed and excited, a small sign-in bell beside them
     motion: >-
-      {name} bounces up on tiptoes, taps the little bell with a paw, ding,
-      then breaks into a huge delighted grin and wiggles with excitement
-    camera: slow push-in, eye level with the bear
-    continuity: the white fluffy spa robe stays on him the whole time and stays bright white
-    sfx: soft spa chimes, a bright little bell ding, happy squeak
+      {name} peeks over the warm wooden counter with wide, sparkling eyes, his
+      round ears perking up as he takes in the candles and rolled towels.
+      Within the first second he bounces up onto his tiptoes so his chin and
+      fluffy white robe collar rise just above the counter edge, reaches out
+      with one paw and taps the shiny little silver bell twice: ding, ding.
+      His face lights up into a big delighted smile and he gives a happy
+      little wiggle from side to side, his robe sleeves swishing. For the last
+      second he settles back behind the counter, both paws resting on its
+      edge, beaming at the camera with a small soft closed-mouth smile.
+    camera: static medium close-up, eye level with the bear, the counter, the bell and his head and paws in frame
+    continuity: the white fluffy spa robe stays on him the whole time and stays bright white; there is exactly one silver bell and it stays on the counter; he stays behind the counter and never climbs over it
+    sfx: a calm spa ambience with a soft trickle of a water fountain, two bright little bell dings, a happy little squeak
   - id: s2_face_mask
     duration: 5
-    keyframe_pick: 2
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Face mask
     keyframe: >-
       {name} reclining on a tiny cushioned lounge chair, a mint-green face mask
       on the muzzle area and two cucumber slices over the eyes, towel under the
       head, relaxed pose
     motion: >-
-      one cucumber slice slowly slides off; {name} opens one eye, looks
-      surprised, then grins mischievously, pops the cucumber in their mouth, and
-      leans back satisfied
-    camera: static close-up, slight top-down angle
-    sfx: tiny squish, crunch of cucumber, contented hum
+      {name} lies perfectly still and relaxed on the cushioned lounge chair,
+      the cool mint-green mask on his muzzle and a cucumber slice over each
+      eye. Around the one-second mark the cucumber slice over his left eye
+      slowly slides down his cheek and drops onto his tummy. He opens that one
+      tiny black bead eye, glances down at the slice in surprise, then lifts
+      it with one paw, pops it into his mouth and chews with a cheeky,
+      mischievous grin, the other cucumber slice still on his right eye. For
+      the last second he wriggles back into the cushion, folds his paws on his
+      tummy and settles down, satisfied.
+    camera: static close-up, slight top-down angle, his whole face, the mask, both cucumber slices and his paws in frame
+    continuity: the mint-green mask stays only on his muzzle and does not spread to the rest of his fur; there are exactly two cucumber slices, one eaten and one staying on his right eye; the towel stays under his head; his eyes stay tiny black beads
+    sfx: a calm spa ambience, a tiny wet squish as the slice slides, a crisp cucumber crunch, a contented "mmm" hum
   - id: s3_bubble_bath
     duration: 5
-    keyframe_pick: 2
-    lock_clip: true   # approved Kling take from the bake-off
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Bubble bath
     keyframe: >-
       {name} standing on top of the wide wooden rim of a small round hot tub,
@@ -48,37 +63,61 @@ shots:
       excited grin, about to cannonball into the tub below, which is overflowing
       with soap bubbles and foam, steam rising
     motion: >-
-      {name} hops in with a cannonball splash, foam explodes upward, then pops
-      back up wearing a big bubble crown on their head, giggling with eyes
-      squeezed shut and paddling paws
-    camera: medium shot, slight low angle, follows the splash
-    sfx: bubbling water, big playful splash, popping bubbles
+      {name} crouches on the wooden rim with his arms high and an excited grin.
+      Within the first second he springs up, tucks his knees to his chest,
+      hugs them in a tight little ball and drops straight down into the
+      middle of the foamy tub with a big cannonball splash; a tall burst of
+      white foam and shimmering soap bubbles explodes upward and rains back
+      down. Around the three-second mark he pops back up to his shoulders in
+      the foam, blinking, with a round crown of soap bubbles sitting on top of
+      his head between his ears. For the last second he paddles his paws on
+      the surface and grins at the camera with his eyes squeezed into happy
+      arcs and a small soft closed-mouth smile.
+    camera: static medium shot, slight low angle, the whole tub, the rim and the space above it in frame
+    continuity: there is only ONE hot tub and it stays the same size and shape; the foam stays white with soap bubbles; once he is in the water his fur looks only slightly damp and stays caramel; the bubble crown stays on his head once it forms
+    sfx: bubbling water, a big playful splash, foam fizzing, soft popping bubbles, a happy little gasp
   - id: s4_massage
     duration: 5
-    keyframe_pick: 2
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Hot stones
     keyframe: >-
       {name} lying belly-down on a tiny massage table with a white towel, a row
       of smooth black hot stones along their back, chin resting on crossed paws,
       candles glowing nearby
     motion: >-
-      {name} kicks their little feet happily in the air, wiggles, and melts into
-      the table with a blissful squeezed-eye smile as warm steam drifts up
-    camera: gentle side tracking shot
-    sfx: soft stone clinks, gentle water trickle, happy sigh
+      {name} lies belly-down on the white towel with his chin on his crossed
+      paws, the row of smooth glossy black stones along his back. Within the
+      first second he bends his knees and kicks his little feet up and down in
+      the air behind him, happily, like a kid lying on a rug. Around the
+      two-and-a-half-second mark he lets out a long blissful sigh and melts
+      flat into the table, his shoulders and cheeks sinking into the towel,
+      his feet drifting slowly back down. For the last second he lies totally
+      relaxed with his eyes squeezed shut in a dreamy, blissful smile as thin
+      wisps of warm steam curl up from the stones.
+    camera: static side shot, eye level with the table, the whole table, the bear from head to feet and the stones in frame
+    continuity: the hot stones stay in one neat row on his back and never fall off; there is exactly one massage table and one white towel; the soles of his feet are covered in the same curly caramel fur, no foot pads
+    sfx: a calm spa ambience, soft clinks of the stones, a gentle water trickle, soft thumps of little kicking feet, a long happy sigh
   - id: s5_finale
     duration: 5
-    keyframe_pick: 2
+    keyframe_pick: 1                  # v1 = reframed square version of the original pick
     beat: Afterglow
     keyframe: >-
       {name} wrapped in a fluffy white towel with a little towel turban on the
       head, sitting on a big round cushion holding a tiny teacup, glowing and
       fluffier than ever
     motion: >-
-      {name} takes a sip of tea, gives a big satisfied grin to the camera, then
-      flops backward into the soft cushion with arms out, paws in the air
-    camera: slow pull-back revealing the cozy spa room
-    sfx: teacup clink, soft flop on cushion, music swells and fades
+      {name} sits on the big round peach cushion, wrapped in the fluffy white
+      towel with the towel turban on his head, holding the tiny teacup in both
+      paws. Within the first second he lifts the cup and takes one slow,
+      delicate sip, his eyes closing with pleasure. He lowers the cup, opens
+      his eyes and gives the camera a big satisfied smile, small, soft and
+      closed-mouth. Around the three-second mark he tips over backward into
+      the soft cushion with his arms flung out wide, the teacup held carefully
+      upright in one paw, and his short legs pop up into the air. For the last
+      second he lies there sinking into the cushion, totally content.
+    camera: static medium-wide shot, eye level, the whole cushion and the cozy spa room around it in frame
+    continuity: the white towel wrap and the towel turban stay on him and stay white; there is exactly one teacup and it never spills; the soles of his feet are covered in the same curly caramel fur, no foot pads; his mouth stays a small soft plush mouth, no teeth
+    sfx: a calm spa ambience, a delicate teacup clink, a tiny sip, a soft whumph as he flops into the cushion, a contented sigh
 music:
   duration: 25
   mood: light, bouncy, playful acoustic spa music with soft marimba and pizzicato
