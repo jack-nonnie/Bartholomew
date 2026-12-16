@@ -93,7 +93,11 @@ shots:
       knees and about half a bear-length behind him; the chair has NOT yet
       touched him and he has NOT noticed it; there is only ONE chair on the
       cable, no other chairs, no lift towers in view, no other people
+    # square reshoot: the first end-frame edit left the chair in place and floated him beside it, so the
+    # move is now spelled out first: the chair itself moves, and he is ON its seat
     end_keyframe: >-
+      MOVE THE CHAIR: the one butter-yellow chairlift chair is no longer at the
+      left; it has slid along the cable to where {name} stands and lifted him:
       {name} wearing the red knitted bobble hat with the white pom-pom and the
       short mint-green scarf, SITTING IN the same single butter-yellow wooden
       chairlift chair: his bottom rests on the seat and his back leans against
