@@ -4,6 +4,24 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Square reshoot of Ep 1–5 (2026-12-16)
+**Videos replaced:** `videos/bartholomew_{spa_day,beach_day,gym_day,hiking_day,ski_day}.mp4`, now 1080×1080 (the vertical Kling originals stay in git history).
+**Why:** the user wanted the first five episodes to match the rest of the series. A free center crop worked (tested on Ski Day), but the user asked for a full reshoot with auto-approval ("move forward with auto approval, I trust you").
+
+**How**
+- New `python -m studio.cli reframe <ep> --from episodes/assets/<ep>`: a direct Nano Banana edit of each approved vertical keyframe into a square ("recompose as a square of the exact same moment; extend the scene to the sides"). All 25 kept the pose, outfit and scene first try; most came out a little wider, with more scenery.
+- Then HappyWan Prime with the scripts as they were, plus cleanups: Spa Day's thin pilot-era motion text rewritten in the rich step-by-step style (music words removed from sfx, closed-mouth finale), "puffed cheeks" removed (Beach, Gym, Hiking), closed-mouth smile on Beach Day's surf finale.
+- Built into every video prompt: no teeth in grins, and no foot pads.
+- Ski Day's chairlift end frame: the standard `--end-only` edit failed twice (the chair stayed put and he floated beside it, even with "MOVE THE CHAIR" spelled out). Fixed by re-framing the **original approved end frame** with the new square start as the background reference ("use exactly the background of the SECOND image so they line up"); the ghost check was clean. He lost his poles in the end frame.
+- All 5 episodes animated in parallel (5 background jobs), about 35 minutes for 25 clips. Every clip was usable first take, so there were no re-rolls.
+- Music: 4 episodes reused their original tracks from the cache (free); Spa Day got a new one.
+
+**Spend:** about $5.85 (28 images $2.52 incl. 2 failed end frames + 1 fixed, 25 clips $3.08, Spa music $0.25), about $1.17 per episode. The Kling originals cost $5–7 each.
+
+**User verdict:** pending (ask them to watch and listen).
+
+---
+
 ## Ep 18: Space Hero (2026-12-15)
 **Video:** `videos/bartholomew_space_hero.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + space-opera orchestral music)
 **Approved keyframes:** `episodes/assets/space_hero/` (`cast_ref_A.png` = Pip, him in robes, the Shadow Knight, passed into every keyframe via `cast_refs:`)
