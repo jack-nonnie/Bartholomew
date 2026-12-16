@@ -64,6 +64,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Re-shaping an old episode to a new aspect** (square reshoot of Ep 1–5): `studio.cli reframe <ep> --from episodes/assets/<ep>` edits each approved keyframe into the episode's `aspect:` as v1. It kept the pose and scene in 25/25 shots. *(built in)*
 - **Nano Banana edits won't move a big prop** (Ski Day chairlift, square reshoot): two end-frame edits of "the chair has moved to him and he sits in it" left the chair in place and floated him beside it. When an approved end frame already exists, reframe THAT, with the new start frame as the background reference ("use exactly the background of the SECOND image so they line up"). Clean ghost check first try.
 - **fal calls are cached by their exact arguments** (`output/.cache`): re-running a failed image with the same prompt returns the same bad image for free. Change the prompt text to get a new take.
+- **Jumps and travel need a side view** (Ski Day s5 square reshoot, the user: "the ramp disappears out of nowhere"): with the bear riding the ramp toward the camera, HappyWan erased the ramp mid-clip. Stage it like a side-scroller (ramp on one side, landing area on the other, sky above) and add an end frame with the ramp unchanged; the redo held the ramp the whole clip.
 - **Per-shot `use_end_frame: false`** animates from the start frame only while keeping the `end_keyframe:` text. *(built in)*
 
 ## Video generation
