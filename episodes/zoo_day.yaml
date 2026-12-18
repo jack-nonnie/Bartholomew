@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default
 personality: playful
 
 approved: true                       # script v2 approved 2026-12-18 (finale: copycat panda)
-keyframes_approved: false            # GATE 2
+keyframes_approved: true             # picks A, A, B (+ end B), A, A (+ end A) approved 2026-12-18
 
 # STORY (user: "Bartholomew goes to the Zoo"):
 # 1) a giraffe slurps the lettuce leaf right out of his paws, then gives him a big lick that leaves a curl in his fur ->
@@ -60,6 +60,7 @@ setting: >-
 
 shots:
   - id: s1_giraffe_lick
+    keyframe_pick: 1
     duration: 5
     beat: Giraffe snack
     setting: >-
@@ -90,6 +91,7 @@ shots:
     sfx: a light morning breeze, birdsong, a wet slurp, slow giraffe chewing, a big soft "shlup" lick, one soft chuckle
 
   - id: s2_penguin_waddle
+    keyframe_pick: 1
     duration: 5
     beat: Penguin waddle
     setting: >-
@@ -117,6 +119,7 @@ shots:
     sfx: soft pattering footsteps on ice, gentle water lapping, a curious little penguin chirp
 
   - id: s3_elephant_shower
+    keyframe_pick: 2
     duration: 6
     beat: Elephant shower
     setting: >-
@@ -154,6 +157,7 @@ shots:
     sfx: a soft elephant trumpet-snort, a gentle splashing water shower, dripping water, a brisk fluffy shake with droplets pattering on the grass
 
   - id: s4_flamingo_balance
+    keyframe_pick: 1
     duration: 5
     beat: Flamingo pose
     setting: >-
@@ -184,6 +188,7 @@ shots:
     sfx: gentle water ripples, soft reeds rustling, quick little hops on grass, a soft bouncy thump on the grass, a quiet flamingo honk
 
   - id: s5_panda_copycat
+    keyframe_pick: 1
     duration: 6
     beat: Copycat panda
     setting: >-
