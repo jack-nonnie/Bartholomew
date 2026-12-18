@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default
 personality: playful
 
 approved: true                       # GATE 1: script v2 approved 2026-12-18
-keyframes_approved: false            # GATE 2
+keyframes_approved: true             # GATE 2: picks B, B, B (+end B), A (+end A), A approved 2026-12-18
 
 # STORY (user: "Bartholomew has a day in the rain"):
 # 1) on his cottage porch he holds out a paw to test the rain; one fat raindrop plops right on his nose ->
@@ -14,7 +14,7 @@ keyframes_approved: false            # GATE 2
 # 3) a gust of wind flips his umbrella inside out (end frame locks the inside-out shape) ->
 # 4) he sits on a stone and tips out his boot: water gushes out, then a tiny green frog plops out after it ->
 # 5) finale back indoors: wrapped in a quilt with cocoa by the rainy window, he raises his mug to the same
-#    frog, now sitting on the windowsill outside, and it blinks back.
+#    frog, which has followed him home and sits inside on the windowsill, and it blinks back.
 # The frog appears in s4 and s5, so it is in cast: (+ a cast reference image). Shots s1-s4 share the
 # rainy village lane; s5 has its own indoor setting.
 
@@ -46,6 +46,7 @@ setting: >-
 
 shots:
   - id: s1_raindrop_nose
+    keyframe_pick: 2
     duration: 5
     beat: First raindrop
     setting: >-
@@ -76,6 +77,7 @@ shots:
     sfx: steady gentle rain on the porch roof, soft pattering drops on his paw, one tiny wet "plip", a soft thump of rubber boots on wood
 
   - id: s2_puddle_jump
+    keyframe_pick: 2
     duration: 5
     beat: Puddle jump
     keyframe: >-
@@ -99,6 +101,7 @@ shots:
     sfx: steady gentle rain, a springy hop, a big glittery puddle SPLOSH, two smaller stomping splashes, droplets pattering down
 
   - id: s3_umbrella_flip
+    keyframe_pick: 2
     duration: 5
     beat: Umbrella gust
     keyframe: >-
@@ -129,6 +132,7 @@ shots:
     sfx: steady rain drumming on the umbrella, a sudden whooshing gust of wind, flapping raincoat, a loud fabric "whump" as the umbrella flips, rain pattering on his head
 
   - id: s4_boot_frog
+    keyframe_pick: 1
     duration: 6
     beat: Frog in the boot
     keyframe: >-
@@ -160,6 +164,7 @@ shots:
     sfx: gentle rain, a gushing pour of water and a splash on stone, a few drips, a soft wet "plop", one tiny frog "ribbit"
 
   - id: s5_cocoa_window
+    keyframe_pick: 1
     duration: 6
     beat: Cozy cocoa
     personality: cozy
@@ -176,8 +181,7 @@ shots:
       lap and legs only, so the whole front of the raincoat with its brass clasps and corduroy collar is
       clearly visible, his head, ears and both paws out; his fur is dry and extra fluffy; with BOTH paws he holds ONE round
       cream-colored mug of hot cocoa topped with two little marshmallows, a soft curl of steam rising from
-      it; outside the window on the RIGHT, sitting on the outer windowsill on the other side of the glass,
-      is {frog}, facing him, its tiny size clearly visible against the big window; he looks over at the
+      it; on the RIGHT, sitting INSIDE on the wide wooden windowsill in front of the rainy glass, is {frog}, facing him, its tiny size clearly visible against the big window; he looks over at the
       frog with a warm, sleepy-happy closed-mouth smile
     motion: >-
       Rain trickles down the window glass in slow rivulets the whole time. {name} snuggles a little deeper
@@ -188,8 +192,8 @@ shots:
       hugs it with both paws, leans his head back against the armchair and gives the camera a soft,
       cozy closed-mouth smile with his eyes half-closed in happy crescents, holding that until the end.
     camera: static medium shot, eye level, locked off, him in the armchair and the whole window with the frog in frame the whole time
-    continuity: only ONE frog in the entire scene at all times, it stays OUTSIDE on the windowsill on the other side of the glass in the same spot and stays tiny; only ONE mug, it stays in his paws and he does not drink from it; the steam is only a soft faint curl; he stays in the armchair at the same size and never stands up; his fur stays dry warm curly caramel; the vintage mustard-yellow raincoat stays on him, the same color, with the brass clasps and corduroy collar, hood down; the quilt stays over his lap; the room, lamp and window stay perfectly still apart from the rain on the glass; the lamp light never changes; eyes stay tiny black beads; no teeth ever show
-    sfx: rain pattering softly on the window, a cozy creak of the armchair, a soft rustle of the quilt, one tiny muffled frog "ribbit" through the glass
+    continuity: only ONE frog in the entire scene at all times, it stays INSIDE on the wooden windowsill in front of the glass in the same spot and stays tiny; only ONE mug, it stays in his paws and he does not drink from it; the steam is only a soft faint curl; he stays in the armchair at the same size and never stands up; his fur stays dry warm curly caramel; the vintage mustard-yellow raincoat stays on him, the same color, with the brass clasps and corduroy collar, hood down; the quilt stays over his lap; the room, lamp and window stay perfectly still apart from the rain on the glass; the lamp light never changes; eyes stay tiny black beads; no teeth ever show
+    sfx: rain pattering softly on the window, a cozy creak of the armchair, a soft rustle of the quilt, one tiny soft frog "ribbit"
 
 music:
   duration: 26
