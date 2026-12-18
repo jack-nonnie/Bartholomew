@@ -43,6 +43,7 @@ setting: >-
 
 shots:
   - id: s1_static_balloon
+    lock_clip: true
     duration: 5
     keyframe_pick: 1
     beat: Static frizz
