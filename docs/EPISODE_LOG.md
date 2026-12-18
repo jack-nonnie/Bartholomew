@@ -4,6 +4,34 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 22: Laundry Day (2026-12-18)
+**Video:** `videos/bartholomew_laundry_day.mp4` (25.6s, 1080×1080, HappyWan Prime native sound effects + marimba/pizzicato/clarinet laundry music)
+**Approved keyframes:** `episodes/assets/laundry_day/`
+**Outfit:** none (he is the laundry). Cast: `{sock}` (pink/cream striped, s2–s5), `{washer}` (mint front-loader), `{basket}`; the sock matched in every shot.
+
+**Script history:** v1 approved as written.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Climbs into the washer, snuggles in towels | 5s | A + end A | The user asked for an end frame. "Door CLOSED" end frames failed 3× (door stayed open, twice a second bear appeared): Nano Banana won't swing a big part. Kept a door-open end frame (foot pad fixed by a direct edit) and dropped the door close from the motion. Clip: brief brown foot pads while climbing; the user kept it. |
+| 2 | Splash flings the sock onto his head | 5s | A (take 2) + end | Take 1: the sock hung in mid-air above the water and just drifted down (the user: "it should have water splash it onto his head"). Take 2: sock floating ON the water + "a wave splashes up and carries it", plus an end frame with it on his head. Worked. |
+| 3 | Spin cycle somersault → upside down | 6s | A + end A | **Not smooth** (the user). Not re-rolled at the user's request; lesson recorded. |
+| 4 | Dryer static fluff, sock sticks to ear | 6s | v3 + end | Take 1: "static sparks" gave a big blue flash and a starry dryer drum. Take 2 (no sparks): hopping out of the dryer made the dryer opening jump (a cut). Take 3: start frame made as a direct edit of the end frame, him already in the basket; continuous, but the user still found it not smooth. |
+| 5 | Pinned by his ears on the clothesline | 5s | A | First take. |
+
+**Spend:** $3.51 (keyframes ~$2.07 over 23 images incl. re-rolls and edits, clips ~$1.19 incl. 3 re-rolls, music $0.25).
+
+**User verdict:** _pending_ — the full spin (s3) and the dryer (s4) "still not smooth".
+
+**Do differently next time**
+- Full spins/flips of him: check past wins (Baseball Game standing twirl) or bake off another model first. *(built into LESSONS + template)*
+- An effect that moves a prop needs the cause touching the prop in the start frame (sock ON the water, splash carries it).
+- Never write "sparks"/"glow" for static or magic on HappyWan; it floods the frame with light.
+- When he leaves a big prop (a dryer, a car) mid-clip, the start frame hides part of it and the clip morphs it. Start him already out, with the start frame edited from the end frame.
+
+---
+
 ## Ep 21: Zoo Day (2026-12-18)
 **Video:** `videos/bartholomew_zoo_day.mp4` (27.6s, 1080×1080, HappyWan Prime native sound effects + marimba/pizzicato/bassoon zoo music)
 **Approved keyframes:** `episodes/assets/zoo_day/`
