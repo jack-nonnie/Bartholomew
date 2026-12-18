@@ -4,6 +4,32 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 21: Zoo Day (2026-12-18)
+**Video:** `videos/bartholomew_zoo_day.mp4` (27.6s, 1080×1080, HappyWan Prime native sound effects + marimba/pizzicato/bassoon zoo music)
+**Approved keyframes:** `episodes/assets/zoo_day/`
+**Outfit:** a sandy-khaki safari vest, nothing on his head (`{outfit}` in cast:); held in every clip. One real animal per shot (giraffe, penguin, elephant, flamingo, panda), each in `cast:` and rendered "like a nature documentary"; no cast reference image needed since none recurs.
+
+**Script history:** v1 finale was a panda cuddle. The user: "Panda cuddle can be improved". I offered bamboo boop (recommended), roly-poly cub, bamboo slide and copycat munch; the user picked copycat munch. v2 approved.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Giraffe steals lettuce, licks his cheek into a curl | 5s | A | Take 1: the lick went on the cheek next to the giraffe but **the curl appeared on his other cheek** (the user caught it). Re-roll naming the cheek by image side ("his LEFT cheek, on the RIGHT side of the image, next to the giraffe; the other cheek stays smooth") fixed it. |
+| 2 | Penguin waddle | 5s | A | First take. The bow didn't read and the penguin turned its whole body; the user kept it. |
+| 3 | Elephant shower → fluffy shake | 6s | B + end B | First take; the end frame locked the fluffy puff. |
+| 4 | Flamingo one-leg topple | 5s | A | First take. |
+| 5 | Copycat panda → flops on its back | 6s → 8s | A + end A | Take 1: the panda copied him **at the same time**, so the copycat joke didn't read (the user: there should be a delay). Re-roll at 8s with "copies him a moment LATE, after a clear pause, never at the same time" and per-beat timing worked. |
+
+**Spend:** $2.51 (keyframes $1.26 over 14 images, clips $1.00 incl. 2 re-rolls, music $0.25).
+
+**User verdict:** "Loved the final product." Asked to record the timing and wrong-cheek notes.
+
+**Do differently next time**
+- Name a left/right body part by **the side of the image** and say the other side stays unchanged. *(built into the template)*
+- Copy/echo gags (a copycat, call-and-response, mimicking): write an explicit pause between the action and the copy, and give the shot 1–3 extra seconds. *(built into the template)*
+
+---
+
 ## Ep 20: Baseball Game (2026-12-18)
 **Video:** `videos/bartholomew_baseball_game.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + ballpark accordion/pizzicato/clarinet music)
 **Approved keyframes:** `episodes/assets/baseball_game/`

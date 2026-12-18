@@ -70,6 +70,10 @@ shots:
     # For a physical gag, spell out the cause -> effect like stage physics ("the stone rocks forward
     # like a seesaw under his weight, he slides off its front edge, the stone stays put") and keep it
     # to ONE physical event; cut lead-in actions so the gag has time to play.
+    # LEFT/RIGHT (Zoo Day s1: the curl landed on the wrong cheek): name a body part by the side of the IMAGE
+    # ("his LEFT cheek, the one on the RIGHT side of the image, next to the giraffe") and say the other side stays unchanged.
+    # COPYCAT / ECHO beats (Zoo Day s5: the panda copied in sync, the joke didn't read): write "copies him a moment
+    # LATE, after a clear pause, never at the same time", give a second-by-second schedule, and add ~2s per copied beat.
     # NO CONTRADICTIONS: only describe effects where contact happened (the wave reaches his tummy ->
     # do NOT write "water drips from his hat"). Kling will invent the cause to match the effect.
     motion: >-
