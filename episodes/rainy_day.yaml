@@ -46,6 +46,7 @@ setting: >-
 
 shots:
   - id: s1_raindrop_nose
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: First raindrop
@@ -77,6 +78,7 @@ shots:
     sfx: steady gentle rain on the porch roof, soft pattering drops on his paw, one tiny wet "plip", a soft thump of rubber boots on wood
 
   - id: s2_puddle_jump
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Puddle jump
@@ -123,15 +125,16 @@ shots:
       {name} stands snug and dry under his umbrella. Around the first second a sudden gust of wind sweeps
       in from the left: the rain slants sideways, the hydrangeas sway, and the umbrella tugs upward so
       hard that he is pulled up onto the tips of his boots, arms stretched high, his raincoat flapping. In
-      the second and third seconds the umbrella canopy wobbles, then flips INSIDE OUT with a loud "whump",
+      the second and third seconds the umbrella canopy wobbles, then, over about half a second, its edges visibly bend upward one after another until the whole canopy flips INSIDE OUT with a loud "whump" (the white polka dots stay visible the whole time),
       bending up into a tulip shape with its ribs pointing at the sky. The gust drops away and he settles
       back flat on his feet, rain now sprinkling his head and ears. He looks up at the upside-down umbrella,
       blinks, then shrugs and gives the camera a sheepish closed-mouth grin.
     camera: static medium-wide shot, eye level, locked off, him and the whole umbrella in frame the whole time
-    continuity: only ONE umbrella in the entire scene at all times; he holds its handle with both paws the whole time and never lets go; the umbrella stays the same cherry red with white polka dots and stays in one piece, it only flips inside out, it never flies away; the vintage mustard-yellow raincoat stays on, the same color, with the brass clasps and corduroy collar, hood down; both red boots stay on; he stays in the same spot and the same size; the cottages and lane stay perfectly still apart from the hydrangeas swaying; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE umbrella in the entire scene at all times; he holds its handle with both paws the whole time and never lets go; the umbrella stays the same cherry red with big white polka dots on BOTH sides of the canopy, inside and outside, so the white dots are visible at every moment even when it tilts, and it stays in one piece, it only flips inside out, it never flies away; the vintage mustard-yellow raincoat stays on, the same color, with the brass clasps and corduroy collar, hood down; both red boots stay on; he stays in the same spot and the same size; the cottages and lane stay perfectly still apart from the hydrangeas swaying; eyes stay tiny black beads; no teeth ever show
     sfx: steady rain drumming on the umbrella, a sudden whooshing gust of wind, flapping raincoat, a loud fabric "whump" as the umbrella flips, rain pattering on his head
 
   - id: s4_boot_frog
+    lock_clip: true
     keyframe_pick: 1
     duration: 6
     beat: Frog in the boot
@@ -164,6 +167,7 @@ shots:
     sfx: gentle rain, a gushing pour of water and a splash on stone, a few drips, a soft wet "plop", one tiny frog "ribbit"
 
   - id: s5_cocoa_window
+    lock_clip: true
     keyframe_pick: 1
     duration: 6
     beat: Cozy cocoa
