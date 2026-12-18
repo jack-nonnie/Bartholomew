@@ -138,17 +138,16 @@ shots:
     sfx: a rising washing-machine whirr, a soft rumbling spin, a gentle thud-thud of tumbling, the machine winding down with a soft beep-free click
 
   - id: s4_static_fluff
-    lock_clip: true
-    keyframe_pick: 1
+    keyframe_pick: 3                 # v3 = direct edit of end v1 (take 1-2 cut/jumped when he hopped out of the dryer)
     duration: 6
     beat: Dryer fluff
     keyframe: >-
-      a round-doored pastel peach clothes dryer with NO letters or numbers stands against the back wall on
-      the RIGHT, its round door swung open; directly in front of its open door on the tiled floor stands
-      {basket}, half full of fluffy folded towels; {name} is sitting inside the dryer drum just behind the
-      open door, peeking out, facing the camera, his whole front visible; his fur is DRY but still
-      flattened and smooth, NOT fluffy yet; {sock} is still draped over his head; he looks out curiously
-      with a small closed-mouth smile, paws on the rim, about to hop down
+      fresh out of the dryer: {name} sits inside {basket} on fluffy folded towels on the tiled floor, facing the
+      camera, right in front of a round-doored pastel peach clothes dryer with NO letters or numbers, whose
+      door is open and whose drum behind him is dark and empty; his fur is his normal neat curly caramel fur,
+      NOT fluffy yet; {sock} is draped over the top of his head like a floppy striped hat, its toe dangling
+      beside his LEFT ear (on the RIGHT side of the image); his paws rest on the rim of the basket and he has
+      a small curious closed-mouth smile
     end_keyframe: >-
       the same moment a few seconds later: {name} now sits inside {basket} on the towels in the same spot in
       front of the dryer, facing the camera, still exactly the same size, and ALL his curly caramel fur is
@@ -161,18 +160,18 @@ shots:
       he grins at the camera, delighted and a little surprised, closed-mouth smile; the dryer stays in exactly
       the same place with its door open and the same peach color
     motion: >-
-      {name} scoots forward and, in the first second, hops out of the dryer and plops down into {basket} on
-      the soft towels with a little bounce. As he lands, his fur begins to fizz with static: over the next
-      two seconds every curl slowly lifts and puffs out bigger and bigger into a huge round fluffy poof, like
-      dandelion fluff, with NO sparks, NO flashes, NO glow and NO light effects at all, the lighting in the
-      room never changes. At the same time the sock slides down off the top of his head and stays touching
-      him the whole way: its cuff sticks to his LEFT ear, the one on the RIGHT side of the image, and the
-      sock stands straight out sideways from that ear, clinging by static; it never leaves his head and never
-      goes into the dryer. He pats his giant fluff with both paws in amazement, then looks at the camera with a
-      delighted, surprised closed-mouth grin.
+      {name} stays sitting in {basket} in the same spot the whole time; he never stands up, jumps or leaves
+      the basket. In the first second he gives a little happy wiggle on the towels. Then his fur begins to
+      fizz with static: over the next two seconds every curl slowly lifts and puffs out bigger and bigger
+      into a huge round fluffy poof, like dandelion fluff, with NO sparks, NO flashes, NO glow and NO light
+      effects at all, the lighting in the room never changes. At the same time the sock slowly slides down
+      off the top of his head, staying touching him the whole way: its cuff sticks to his LEFT ear, the one
+      on the RIGHT side of the image, and the sock stands straight out sideways from that ear, clinging by
+      static; it never leaves his head and never goes into the dryer. He pats his giant fluff with both paws
+      in amazement, then looks at the camera with a delighted, surprised closed-mouth grin.
     camera: static medium shot, eye level, locked off, the dryer door and the whole basket in frame
     continuity: only ONE sock in the entire scene at all times, it always touches his head and ends up stuck to his ear on the RIGHT side of the image; only ONE basket and ONE dryer, both stay in the same place and the same colors; the dryer door stays open and the inside of the dryer drum stays dark and empty, never glowing, never starry; NO sparks, flashes, glows or light effects ever appear and the room lighting never changes; his fur stays exactly warm caramel when it puffs up; the soles of his feet are covered in the same curly caramel fur with no pads; the shelf and walls stay perfectly still; eyes stay tiny black beads; no teeth ever show
-    sfx: a soft dryer tumble winding down, a door creak, a fluffy plop into the basket, a soft fizzy crackle, a springy "poof"
+    sfx: a soft dryer hum winding down, a fluffy towel rustle, a soft fizzy crackle, a springy "poof"
 
   - id: s5_clothesline
     lock_clip: true
