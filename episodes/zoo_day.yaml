@@ -82,15 +82,18 @@ shots:
       one smooth pull; the leaf disappears into the giraffe's closed mouth and it chews slowly, eyelashes
       fluttering. {name}'s empty paws stay up in the air for a beat, his mouth a little round "o" of
       surprise. Around the third second the giraffe dips its head and gives him one big slow lick with
-      its purple tongue, from his chin up over his right cheek to his ear, and the curly fur on that cheek
-      is left sticking straight up in one silly swirly curl. He freezes, blinks twice, lowers his paws to
-      touch the curl, then scrunches his face up and breaks into a delighted closed-mouth grin at the
-      camera, his shoulders shaking in one soft chuckle.
+      its purple tongue on the cheek that faces the giraffe: his LEFT cheek, the one on the RIGHT side of
+      the image, closest to the giraffe, from his chin up to his ear. The curly fur on THAT cheek only (on
+      the RIGHT side of the image) is left sticking straight up in one silly swirly curl; his other cheek,
+      on the LEFT side of the image, stays smooth and untouched. He freezes, blinks twice, lowers his LEFT
+      paw (on the right side of the image) to touch the curl, then scrunches his face up and breaks into a
+      delighted closed-mouth grin at the camera, his shoulders shaking in one soft chuckle.
     camera: static medium shot, eye level with him, locked off, him and the giraffe's head and neck in frame
-    continuity: only ONE giraffe in the entire scene at all times, no other animal ever appears; only ONE lettuce leaf, it ends up in the giraffe's mouth and never reappears; the khaki vest stays on and the same color; the lick leaves only one curl of fur on his cheek, nothing wet, nothing sticky, his fur stays warm caramel; he stays on the deck behind the railing at the same size; the acacia trees and the yard stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE giraffe in the entire scene at all times, no other animal ever appears; only ONE lettuce leaf, it ends up in the giraffe's mouth and never reappears; the khaki vest stays on and the same color; the lick and the one curl of fur are ONLY on his cheek on the RIGHT side of the image, the side next to the giraffe; his cheek on the LEFT side of the image stays smooth the whole time; nothing wet, nothing sticky, his fur stays warm caramel; he stays on the deck behind the railing at the same size; the acacia trees and the yard stay perfectly still; eyes stay tiny black beads; no teeth ever show
     sfx: a light morning breeze, birdsong, a wet slurp, slow giraffe chewing, a big soft "shlup" lick, one soft chuckle
 
   - id: s2_penguin_waddle
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Penguin waddle
@@ -119,6 +122,7 @@ shots:
     sfx: soft pattering footsteps on ice, gentle water lapping, a curious little penguin chirp
 
   - id: s3_elephant_shower
+    lock_clip: true
     keyframe_pick: 2
     duration: 6
     beat: Elephant shower
@@ -157,6 +161,7 @@ shots:
     sfx: a soft elephant trumpet-snort, a gentle splashing water shower, dripping water, a brisk fluffy shake with droplets pattering on the grass
 
   - id: s4_flamingo_balance
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Flamingo pose
@@ -189,7 +194,83 @@ shots:
 
   - id: s5_panda_copycat
     keyframe_pick: 1
-    duration: 6
+    duration: 8                      # was 6; user: the panda copies after a delay
+    beat: Copycat panda
+    setting: >-
+      a cozy storybook panda grove: a soft flat clearing of thick mossy green grass and clover in the
+      foreground, surrounded by tall leafy bright-green bamboo stalks, soft ferns and round mossy stones,
+      with warm golden late-morning sunbeams slanting through the bamboo and a soft blurry mint-green
+      background; warm cozy light; NO letters or signs; no soap bubbles
+    keyframe: >-
+      {name} wearing {outfit}, sitting on his bottom on the soft mossy grass on the LEFT half of the frame,
+      facing the camera, his whole front visible, his stubby legs stretched out in front of him; he holds
+      ONE short leafy green bamboo stalk upright in his RIGHT paw, about to take a bite from its leafy tip,
+      mouth still closed; sitting right beside him on the grass on the RIGHT half of the frame is {panda},
+      sitting upright on its bottom facing the camera, holding its own bamboo stalk upright in its front
+      paw in exactly the same way, its head turned slightly to watch him; there is a small gap of grass
+      between them, they are NOT touching; he has a cheeky, playful closed-mouth smile
+    end_keyframe: >-
+      the same moment a few seconds later: {name} still sits in exactly the same spot on the grass and the
+      same size, facing the camera, his bamboo stalk still in his RIGHT paw, leaning back a little with
+      his other paw pressed to his tummy, eyes squeezed into happy crescents, laughing with a big
+      closed-mouth smile, no teeth; beside him on the RIGHT, in the same place on the grass, the panda has
+      flopped over onto its BACK, lying on the grass with its round white tummy up and all four black paws
+      in the air, its own bamboo stalk resting on its tummy, its face calm and pleased, mouth closed; the
+      panda stays exactly the same size and keeps its black-and-white markings exactly
+    motion: >-
+      A slow copycat game where the panda always copies him a moment LATE, after a clear pause, never at
+      the same time. First second: {name} takes one big crunchy bite from the leafy tip of his bamboo and
+      chews, while the panda just watches him, completely still. Then a pause; only around the second
+      second, after he has finished, the panda takes one big crunchy bite of its own bamboo in exactly the
+      same way. Around the third second {name} pats his round tummy in a slow circle with his LEFT paw,
+      while the panda only watches; then he stops, and only around the fourth second, after a clear pause,
+      the panda pats its own round white tummy in a slow circle while he watches it, pleased. Around the
+      fifth second {name} grins and does a silly wiggle, shimmying his shoulders and swaying his whole body
+      side to side with his ears bouncing, then stops and looks at the panda to see if it copies. The panda
+      pauses, then around the sixth second, instead of wiggling, slowly tips backward and flops onto its
+      back on the soft grass with a soft thump, all four black paws in the air and its bamboo resting on
+      its round tummy. {name} stares for a beat, then leans back, presses his paw to his tummy and laughs
+      at the camera with his eyes squeezed shut and a big closed-mouth smile, one soft chuckle, holding
+      that until the end.
+    camera: static medium-wide shot, eye level with him, locked off, him and the elephant's head and trunk in frame
+    continuity: only ONE elephant in the entire scene at all times, no other animal ever appears; the water comes ONLY from the tip of the elephant's trunk; the elephant stays behind the fence in the same place and the same size; he stays on the grass in the same spot and the same size; his fur stays warm caramel the whole time, wet or fluffy; the khaki vest stays on and the same color; the palm trees, rocks and pool stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a soft elephant trumpet-snort, a gentle splashing water shower, dripping water, a brisk fluffy shake with droplets pattering on the grass
+
+  - id: s4_flamingo_balance
+    lock_clip: true
+    keyframe_pick: 1
+    duration: 5
+    beat: Flamingo pose
+    setting: >-
+      a storybook flamingo lagoon seen from the side: on the LEFT, a soft mossy green grassy bank with a
+      few round pastel-pink flowers; on the RIGHT, a shallow still pool of glassy mint-green water with
+      floating round lily pads and pale-pink water lilies; feathery reeds and a weeping willow in the
+      background under a soft peach and powder-blue sky; warm golden light; NO letters or signs; no soap bubbles
+    keyframe: >-
+      side by side, both facing the camera: {name} wearing {outfit} stands on the soft grassy bank on the
+      LEFT half of the frame, his whole body visible down to his feet; right next to him, at the edge of
+      the shallow pool on the RIGHT half of the frame, stands {flamingo}, perfectly balanced on ONE long
+      pink leg with its other leg tucked up, its head turned to look at him calmly; {name} is copying it
+      and is just starting: he stands on his RIGHT foot only, his LEFT foot lifted a little off the grass,
+      both arms stretched out wide to the sides for balance, a determined, very
+      concentrated closed-mouth expression, his body already tilting a tiny bit; there is soft grass all
+      around and behind him
+    motion: >-
+      {name} tries to hold the one-leg pose: he raises his left foot a little higher and tucks it against
+      his right knee like the flamingo, arms out wide. Within the first two seconds he starts to wobble:
+      his arms windmill in circles, his body sways forward and back, and his standing foot hops in tiny
+      little hops on the grass. Around the third second he loses his balance and topples backward,
+      landing softly on his round bottom on the grassy bank with a little bounce, his feet popping up in
+      the air for a moment. He sits there on the grass, blinks up at the flamingo, which has not moved at
+      all and is still perfectly balanced on one leg, and he gives a sheepish closed-mouth grin to
+      the camera, his ears flopping.
+    camera: static wide shot, eye level, locked off, both of them from head to feet with room on the grass around him
+    continuity: only ONE flamingo in the entire scene at all times, no other bird or animal ever appears; the flamingo stays perfectly still on one leg in the same place the whole time; he stays on the grassy bank and never touches the water, he stays dry; he lands sitting on grass that was already there; the soles of his feet are covered in the same curly caramel fur with no pads; the khaki vest stays on and the same color; the willow, reeds and pool stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: gentle water ripples, soft reeds rustling, quick little hops on grass, a soft bouncy thump on the grass, a quiet flamingo honk
+
+  - id: s5_panda_copycat
+    keyframe_pick: 1
+    duration: 8                      # was 6; user: the panda copies after a delay
     beat: Copycat panda
     setting: >-
       a cozy storybook panda grove: a soft flat clearing of thick mossy green grass and clover in the
@@ -228,5 +309,5 @@ shots:
     sfx: soft bamboo leaves rustling, two crunchy bamboo bites, soft tummy pats, a soft grassy thump as the panda flops over, one soft chuckle, birdsong
 
 music:
-  duration: 27
+  duration: 29
   mood: bright, bouncy storybook zoo adventure music with a playful marimba, plucky pizzicato strings, a cheeky bassoon, soft hand drums and a light flute, warm and cozy at the end
