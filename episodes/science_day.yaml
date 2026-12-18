@@ -5,7 +5,7 @@ video_model: happywan_prime          # LOCKED since 2026-12-14
 aspect: "1:1"                        # series default
 personality: playful
 
-approved: false                      # GATE 1
+approved: true                       # script v2 approved 2026-12-18
 keyframes_approved: false            # GATE 2
 
 # STORY (user: "Bartholomew becomes a scientist"; v2 order set by the user 2026-12-18):
