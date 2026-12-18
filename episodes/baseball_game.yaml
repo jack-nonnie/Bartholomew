@@ -53,6 +53,7 @@ setting: >-
 
 shots:
   - id: s1_popcorn_catch
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Arrival
@@ -75,6 +76,7 @@ shots:
     sfx: a soft crowd murmur in the distance, a light popcorn rustle, a tiny flick, a happy little gulp, crunchy chewing
 
   - id: s2_cotton_candy
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Cotton candy beard
@@ -97,6 +99,7 @@ shots:
     sfx: a soft fluffy squish, a muffled happy munch, a little surprised hum, distant crowd murmur and a far-off bat crack
 
   - id: s3_foam_finger
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Foam finger twirl
@@ -129,6 +132,7 @@ shots:
     sfx: a soft squeaky foam whoosh, a quick swishing spin, a few light stumbling footsteps, a distant crowd cheer
 
   - id: s4_foul_ball
+    lock_clip: true
     keyframe_pick: 1
     duration: 6
     beat: Foul ball catch
@@ -160,6 +164,7 @@ shots:
     sfx: a faint far-off bat crack, a soft whistling whoosh of the ball, a solid leather thwack, two quick shuffling footsteps, a rising crowd cheer
 
   - id: s5_fireworks_finale
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Fireworks finale
