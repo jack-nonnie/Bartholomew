@@ -1,0 +1,176 @@
+title: Baseball Game
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED (google/nano-banana-2.1/edit, ~$0.09/image)
+video_model: happywan_prime          # LOCKED since 2026-12-14
+aspect: "1:1"                        # series default
+personality: playful
+
+approved: false                      # GATE 1: set true ONLY after the user approves the script + prompts
+keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+
+# STORY (user: "Bartholomew goes to a baseball game"):
+# 1) he plops into his front-row seat with a bucket of popcorn, tosses one kernel up and catches it in his mouth ->
+# 2) he chomps a huge cloud of cotton candy and comes away with a fluffy pink cotton-candy beard ->
+# 3) a big hit out on the field: he leaps up to cheer and his popcorn bursts up out of the bucket and rains down on him ->
+# 4) a foul ball arcs toward the stands and he catches it in his baseball glove, wobbling but holding on ->
+# 5) finale: he holds the ball up proudly as pastel fireworks bloom over the outfield, and winks.
+# Screen layout stays fixed in every shot: he is in the front row of the stands on the LEFT half of the frame,
+# turned three-quarters toward the RIGHT; the green ballfield and the sky are on the RIGHT half.
+
+cast:
+  outfit: >-
+    his ballpark outfit, the same in every shot: a bear-sized cherry-red baseball cap with a short curved
+    brim pointing FORWARD, sitting snugly between his round ears, with one small cream-white embroidered
+    bear-paw print on the front panel and a little red button on top, and NO letters, words or numbers
+    anywhere; and a soft cream-white baseball jersey with thin cherry-red pinstripes, short sleeves, a
+    red-trimmed collar and four small round red buttons down the front over his round tummy, with NO letters,
+    words or numbers anywhere on it; nothing else on him
+  seat: >-
+    his stadium seat: one front-row folding stadium seat in glossy pastel mint-green with rounded edges, a
+    curved backrest and wide armrests, behind a low honey-colored wooden railing that runs along the very
+    front of the stands
+  popcorn: >-
+    one big round popcorn bucket, about as tall as his head, made of cardboard with wide vertical cherry-red
+    and cream-white stripes and no letters or logos, heaped high with fluffy golden buttery popcorn
+  ball: >-
+    one ordinary baseball, small and round, about the size of his paw and much smaller than his head,
+    bright white leather with curved cherry-red stitching
+  glove: >-
+    one brown leather baseball glove, soft and well-worn with darker stitched lacing, worn on his LEFT paw
+    (on the RIGHT side of the image, the side toward the field); the glove is about as big as his head
+
+setting: >-
+  a cozy storybook baseball park on a golden late afternoon: in the front row of the stands on the LEFT of
+  the frame, rows of glossy pastel seats (mint, peach, butter-yellow and lavender) climbing up behind him,
+  with only a few small far-away soft plush animal fans, blurry in the background, never close to him; on
+  the RIGHT of the frame, past the low wooden railing, a bright emerald-green ballfield with neat striped
+  mowing lines, a warm cinnamon-colored dirt infield diamond with white bases and crisp chalk lines, and a
+  far-off curved outfield wall in soft sage green; above it all a huge cotton-candy sky of peach, rose and
+  pale blue with puffy golden-edged clouds, tall white light towers with round lamps, and a row of little
+  triangle pennant flags in pastel colors fluttering along the top of the stands; warm low sunlight from
+  the right giving everything a golden rim light; NO scoreboard, letters, words or numbers anywhere, no
+  soap bubbles floating in the air
+
+shots:
+  - id: s1_popcorn_catch
+    duration: 5
+    beat: Arrival
+    keyframe: >-
+      {name} wearing {outfit}, sitting in {seat} on the LEFT half of the frame, turned three-quarters toward
+      the field on the right, his whole front, tummy and stubby legs visible, his round feet sticking out
+      over the front edge of the seat; {popcorn} sits on his lap, held steady by his LEFT paw; in his RIGHT
+      paw, lifted to his chest, he pinches ONE single fluffy popcorn kernel, NOT yet tossed; he looks at the
+      kernel with a cheeky, focused closed-mouth smile, his head tilted back a little, ready
+    motion: >-
+      {name} flicks his RIGHT paw upward in the first second and tosses the single popcorn kernel straight
+      up, a little above the brim of his cap. His head tips back and his tiny bead eyes follow it as it
+      spins up and hangs for a moment, glowing gold in the sunlight. Around the third second it drops and
+      he catches it neatly in his mouth with a happy little "gulp", his round ears bouncing. For the last
+      two seconds he chews with his eyes squeezed shut in pure joy, wiggles his shoulders side to side in
+      a tiny seat dance, and grins at the camera with a small closed-mouth smile. The popcorn bucket stays
+      on his lap the whole time and the other popcorn stays inside it.
+    camera: static medium shot, eye level, locked off, his whole body in the seat and the space above his head in frame
+    continuity: the cherry-red cap stays on his head with the brim forward; the cream pinstripe jersey stays on and clean; only ONE popcorn bucket, it stays on his lap; only the one kernel is tossed; he stays seated and the same size; the ballfield on the right stays perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a soft crowd murmur in the distance, a light popcorn rustle, a tiny flick, a happy little gulp, crunchy chewing
+
+  - id: s2_cotton_candy
+    duration: 5
+    beat: Cotton candy beard
+    keyframe: >-
+      {name} wearing {outfit}, sitting in {seat} on the LEFT half of the frame, turned three-quarters toward
+      the field on the right; he holds ONE huge fluffy cloud of pastel-pink cotton candy on a thin white
+      paper cone with both paws in front of his chest, the cloud bigger than his whole head, wispy and
+      sparkling with sugar in the sunlight; his face and muzzle are clean, NO cotton candy on him yet; he
+      gazes at the cotton candy with wide, amazed eyes and his mouth in a small delighted "o"
+    motion: >-
+      {name} leans forward in the first second and plunges his whole face into the giant pink cotton candy
+      cloud for a big happy chomp, the fluffy sugar squishing around his muzzle. Around the second second
+      he pulls his head back out, and a big fluffy tuft of pink cotton candy stays stuck on his muzzle and
+      chin like a soft pink beard, while the rest of the cloud on the cone now has a round bite missing.
+      He goes cross-eyed looking down at his new pink beard, then blinks at the camera in surprise. For the
+      last second and a half he strokes the pink beard thoughtfully with one paw like a wise old professor,
+      giving the camera a proud, silly closed-mouth smile.
+    camera: static medium close shot, eye level, locked off, his head, paws and the whole cotton candy cloud in frame
+    continuity: only ONE cotton candy on ONE paper cone; the cotton candy stays soft pastel pink; the only cotton candy on him is the beard on his muzzle and chin, the rest of his face and fur stays warm curly caramel and his jersey stays clean cream-white; the cherry-red cap stays on with the brim forward; his nose stays brown suede; he stays seated and the same size; the ballfield stays perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a soft fluffy squish, a muffled happy munch, a little surprised hum, distant crowd murmur and a far-off bat crack
+
+  - id: s3_popcorn_burst
+    duration: 5
+    beat: Big hit cheer
+    keyframe: >-
+      {name} wearing {outfit}, sitting in {seat} on the LEFT half of the frame, turned three-quarters toward
+      the field on the right; {popcorn} sits on his lap, held loosely by both paws at its sides; his face
+      is clean, no cotton candy anywhere; he leans forward toward the field with his eyes wide and his body
+      tense with excitement, as if something big is about to happen, still seated, NOT yet jumping; all the
+      popcorn is still heaped inside the bucket
+    motion: >-
+      In the first second {name} springs straight up out of his seat to cheer, both paws flinging up high
+      above his cap, and the popcorn bucket flips up off his lap. A big golden fountain of popcorn bursts up
+      into the air around him, sparkling in the sunlight, while the empty striped bucket tumbles once and
+      lands upside down on the top of his cap like a funny tall hat. Through the third and fourth seconds
+      the popcorn rains softly back down all around him, a few fluffy kernels bouncing off his shoulders
+      and nose, while he stands frozen with his arms still up, blinking. For the last second he peeks out
+      from under the bucket brim and gives the camera a huge, giddy closed-mouth grin, still cheering with
+      both paws up.
+    camera: static medium shot, eye level, locked off, his whole body standing up and the space above the bucket in frame
+    end_keyframe: >-
+      the same moment a few seconds later: {name} is now standing up on the floor in front of the same seat,
+      in the same spot and the same size, both paws raised high in a cheer; the empty striped popcorn bucket
+      sits upside down on top of his cherry-red cap like a tall striped hat, the cap still on underneath
+      with its brim forward; dozens of fluffy popcorn kernels are scattered on the seat, on the floor around
+      his feet and a few on his shoulders; his face is clean; he grins at the camera with a giddy closed-mouth smile
+    continuity: only ONE popcorn bucket in the entire scene at all times, and it ends upside down on top of his cap; the cherry-red cap stays on his head underneath it; the popcorn only comes out of the bucket; his face is clean, no cotton candy; the jersey stays cream-white; he stays the same size; the ballfield stays perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a sharp wooden bat crack in the distance, a rising crowd cheer, a soft whoosh of popcorn, a light pattering rain of popcorn, a hollow cardboard bonk
+
+  - id: s4_foul_ball
+    duration: 6
+    beat: Foul ball catch
+    keyframe: >-
+      {name} wearing {outfit}, standing up in front of {seat} on the LEFT half of the frame, right behind the
+      low wooden railing, turned three-quarters toward the field on the right; he wears {glove}, held up
+      and open toward the sky above the field; his RIGHT paw is bare and lifted beside the glove; the glove
+      is EMPTY; high up in the sky on the RIGHT side of the image, against a puffy cloud, there is {ball},
+      tiny in the distance, NOT yet near him; he looks up at it with wide, determined eyes and a tense
+      little closed-mouth smile; no popcorn bucket anywhere, his face is clean
+    end_keyframe: >-
+      the same moment a few seconds later: {name} stands in the same spot and the same size behind the
+      railing, leaning back a little, with {ball} caught snugly inside the glove on his LEFT paw, his bare
+      RIGHT paw clamped over the top of the glove to hold it in; there is no ball in the sky anymore; his
+      ears are pushed back and he looks at the camera with wide, stunned, delighted eyes and a small open
+      "o" of amazement
+    motion: >-
+      Over the first three seconds {ball} sails down out of the sky in a long, slow arc from the upper
+      right toward him, growing a little bigger as it comes, while {name} shuffles a tiny step left, then a
+      tiny step right under it, his glove held up high and his mouth pressed tight in
+      concentration. At the fourth second the ball drops with a solid leather "thwack" right into the open
+      glove, and the hit knocks him back on his heels so he wobbles backward, windmilling his bare RIGHT paw
+      for balance. He catches his balance, clamps his RIGHT paw over the glove to trap the ball, and for the
+      last second and a half stares at the camera with wide, stunned, delighted eyes, his ears pushed back.
+    camera: static medium shot, eye level, locked off, him, the glove and a big patch of sky above the field in frame
+    continuity: only ONE baseball in the entire scene at all times, no other ball ever appears; the ball stays small, about the size of his paw, white with red stitching; only ONE glove, it stays on his LEFT paw on the RIGHT side of the image; he stays behind the railing and never climbs over it; the cherry-red cap stays on with the brim forward; no popcorn bucket; the jersey stays cream-white; he stays the same size; the ballfield and clouds stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a faint far-off bat crack, a soft whistling whoosh of the ball, a solid leather thwack, two quick shuffling footsteps, a rising crowd cheer
+
+  - id: s5_fireworks_finale
+    duration: 5
+    beat: Fireworks finale
+    keyframe: >-
+      {name} wearing {outfit} and {glove}, standing up in front of {seat} on the LEFT half of the frame,
+      right behind the low wooden railing, turned three-quarters toward the camera; he holds {ball} up high
+      above his cap in his bare RIGHT paw (on the LEFT side of the image), the glove on his LEFT paw resting
+      against his tummy; the sky over the field on the RIGHT has turned a soft dusky lavender and peach; NO
+      fireworks yet, the sky is clear; he beams at the camera with a proud closed-mouth smile
+    motion: >-
+      In the first second three big round fireworks bloom one after another in the dusky sky above the
+      far outfield on the right, in soft pastel pink, mint and butter-yellow, each one opening into a
+      sparkly flower and drifting down in glittering trails, far behind him. {name} keeps the baseball
+      held high in his RIGHT paw and bounces happily up and down on his toes behind the railing, his ears
+      flopping. Around the third second he turns his face to the camera, lowers the ball beside his cheek,
+      and gives one slow, proud, cheeky wink with a small closed-mouth smile, holding it as the last
+      sparkles fade.
+    camera: static medium shot, eye level, locked off, him and the sky above the outfield in frame
+    continuity: only ONE baseball, it stays in his RIGHT paw the whole time; the glove stays on his LEFT paw; the fireworks are only far away in the sky above the outfield, their glow is only a faint light on him, his fur always stays warm caramel and his eyes stay tiny black beads, never colored; the cherry-red cap stays on with the brim forward; he stays behind the railing at the same height and the same size, never rises or jumps over it; the ballfield and light towers stay perfectly still; no teeth ever show
+    sfx: soft distant firework pops and crackles, a happy crowd cheer, light bouncy footsteps on the stand floor
+
+music:
+  duration: 26
+  mood: cheerful old-time ballpark storybook music with a bouncy organ-like accordion, plucky pizzicato strings, a playful clarinet and light hand claps, building to a bright triumphant flourish at the end
