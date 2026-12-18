@@ -4,6 +4,32 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 23: Rainy Day (2026-12-18)
+**Video:** `videos/bartholomew_rainy_day.mp4` (25.6s, 1080×1080, HappyWan Prime native sound effects + raindrop-marimba/pizzicato/clarinet/celeste music)
+**Approved keyframes:** `episodes/assets/rainy_day/`
+**Outfit:** a vintage mustard-yellow oilskin fisherman's raincoat (corduroy collar, brass fireman clasps, patch pockets, hood down) in EVERY shot, including indoors (the user asked for it), + cherry-red rain boots. Cast: `{raincoat}`, `{frog}` (s4, s5). Cast reference `frog_ref_A.png` showed him in the coat next to the frog, so it locked the coat AND the frog; both matched in all 14 keyframes and 5 clips.
+
+**Script history:** v1 had a glossy sunshine-yellow raincoat, hung on a peg in s5. The user: "make sure he has the vintage yellow rain coat in all photos" → v2 (coat in `cast:`, kept on in s5 with the quilt over his lap only). v2 approved.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Raindrop plops on his nose | 5s | B | First take. The drop fell from the roof edge onto his nose, as written. |
+| 2 | Puddle jump crown splash | 5s | B | First take. Started side-on, turned to face the camera while landing; reads fine. |
+| 3 | Gust flips umbrella inside out | 5s | B + end B | Take 1: the polka dots vanished (plain red) while the umbrella tilted. Take 2 with "white polka dots on BOTH sides of the canopy, visible at every moment" kept them. The flip is a fast snap in both takes. |
+| 4 | Frog plops out of his boot | 6s | A + end A | First take. The frog is seen briefly in the boot opening, then on the stones in one quick hop. |
+| 5 | Cocoa cheers to the frog by the window | 6s | A | Both keyframes put the frog INSIDE on the sill (script said outside the glass); matched the text to the keyframe for free. First take. |
+
+**Spend:** $2.49 (keyframes + cast ref $1.44 over 16 images, clips $0.80 incl. 1 re-roll, music $0.25).
+
+**User verdict:** _pending_
+
+**Do differently next time**
+- A patterned prop that tilts or flips (umbrella, cape, flag): say the pattern is on BOTH sides and visible at every moment.
+- A cast reference that shows him in the episode outfit locks the outfit as well as the animal.
+
+---
+
 ## Ep 22: Laundry Day (2026-12-18)
 **Video:** `videos/bartholomew_laundry_day.mp4` (25.6s, 1080×1080, HappyWan Prime native sound effects + marimba/pizzicato/clarinet laundry music)
 **Approved keyframes:** `episodes/assets/laundry_day/`
