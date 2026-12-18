@@ -138,6 +138,7 @@ shots:
     sfx: a rising washing-machine whirr, a soft rumbling spin, a gentle thud-thud of tumbling, the machine winding down with a soft beep-free click
 
   - id: s4_static_fluff
+    lock_clip: true
     keyframe_pick: 3                 # v3 = direct edit of end v1 (take 1-2 cut/jumped when he hopped out of the dryer)
     duration: 6
     beat: Dryer fluff
