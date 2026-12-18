@@ -52,9 +52,18 @@ shots:
       against the TOP of his head just in front of the goggles; his curly caramel fur is still its normal
       soft neat curls, NOT yet frizzy or standing up; he looks up toward the balloon with his bead eyes
       rolled upward and a curious, cheeky closed-mouth smile; the bench top in front of him is empty
+    end_keyframe: >-
+      the same moment a few seconds later: {name} stands in the same spot and the same size, both paws now
+      LOWERED and resting flat on the bench, completely empty; the pink balloon is stuck on the top of his
+      head all by itself, in the same spot as before, nobody holding it; ALL the curly caramel fur on his
+      head, cheeks and ears now puffs out in a huge fluffy static frizz, like a dandelion puff, about twice
+      as fluffy as before, with wisps standing straight out, still exactly the same warm caramel color; his
+      ears stick out sideways; the goggles are still pushed up on his forehead; he looks at the camera with
+      wide delighted eyes and a closed-mouth smile
     motion: >-
       {name} rubs the pink balloon quickly back and forth across the top and side of his head, exactly where it already is, in short, fast strokes
-      for the first two seconds, the balloon squeaking against his fur. Then he slowly lets go with both
+      for the first two seconds, the balloon squeaking against his fur. By the end of the second second he
+      lets go with both
       paws and lowers them, and the balloon stays stuck on top of his head all by itself, wobbling gently
       but not falling. At the same moment all the curly caramel fur on his head, cheeks and ears slowly
       puffs up and stands out in a big fluffy static frizz, like a dandelion puff, twice as fluffy as
@@ -66,6 +75,7 @@ shots:
     sfx: a squeaky rubbery balloon rubbing, a faint crackly static fizz, a soft fluffy whoosh of fur, quiet forest birds outside
 
   - id: s2_mix_kaboom
+    lock_clip: true
     duration: 6
     keyframe_pick: 2
     beat: Mix + kaboom
@@ -100,6 +110,7 @@ shots:
     sfx: a gentle liquid pouring trickle, a soft glassy clink, a fizzy bubbling sizzle, a glass rattle, a soft muffled poof, a tiny cough
 
   - id: s3_potion_hiccups
+    lock_clip: true
     duration: 5
     keyframe_pick: 1
     beat: Potion hiccups
@@ -122,6 +133,7 @@ shots:
     sfx: a small gulp, a happy lip smack, three cartoonish little hiccups, soft bubbly bloops, a tiny bubble pop
 
   - id: s4_volcano
+    lock_clip: true
     duration: 5
     keyframe_pick: 1
     beat: Volcano
@@ -148,6 +160,7 @@ shots:
     sfx: a low playful rumble, a soft whooshing foam eruption, a bubbly frothing fizz, a tiny wet plop, a soft paw swipe
 
   - id: s5_honey_machine
+    lock_clip: true
     duration: 6
     keyframe_pick: 1
     beat: Honey machine
