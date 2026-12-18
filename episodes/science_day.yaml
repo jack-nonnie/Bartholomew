@@ -1,0 +1,162 @@
+title: Science Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED (google/nano-banana-2.1/edit, ~$0.09/image)
+video_model: happywan_prime          # LOCKED since 2026-12-14
+aspect: "1:1"                        # series default
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# STORY (user: "Bartholomew becomes a scientist"):
+# he bursts into his cozy treehouse lab in a lab coat and rubs his paws together -> pours blue into yellow
+# and the flask turns green and fizzes -> rubs a balloon on his head and his fur poofs up into a static
+# frizz, the balloon sticks -> his little volcano erupts pink foam and one blob lands on his nose ->
+# finale: his big experiment puffs a small pastel rainbow out of the flask, he throws his paws up and winks.
+# Screen layout stays fixed: he stands BEHIND the wooden lab bench, facing the camera; the round window is
+# behind him on the LEFT, the shelves of jars on the RIGHT.
+
+cast:
+  outfit: >-
+    his scientist outfit, the same in every shot: a bear-sized crisp white cotton lab coat that falls to
+    just above his knees, buttoned down the front over his round tummy with three small round pearly
+    buttons, two square patch pockets low on the front, a neat folded collar, and the sleeves rolled back
+    twice to his wrists so his paws show; a pair of big round safety goggles with clear glass lenses and a
+    mint-green rubber rim on a mint-green elastic strap, ALWAYS pushed UP on his forehead between his round
+    ears, never over his eyes, so his tiny black bead eyes are always uncovered; nothing else on his head
+  bench: >-
+    his lab bench: one long sturdy honey-colored wooden workbench with a slightly scuffed, warm-varnished
+    top and chunky round legs, running left to right across the frame in front of him at the height of his
+    tummy, so he is visible from the tummy up behind it
+
+setting: >-
+  a cozy storybook science laboratory built inside a giant hollow tree: curved walls of warm honey-brown
+  wood with soft carved grain; behind him on the LEFT one big round window with a thin wooden frame,
+  showing pastel-green treetops and a soft peach afternoon sky, letting in a beam of warm golden light
+  full of tiny floating dust sparkles; on the RIGHT, curved wooden shelves crowded with round-bottomed
+  glass jars and bottles of glowing pastel liquids (mint, lavender, peach and sky blue) with cork stoppers,
+  a little brass telescope, a stack of old leather books and a small potted fern; a loop of shiny copper
+  pipe winding along the top of the wall; a small slate chalkboard on the back wall covered in chalk
+  doodles of stars, spirals and little arrows, with NO letters, words or numbers anywhere; soft warm
+  lantern light, a pastel-mint and honey color palette, no soap bubbles floating in the air
+
+shots:
+  - id: s1_arrival
+    duration: 5
+    beat: Arrival
+    keyframe: >-
+      {name} wearing {outfit}, standing behind {bench} in the middle of the frame, facing the camera, his
+      whole front visible from the tummy up; his two paws are resting flat on the bench top in front of
+      him, completely empty; the bench top is tidy, with only a wooden rack of three empty clean glass test
+      tubes on his LEFT and a small round glass flask on his RIGHT; he looks straight at the camera with a
+      bright, eager, closed-mouth smile and his round ears perked high; he is NOT yet rubbing his paws
+      together; the golden window light from the left catches the curly caramel fur on the top of his head
+    motion: >-
+      {name} starts with his paws flat on the bench. In the first second he lifts both paws off the bench
+      and brings them together in front of his chest, then rubs them together quickly in small, eager
+      circles like a mad-scientist plotting something wonderful, his shoulders hunching up a little with
+      excitement and his round ears wiggling. Around the third second he stops, reaches up with his RIGHT
+      paw and gives the goggles on his forehead one firm little tap so they settle snugly between his ears,
+      still pushed up and NOT over his eyes. For the last second he leans toward the camera with a sly,
+      mischievous closed-mouth smile and raises his brows, ready to begin; the rack of test tubes and the
+      flask stay perfectly still on the bench the whole time.
+    camera: static medium shot, eye level, locked off, the bench and him centered, the window and shelves in frame
+    continuity: the white lab coat stays buttoned and white the whole time; the goggles stay pushed up on his forehead, never over his eyes; only ONE rack of test tubes and only ONE flask on the bench, they never move; the bench stays exactly the same size and position; eyes stay tiny black beads; no teeth ever show
+    sfx: soft rustle of a cotton coat, a quick dry paw-rubbing swish, a tiny tap on goggles, quiet forest birds outside the window, a faint woody creak
+
+  - id: s2_color_mix
+    duration: 5
+    beat: Color mix
+    keyframe: >-
+      {name} wearing {outfit}, standing behind {bench} in the middle of the frame, facing the camera; on
+      the bench in front of him stands ONE round glass flask with a long neck, about as tall as his head,
+      half full of bright sunny-yellow liquid; he holds ONE small glass beaker of clear sky-blue liquid in
+      his RIGHT paw (on the LEFT side of the image), lifted just above the flask and tilted slightly, but
+      NOT yet pouring, no blue liquid has entered the flask yet; his LEFT paw rests on the bench beside the
+      flask; he leans in a little with a concentrating look, his tongue NOT out, his brow scrunched in
+      careful focus
+    motion: >-
+      {name} slowly tips the beaker in his RIGHT paw and, in the first two seconds, pours a thin, steady
+      stream of sky-blue liquid down into the neck of the flask, where it meets the sunny-yellow liquid.
+      As the blue swirls in, the whole liquid in the flask turns a bright minty green in a soft spiralling
+      swirl, and then tiny fizzy bubbles rise up through the green and a little bubbly green foam climbs
+      to just below the rim of the flask's neck, staying inside the flask. Around the third second he sets
+      the empty beaker down on the bench beside the flask, leans back, and his round ears shoot straight up
+      in amazement. For the last second he looks at the camera with wide delighted surprise, his mouth in a
+      small round "ooh" with no teeth, then a proud closed-mouth grin.
+    camera: static medium close shot, eye level, locked off, the flask and his face both in frame
+    continuity: only ONE flask and only ONE beaker in the entire scene at all times, no others ever appear; the flask stays in the same spot on the bench; the foam stays inside the flask and never spills; his fur stays warm caramel and nothing on him turns green or blue; the white lab coat stays white; the goggles stay pushed up on his forehead, never over his eyes; eyes stay tiny black beads; no teeth ever show
+    sfx: a gentle liquid pouring trickle, a soft glassy clink as the beaker is set down, a fizzy bubbling sizzle, a tiny popping of bubbles
+
+  - id: s3_static_balloon
+    duration: 5
+    beat: Static frizz
+    keyframe: >-
+      {name} wearing {outfit}, standing behind {bench} in the middle of the frame, facing the camera; he
+      holds ONE round pastel-pink party balloon, about the size of his head, with both paws, pressed
+      against the TOP of his head just in front of the goggles; his curly caramel fur is still its normal
+      soft neat curls, NOT yet frizzy or standing up; he looks up toward the balloon with his bead eyes
+      rolled upward and a curious, cheeky closed-mouth smile; the bench top in front of him is empty
+    motion: >-
+      {name} rubs the pink balloon quickly back and forth across the top of his head in short, fast strokes
+      for the first two seconds, the balloon squeaking against his fur. Then he slowly lets go with both
+      paws and lowers them, and the balloon stays stuck on top of his head all by itself, wobbling gently
+      but not falling. At the same moment all the curly caramel fur on his head, cheeks and ears slowly
+      puffs up and stands out in a big fluffy static frizz, like a dandelion puff, twice as fluffy as
+      before, while staying the same warm caramel color. For the last two seconds he looks at the camera
+      with his ears out sideways and a wide-eyed, delighted closed-mouth smile, giving a little shoulder
+      shrug.
+    camera: static medium close shot, eye level, locked off, his whole head, the balloon and his paws in frame
+    continuity: only ONE balloon in the entire scene at all times, it stays pink and the same size and never pops; the goggles stay pushed up on his forehead, never over his eyes; the fur that frizzes stays warm caramel, never white or another color; the lab coat stays buttoned and white; he stays the same size behind the bench; eyes stay tiny black beads; no teeth ever show
+    sfx: a squeaky rubbery balloon rubbing, a faint crackly static fizz, a soft fluffy whoosh of fur, quiet forest birds outside
+
+  - id: s4_volcano
+    duration: 5
+    beat: Volcano
+    keyframe: >-
+      {name} wearing {outfit}, standing behind {bench} in the middle of the frame, facing the camera; on the
+      bench directly in front of him stands ONE little model volcano about as tall as his tummy is wide,
+      made of smooth painted clay in pastel mint-green with a darker green rocky texture and a round open
+      crater on top, sitting on a small round wooden board; the crater opening is clearly visible; he is
+      leaning down over it so his face is just above and behind the crater, holding a small paper cup
+      tipped over the crater in his RIGHT paw (on the LEFT side of the image), with a few drops trickling
+      in; NO foam is coming out yet; his expression is excited and curious, eyes on the crater
+    motion: >-
+      In the first second the drops fall into the crater, then the volcano rumbles and with a soft "fwoomp"
+      a thick fountain of fluffy bubblegum-pink foam bursts straight up out of the round crater, rising
+      about as high as his head and frothing down the green sides of the volcano onto the wooden board.
+      {name} jerks back upright in surprise, ears flying up, and one single round blob of pink foam the
+      size of a grape lands with a soft plop right on the tip of his brown suede nose. For the next second
+      he freezes completely still, looking down at the blob on his nose. For the last two seconds
+      he slowly wipes the blob off his nose with the back of his LEFT paw and breaks into a giddy, proud
+      closed-mouth grin at the camera while the pink foam keeps gently bubbling out of the crater.
+    camera: static medium shot, eye level, locked off, the whole volcano and his face in frame
+    continuity: only ONE volcano and it stays the same size and in the same spot; the foam only ever comes out of the round crater on top; the only foam on him is the one small blob on the tip of his nose, the rest of his face, fur and lab coat stay clean, caramel and white; the goggles stay pushed up on his forehead, never over his eyes; only ONE paper cup; eyes stay tiny black beads; no teeth ever show
+    sfx: a low playful rumble, a soft whooshing foam eruption, a bubbly frothing fizz, a tiny wet plop, a soft paw swipe
+
+  - id: s5_rainbow
+    duration: 5
+    beat: Eureka
+    keyframe: >-
+      {name} wearing {outfit}, standing behind {bench} slightly LEFT of center, facing the camera; on the
+      bench to his RIGHT side (the RIGHT side of the image) stands ONE big round-bottomed glass flask, about
+      as tall as his head, full of shimmering pearly-lavender liquid with a cork stopper in its neck; there
+      is plenty of empty air above the flask; he holds the cork between his RIGHT paw's fingers, NOT yet
+      pulled out; his eyes are on the camera with a mischievous, hopeful closed-mouth smile; no rainbow
+      and no smoke yet
+    motion: >-
+      {name} pulls the cork out of the flask with a little "pop" in the first second. Right away a soft puff
+      of sparkly pearly-white mist rises out of the flask's neck, and from it a small, gentle pastel rainbow
+      unfurls upward and arcs over to the left, stopping in the air just above his head, its soft bands of
+      pink, peach, butter-yellow, mint and lavender glowing faintly and staying put once it forms; the
+      rainbow always starts from the mouth of the flask. Around the third second he looks up at the rainbow
+      above him, gasps with joy and throws both paws straight up in the air in a triumphant "eureka!",
+      cork still in his right paw, bouncing on his toes once. For the last second he lowers his paws, looks
+      straight at the camera with a proud, small closed-mouth smile and gives one slow, cheeky wink.
+    camera: static medium shot, eye level, locked off, him, the flask and the space above for the rainbow all in frame
+    continuity: only ONE flask and only ONE cork; the flask stays in the same spot and the rainbow always begins at its neck; the rainbow is only soft colored light in the air and never colors him, his fur always stays warm caramel and his eyes stay tiny black beads, never colored; the white lab coat stays white; the goggles stay pushed up on his forehead, never over his eyes; he stays the same size; no teeth ever show
+    sfx: a crisp cork pop, a soft airy whoosh of mist, a gentle sparkle sound, a happy little gasp, a soft fabric rustle
+
+music:
+  duration: 25
+  mood: curious, playful storybook laboratory music with plucky pizzicato strings, a bouncy bassoon, a bubbly marimba and soft glockenspiel, sneaky and inquisitive at first, building with each little experiment to a bright triumphant flourish at the end
