@@ -1,0 +1,192 @@
+title: Rainy Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED (google/nano-banana-2.1/edit, ~$0.09/image)
+video_model: happywan_prime          # LOCKED since 2026-12-14
+aspect: "1:1"                        # series default
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# STORY (user: "Bartholomew has a day in the rain"):
+# 1) on his cottage porch he holds out a paw to test the rain; one fat raindrop plops right on his nose ->
+# 2) side view: he jumps with both boots into a big puddle; the splash fans up to his tummy ->
+# 3) a gust of wind flips his umbrella inside out (end frame locks the inside-out shape) ->
+# 4) he sits on a stone and tips out his boot: water gushes out, then a tiny green frog plops out after it ->
+# 5) finale back indoors: wrapped in a quilt with cocoa by the rainy window, he raises his mug to the same
+#    frog, now sitting on the windowsill outside, and it blinks back.
+# The frog appears in s4 and s5, so it is in cast: (+ a cast reference image). Shots s1-s4 share the
+# rainy village lane; s5 has its own indoor setting.
+
+cast:
+  outfit: >-
+    his rainy-day outfit, the same in every outdoor shot: a glossy sunshine-yellow rubber raincoat that
+    reaches his knees, with a rounded collar and three big round white toggle buttons down the front, its
+    hood DOWN and resting on his back so both of his round ears stay fully visible, with NO letters, words
+    or logos anywhere on it; and a pair of shiny cherry-red rubber rain boots that come up to just below
+    his knees; nothing on his head
+  frog: >-
+    one tiny real tree frog rendered like a real animal in a nature documentary and NOT a toy or a
+    cartoon: smooth glossy lime-green skin with a pale cream belly, a thin dark stripe along each side,
+    big round bright-orange eyes with black slit pupils, and little orange toe pads; its mouth stays
+    closed; it is TINY next to him, about the size of his paw, much smaller than his head
+
+setting: >-
+  a cozy storybook village lane on a soft rainy afternoon: shiny wet cobblestones in warm sandy and
+  rose tones, little pastel cottages in mint, butter-yellow and powder-pink with round windows glowing
+  a warm amber, lush rain-beaded green hedges with plump pink hydrangeas, a few glistening puddles
+  reflecting the lights, and a gentle silvery-lavender sky of soft clouds; a gentle steady rain of fine
+  silvery streaks falls straight down across the whole scene, with tiny ripple rings in the puddles;
+  soft diffused light; no people, no other animals unless named in the shot, NO letters or signs, no
+  soap bubbles
+
+shots:
+  - id: s1_raindrop_nose
+    duration: 5
+    beat: First raindrop
+    setting: >-
+      the front porch of a little butter-yellow storybook cottage on a rainy afternoon: a small sheltered
+      wooden porch step with a round mint-green front door behind him and a warm amber porch lantern
+      glowing beside it; the porch roof edge runs across the top of the frame with a row of raindrops
+      hanging from it; beyond the step, the shiny wet cobblestone lane, pink hydrangeas and pastel
+      cottages blur softly under a silvery-lavender sky, with a gentle steady rain of fine silvery
+      streaks falling just past the roof edge; NO letters or signs; no soap bubbles
+    keyframe: >-
+      {name} wearing {outfit}, standing on the top porch step just under the edge of the roof, facing the
+      camera, his whole body visible down to his red boots, his fur completely dry and fluffy; he leans
+      forward a little and holds his RIGHT paw (on the LEFT side of the image) straight out past the roof
+      edge, palm up, testing the rain, while his other paw rests on his round tummy; his head is tipped
+      back and he looks up at the sky with wide, curious bead eyes and a small closed-mouth smile; no
+      raindrop has touched him yet
+    motion: >-
+      {name} holds his paw out in the rain and a few light raindrops patter onto his palm; he wiggles his
+      paw pads and looks at it, pleased. Within the first two seconds he leans out a little further and
+      tips his face up toward the sky; around the second second ONE big fat glossy raindrop falls from the
+      edge of the porch roof straight down and lands with a tiny "plip" exactly on the tip of his brown
+      suede nose. He freezes, both eyes looking at his nose, then scrunches his whole face and wiggles his
+      nose side to side, his ears twitching. He pulls his head back, blinks twice, and breaks into a
+      delighted, giddy closed-mouth grin at the camera, giving a happy little hop on the step with both
+      boots.
+    camera: static medium shot, eye level with him, locked off, him from ears to boots with the porch roof edge in frame
+    continuity: the yellow raincoat stays on with the hood down on his back, both ears visible; both red boots stay on; only ONE big raindrop lands on his nose and nothing else lands on his face; his fur stays dry and warm caramel apart from the one drop; the door, lantern, cottages and lane stay perfectly still; he stays on the porch step at the same size; eyes stay tiny black beads; no teeth ever show
+    sfx: steady gentle rain on the porch roof, soft pattering drops on his paw, one tiny wet "plip", a soft thump of rubber boots on wood
+
+  - id: s2_puddle_jump
+    duration: 5
+    beat: Puddle jump
+    keyframe: >-
+      side view: on the wet cobblestone lane, {name} wearing {outfit} stands in profile facing RIGHT on the
+      LEFT third of the frame, his whole body visible from his ears down to his red boots, right at the
+      edge of ONE big round shiny puddle that fills the CENTER of the frame, its surface reflecting the
+      pastel cottages and dotted with tiny rain ripples; he is crouched, knees bent deep and both arms
+      swung back behind him, ready to jump, with a mischievous, excited closed-mouth grin; he is NOT in
+      the puddle yet and his boots and raincoat are dry; cottages and hedges in the background, plenty of
+      sky above him
+    motion: >-
+      {name} swings his arms forward and springs off both feet in a big happy hop, rising a little into
+      the air, ears flapping up, and in the first two seconds he lands with BOTH red boots in the middle
+      of the puddle. A big glittering splash bursts up and out around his boots like a crown, the water
+      fanning up as high as his round tummy and spraying out to both sides; drops patter back down onto
+      his boots and the lower half of his raincoat, which now shines wet. He stands in the puddle up to
+      his ankles, arms flung out wide, then stomps one boot twice to make two smaller splashes, and grins
+      up at the camera with his eyes squeezed into happy crescents.
+    camera: static wide side view, eye level, locked off, him and the whole puddle in frame the whole time
+    continuity: only ONE puddle, in the same place and the same size the whole time; the splash reaches only up to his tummy, his head, ears and face stay dry; the yellow raincoat stays on with the hood down; both red boots stay on; he jumps forward to the RIGHT into the puddle and stays in it; the cottages, hedges and lane stay perfectly still; he stays the same size; eyes stay tiny black beads; no teeth ever show
+    sfx: steady gentle rain, a springy hop, a big glittery puddle SPLOSH, two smaller stomping splashes, droplets pattering down
+
+  - id: s3_umbrella_flip
+    duration: 5
+    beat: Umbrella gust
+    keyframe: >-
+      {name} wearing {outfit}, standing on the wet cobblestone lane in the CENTER of the frame, facing the
+      camera, his whole body visible down to his red boots; with BOTH paws he holds up the curved wooden
+      handle of ONE open round umbrella above his head: a cherry-red umbrella with big white polka dots,
+      opened normally in a smooth dome with its points down, the whole umbrella clearly inside the frame
+      with plenty of sky above it; rain bounces off the top of the umbrella; he looks up at it proudly
+      with a cozy closed-mouth smile; there is NO wind yet
+    end_keyframe: >-
+      the same moment a few seconds later: {name} stands in exactly the same spot and exactly the same
+      size, still holding the same curved wooden handle up with BOTH paws; the same cherry-red polka-dot
+      umbrella has been blown INSIDE OUT by the wind: its canopy now flipped upward into a cup or tulip
+      shape with the white polka-dot side still visible and the thin metal ribs pointing up at the sky,
+      still in one piece, still above his head; raindrops dot his head and ears; his ears are blown back
+      and his fur is ruffled; he looks up at the flipped umbrella with a sheepish, closed-mouth grin, one
+      eyebrow tuft raised
+    motion: >-
+      {name} stands snug and dry under his umbrella. Around the first second a sudden gust of wind sweeps
+      in from the left: the rain slants sideways, the hydrangeas sway, and the umbrella tugs upward so
+      hard that he is pulled up onto the tips of his boots, arms stretched high, his raincoat flapping. In
+      the second and third seconds the umbrella canopy wobbles, then flips INSIDE OUT with a loud "whump",
+      bending up into a tulip shape with its ribs pointing at the sky. The gust drops away and he settles
+      back flat on his feet, rain now sprinkling his head and ears. He looks up at the upside-down umbrella,
+      blinks, then shrugs and gives the camera a sheepish closed-mouth grin.
+    camera: static medium-wide shot, eye level, locked off, him and the whole umbrella in frame the whole time
+    continuity: only ONE umbrella in the entire scene at all times; he holds its handle with both paws the whole time and never lets go; the umbrella stays the same cherry red with white polka dots and stays in one piece, it only flips inside out, it never flies away; the yellow raincoat stays on with the hood down; both red boots stay on; he stays in the same spot and the same size; the cottages and lane stay perfectly still apart from the hydrangeas swaying; eyes stay tiny black beads; no teeth ever show
+    sfx: steady rain drumming on the umbrella, a sudden whooshing gust of wind, flapping raincoat, a loud fabric "whump" as the umbrella flips, rain pattering on his head
+
+  - id: s4_boot_frog
+    duration: 6
+    beat: Frog in the boot
+    keyframe: >-
+      {name} wearing his glossy sunshine-yellow raincoat with the hood down, sitting on his bottom on a
+      round mossy stone at the edge of the wet cobblestone lane, in the CENTER of the frame, facing the
+      camera, his whole front visible; his RIGHT foot (on the LEFT side of the image) still wears its
+      shiny cherry-red rain boot; his LEFT foot (on the RIGHT side of the image) is bare, covered in the
+      same curly caramel fur with no pads; with both paws he holds his other cherry-red boot up in front
+      of him at chest height, tipped sideways, its opening pointing down toward the cobblestones on the
+      RIGHT side of the image; nothing is coming out yet; he peers at the boot with a puzzled,
+      curious closed-mouth expression, one ear tilted
+    end_keyframe: >-
+      the same moment a few seconds later: {name} sits on exactly the same stone in the same spot and the
+      same size, still holding the same cherry-red boot in both paws, now tipped with its opening down,
+      only a drip at its opening; on the wet cobblestones right below the boot opening, on the RIGHT side
+      of the image, sits {frog}, facing him and looking up at him, tiny next to his paw; a small shiny
+      puddle of spilled water around it; he leans a little toward the frog with a delighted, wide-eyed
+      closed-mouth grin, ears perked up; his RIGHT foot still wears its red boot, his LEFT foot is still bare
+    motion: >-
+      In the first second {name} tips the boot further until its opening points straight down, and a
+      long gush of rainwater pours out of the opening onto the cobblestones with a splash, then slows to
+      a few drips. He gives the boot a little shake. Around the third second, after a short pause, {frog}
+      slides out of the boot opening, no longer than his paw and much smaller than his head, and plops
+      softly onto the wet cobblestones right below the boot. The frog sits up and blinks its big orange
+      eyes at him. {name} freezes, eyes wide, his mouth a small round "o" of surprise; then he leans down
+      toward the frog, and his face melts into a delighted, closed-mouth grin, his ears perking up.
+    camera: static medium shot, eye level with him, locked off, him on the stone and the cobblestones below the boot in frame
+    continuity: only ONE frog in the entire scene at all times, it first appears coming out of the boot opening and stays tiny, about the size of his paw; the water and the frog come ONLY out of the boot opening; he holds the one boot in both paws the whole time; his RIGHT foot keeps its red boot on and his LEFT foot stays bare with curly caramel fur and no pads; the yellow raincoat stays on with the hood down; he stays sitting on the stone at the same size; the cottages and lane stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: gentle rain, a gushing pour of water and a splash on stone, a few drips, a soft wet "plop", one tiny frog "ribbit"
+
+  - id: s5_cocoa_window
+    duration: 6
+    beat: Cozy cocoa
+    personality: cozy
+    setting: >-
+      inside a snug storybook cottage on a rainy afternoon: a big round window with a white wooden frame
+      and a wide windowsill fills the RIGHT half of the background, its glass covered in rivulets of
+      rain and soft running droplets, showing a blurry grey-lavender rainy lane outside; inside, a soft
+      squashy rose-pink armchair, a knitted mustard-and-cream patchwork quilt, a little round side table
+      with a glowing amber lamp, and the glossy yellow raincoat hanging on a peg on the wall dripping onto
+      a little mat; warm golden lamplight inside against the cool silvery rain outside; NO letters or
+      signs; no soap bubbles
+    keyframe: >-
+      {name} sitting snugly in the rose-pink armchair on the LEFT half of the frame, facing the camera at
+      a slight angle toward the window, wrapped up to his chest in the knitted patchwork quilt, his head,
+      ears and both paws out; his fur is dry and extra fluffy; with BOTH paws he holds ONE round
+      cream-colored mug of hot cocoa topped with two little marshmallows, a soft curl of steam rising from
+      it; outside the window on the RIGHT, sitting on the outer windowsill on the other side of the glass,
+      is {frog}, facing him, its tiny size clearly visible against the big window; he looks over at the
+      frog with a warm, sleepy-happy closed-mouth smile
+    motion: >-
+      Rain trickles down the window glass in slow rivulets the whole time. {name} snuggles a little deeper
+      into his quilt with a contented wiggle of his shoulders. Around the second second he turns toward
+      the window and slowly raises his cocoa mug toward the frog in a little "cheers", holding it up for a
+      moment. After a short pause, around the fourth second, the frog on the windowsill blinks its big
+      orange eyes slowly back at him and puffs its cream throat once. {name} lowers the mug to his tummy,
+      hugs it with both paws, leans his head back against the armchair and gives the camera a soft,
+      cozy closed-mouth smile with his eyes half-closed in happy crescents, holding that until the end.
+    camera: static medium shot, eye level, locked off, him in the armchair and the whole window with the frog in frame the whole time
+    continuity: only ONE frog in the entire scene at all times, it stays OUTSIDE on the windowsill on the other side of the glass in the same spot and stays tiny; only ONE mug, it stays in his paws and he does not drink from it; the steam is only a soft faint curl; he stays wrapped in the quilt in the armchair at the same size and never stands up; his fur stays dry warm curly caramel; the raincoat stays on its peg; the room, lamp and window stay perfectly still apart from the rain on the glass; the lamp light never changes; eyes stay tiny black beads; no teeth ever show
+    sfx: rain pattering softly on the window, a cozy creak of the armchair, a soft rustle of the quilt, one tiny muffled frog "ribbit" through the glass
+
+music:
+  duration: 26
+  mood: gentle, bouncy rainy-day storybook music with a playful plinky marimba like raindrops, soft pizzicato strings, a light clarinet and a hint of celeste, turning warm and cozy at the end
