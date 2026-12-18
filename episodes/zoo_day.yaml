@@ -13,7 +13,8 @@ keyframes_approved: false            # GATE 2
 # 2) he waddles side by side with a penguin, copying it, until it stops and stares at him ->
 # 3) an elephant showers him with its trunk; he is soaked flat, then shakes himself into a huge fluffy puff ->
 # 4) he copies a flamingo standing on one leg, wobbles and topples onto his bottom while the flamingo never moves ->
-# 5) finale: he munches bamboo on a log beside a giant panda, which leans in for a cuddle; he beams.
+# 5) finale (user pick: copycat munch): a giant panda copies his bamboo bite and tummy pat, but when he does a silly
+#    wiggle it flops onto its back instead, and he cracks up.
 # Each animal appears in ONE shot only, so no cast reference image is needed. The animals are real zoo
 # animals rendered like a nature documentary (Bear Buddies lesson), always gentle, mouths closed, no teeth.
 # Each shot has its own enclosure (per-shot setting:).
@@ -182,33 +183,45 @@ shots:
     continuity: only ONE flamingo in the entire scene at all times, no other bird or animal ever appears; the flamingo stays perfectly still on one leg in the same place the whole time; he stays on the grassy bank and never touches the water, he stays dry; he lands sitting on grass that was already there; the soles of his feet are covered in the same curly caramel fur with no pads; the khaki vest stays on and the same color; the willow, reeds and pool stay perfectly still; eyes stay tiny black beads; no teeth ever show
     sfx: gentle water ripples, soft reeds rustling, quick little hops on grass, a soft bouncy thump on the grass, a quiet flamingo honk
 
-  - id: s5_panda_cuddle
-    duration: 5
-    beat: Panda cuddle
+  - id: s5_panda_copycat
+    duration: 6
+    beat: Copycat panda
     setting: >-
-      a cozy storybook panda grove: a big mossy fallen log in the foreground, surrounded by tall leafy
-      bright-green bamboo stalks, soft ferns and round mossy stones, with warm golden late-morning sunbeams
-      slanting through the bamboo and a soft blurry mint-green background; warm cozy light; NO letters or
-      signs; no soap bubbles
+      a cozy storybook panda grove: a soft flat clearing of thick mossy green grass and clover in the
+      foreground, surrounded by tall leafy bright-green bamboo stalks, soft ferns and round mossy stones,
+      with warm golden late-morning sunbeams slanting through the bamboo and a soft blurry mint-green
+      background; warm cozy light; NO letters or signs; no soap bubbles
     keyframe: >-
-      {name} wearing {outfit}, sitting on the mossy log on the LEFT half of the frame, facing the camera,
-      his whole front visible and his stubby legs and round feet dangling over the front of the log; he
-      holds ONE short leafy green bamboo stalk in both paws and is nibbling the leaves at its tip; sitting
-      right beside him on the same log, on the RIGHT half of the frame, is {panda}, also facing the camera
-      and holding its own bamboo stalk in its front paws, munching; there is a small gap of air between
-      them, they are NOT touching yet; he has a happy, contented closed-mouth smile
+      {name} wearing {outfit}, sitting on his bottom on the soft mossy grass on the LEFT half of the frame,
+      facing the camera, his whole front visible, his stubby legs stretched out in front of him; he holds
+      ONE short leafy green bamboo stalk upright in his RIGHT paw, about to take a bite from its leafy tip,
+      mouth still closed; sitting right beside him on the grass on the RIGHT half of the frame is {panda},
+      sitting upright on its bottom facing the camera, holding its own bamboo stalk upright in its front
+      paw in exactly the same way, its head turned slightly to watch him; there is a small gap of grass
+      between them, they are NOT touching; he has a cheeky, playful closed-mouth smile
+    end_keyframe: >-
+      the same moment a few seconds later: {name} still sits in exactly the same spot on the grass and the
+      same size, facing the camera, his bamboo stalk still in his RIGHT paw, leaning back a little with
+      his other paw pressed to his tummy, eyes squeezed into happy crescents, laughing with a big
+      closed-mouth smile, no teeth; beside him on the RIGHT, in the same place on the grass, the panda has
+      flopped over onto its BACK, lying on the grass with its round white tummy up and all four black paws
+      in the air, its own bamboo stalk resting on its tummy, its face calm and pleased, mouth closed; the
+      panda stays exactly the same size and keeps its black-and-white markings exactly
     motion: >-
-      Both munch their bamboo for the first second, crunching on the leaves; {name} chews with his cheeks
-      moving slightly, still the same curly caramel fur. Around the second second the panda slowly leans
-      sideways toward him and rests its big fluffy white cheek and shoulder gently against his side and
-      the top of his head in a warm, soft cuddle. {name} looks up at the panda in surprise, then melts: he
-      closes his eyes, snuggles his cheek into the panda's fluffy fur, his ears tilting happily, and hugs
-      his bamboo stalk to his chest. In the last second he opens his eyes and beams at the camera with a
-      big, soft closed-mouth smile, still cuddled up with the panda.
-    camera: static medium shot, eye level, locked off, both of them on the log in frame
-    continuity: only ONE panda in the entire scene at all times, no other animal ever appears; each of them holds only their own one bamboo stalk; both stay sitting on the log at the same size; the panda keeps its black-and-white markings exactly and his fur stays warm curly caramel, they never blend together; the khaki vest stays on and the same color; the bamboo grove stays perfectly still; eyes stay tiny black beads; no teeth ever show
-    sfx: soft bamboo leaves rustling, crunchy bamboo munching, a contented little panda hum, birdsong
+      A copycat game, step by step. In the first second {name} takes one big crunchy bite from the leafy
+      tip of his bamboo, and right after, the panda takes one big crunchy bite of its own bamboo in exactly
+      the same way, both chewing with their cheeks moving slightly. Around the second second {name} pats
+      his round tummy in a slow circle with his LEFT paw, and the panda copies him, patting its own round
+      white tummy in a slow circle. Around the third second {name} grins and does a silly wiggle, shimmying
+      his shoulders and swaying his whole body side to side with his ears bouncing, and he looks at the
+      panda to see if it copies. Instead, the panda slowly tips backward and flops onto its back on the
+      soft grass with a soft thump, all four black paws in the air and its bamboo resting on its round
+      tummy. {name} stares for a beat, then leans back, presses his paw to his tummy and laughs at the
+      camera with his eyes squeezed shut and a big closed-mouth smile, one soft chuckle.
+    camera: static medium-wide shot, eye level, locked off, both of them on the grass from head to toe in frame the whole time
+    continuity: only ONE panda in the entire scene at all times, no other panda or animal ever appears; each of them holds only their own one bamboo stalk the whole time; he stays sitting on the grass in the same spot and the same size, never stands up; the panda stays on the grass beside him and only flops backward in place; the panda keeps its black-and-white markings exactly and his fur stays warm curly caramel, they never blend together; his cheeks stay the same curly caramel fur, nothing pink on his face; the khaki vest stays on and the same color; the bamboo grove stays perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: soft bamboo leaves rustling, two crunchy bamboo bites, soft tummy pats, a soft grassy thump as the panda flops over, one soft chuckle, birdsong
 
 music:
-  duration: 26
+  duration: 27
   mood: bright, bouncy storybook zoo adventure music with a playful marimba, plucky pizzicato strings, a cheeky bassoon, soft hand drums and a light flute, warm and cozy at the end
