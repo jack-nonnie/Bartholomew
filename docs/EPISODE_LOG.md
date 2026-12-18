@@ -4,6 +4,33 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 19: Science Day (2026-12-18)
+**Video:** `videos/bartholomew_science_day.mp4` (25.6s, 1080×1080, HappyWan Prime native sound effects + pizzicato/bassoon/marimba lab music)
+**Approved keyframes:** `episodes/assets/science_day/`
+**Outfit:** a white lab coat with mint-green goggles always pushed up on his forehead (`{outfit}` in cast:); held in every clip. `{bench}` in cast: kept the lab bench the same across shots.
+
+**Script history:** v1 (arrival, color mix, static frizz, volcano, rainbow eureka). The user: "eureka could be better". I offered 4 finales (kaboom, honey machine, mini rocket, potion sip); the user combined them: frizz first, color mix + kaboom merged, potion sip, volcano (kept), honey machine finale. Arrival dropped. v2 approved.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Static frizz: balloon sticks, fur poofs | 5s | A (+ end v1) | Take 1: he never let go and **the fur never frizzed**. Re-roll with an end frame showing the frizz + balloon stuck + paws down worked. |
+| 2 | Mix + kaboom: blue into yellow, green fizz, pink POOF, soot | 6s | B + end B | First take; the end frame locked the soot smudges. |
+| 3 | Potion hiccups | 5s | A | Works, but about 5–6 bubbles instead of 3. Kept. |
+| 4 | Volcano: pink foam, blob on nose | 5s | A | First take. |
+| 5 | Honey machine: lever, steam, cookie, bite, wink | 6s | A | The lever never visibly moves down; the rest reads. Kept. |
+
+**Spend:** $2.22 (keyframes $1.08 over 12 images, 1 extra end frame $0.09, clips $0.80 incl. 1 re-roll, music $0.25).
+
+**User verdict:** _pending; ask in the retro._
+
+**Do differently next time**
+- A **transformation on him** (fur frizzing, changing color, growing) needs an end frame showing the result; text alone was ignored.
+- Several hiccups/bubbles: HappyWan doesn't count. Write one bubble, or accept more.
+- A lever pull: put "the lever swings all the way DOWN and stays down" in the motion, or show it down in an end frame.
+
+---
+
 ## Square reshoot of Ep 1–5 (2026-12-16)
 **Videos replaced:** `videos/bartholomew_{spa_day,beach_day,gym_day,hiking_day,ski_day}.mp4`, now 1080×1080 (the vertical Kling originals stay in git history).
 **Why:** the user wanted the first five episodes to match the rest of the series. A free center crop worked (tested on Ski Day), but the user asked for a full reshoot with auto-approval ("move forward with auto approval, I trust you").
