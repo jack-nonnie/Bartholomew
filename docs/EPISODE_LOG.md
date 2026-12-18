@@ -22,7 +22,7 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **Spend:** $2.22 (keyframes $1.08 over 12 images, 1 extra end frame $0.09, clips $0.80 incl. 1 re-roll, music $0.25).
 
-**User verdict:** _pending; ask in the retro._
+**User verdict:** "It was great."
 
 **Do differently next time**
 - A **transformation on him** (fur frizzing, changing color, growing) needs an end frame showing the result; text alone was ignored.
