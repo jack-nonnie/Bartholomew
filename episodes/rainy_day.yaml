@@ -103,6 +103,7 @@ shots:
     sfx: steady gentle rain, a springy hop, a big glittery puddle SPLOSH, two smaller stomping splashes, droplets pattering down
 
   - id: s3_umbrella_flip
+    lock_clip: true                  # take 2 (polka dots kept)
     keyframe_pick: 2
     duration: 5
     beat: Umbrella gust
