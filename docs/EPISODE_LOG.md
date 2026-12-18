@@ -22,7 +22,7 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **Spend:** $2.49 (keyframes + cast ref $1.44 over 16 images, clips $0.80 incl. 1 re-roll, music $0.25).
 
-**User verdict:** _pending_
+**User verdict:** "It was good."
 
 **Do differently next time**
 - A patterned prop that tilts or flips (umbrella, cape, flag): say the pattern is on BOTH sides and visible at every moment.
