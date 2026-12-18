@@ -74,6 +74,8 @@ shots:
     # ("his LEFT cheek, the one on the RIGHT side of the image, next to the giraffe") and say the other side stays unchanged.
     # COPYCAT / ECHO beats (Zoo Day s5: the panda copied in sync, the joke didn't read): write "copies him a moment
     # LATE, after a clear pause, never at the same time", give a second-by-second schedule, and add ~2s per copied beat.
+    # FULL SPINS / FLIPS / SOMERSAULTS of him (Laundry Day s3: not smooth on HappyWan, even with an end frame): check docs/LESSONS.md
+    # for what worked before (Baseball Game s3 standing twirl), or bake off another model (Kling v4) with the model-scout skill first.
     # NO CONTRADICTIONS: only describe effects where contact happened (the wave reaches his tummy ->
     # do NOT write "water drips from his hat"). Kling will invent the cause to match the effect.
     motion: >-
