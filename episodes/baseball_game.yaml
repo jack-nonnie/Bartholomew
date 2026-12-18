@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default
 personality: playful
 
 approved: true                       # script v2 approved 2026-12-18
-keyframes_approved: false            # GATE 2: set true ONLY after the user picks keyframes
+keyframes_approved: true             # picks B, A, B (+ end B), A (+ end A), A approved 2026-12-18
 
 # STORY (user: "Bartholomew goes to a baseball game"):
 # 1) he plops into his front-row seat with a bucket of popcorn, tosses one kernel up and catches it in his mouth ->
@@ -53,6 +53,7 @@ setting: >-
 
 shots:
   - id: s1_popcorn_catch
+    keyframe_pick: 2
     duration: 5
     beat: Arrival
     keyframe: >-
@@ -74,6 +75,7 @@ shots:
     sfx: a soft crowd murmur in the distance, a light popcorn rustle, a tiny flick, a happy little gulp, crunchy chewing
 
   - id: s2_cotton_candy
+    keyframe_pick: 1
     duration: 5
     beat: Cotton candy beard
     keyframe: >-
@@ -95,6 +97,7 @@ shots:
     sfx: a soft fluffy squish, a muffled happy munch, a little surprised hum, distant crowd murmur and a far-off bat crack
 
   - id: s3_foam_finger
+    keyframe_pick: 2
     duration: 5
     beat: Foam finger twirl
     keyframe: >-
@@ -126,6 +129,7 @@ shots:
     sfx: a soft squeaky foam whoosh, a quick swishing spin, a few light stumbling footsteps, a distant crowd cheer
 
   - id: s4_foul_ball
+    keyframe_pick: 1
     duration: 6
     beat: Foul ball catch
     keyframe: >-
@@ -156,6 +160,7 @@ shots:
     sfx: a faint far-off bat crack, a soft whistling whoosh of the ball, a solid leather thwack, two quick shuffling footsteps, a rising crowd cheer
 
   - id: s5_fireworks_finale
+    keyframe_pick: 1
     duration: 5
     beat: Fireworks finale
     keyframe: >-
