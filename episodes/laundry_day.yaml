@@ -1,0 +1,172 @@
+title: Laundry Day
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED (google/nano-banana-2.1/edit, ~$0.09/image)
+video_model: happywan_prime          # LOCKED since 2026-12-14
+aspect: "1:1"                        # series default
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# STORY (user: "Bartholomew goes through the laundry"):
+# 1) he climbs into the open washing machine and snuggles into a nest of towels; he pulls the round door shut ->
+# 2) wash: soapy water and suds swirl around him behind the glass, and a striped sock floats down onto his head like a hat ->
+# 3) spin: the drum turns and he tumbles slowly all the way round, ending upside down and dizzy, sock still on ->
+# 4) dryer: he tumbles out of the dryer into a laundry basket as a giant static-fluffy puff, the sock stuck to his ear ->
+# 5) finale: pinned up by his ears on a sunny garden clothesline next to the sock, swinging in the breeze, blissfully content.
+# No outfit: he IS the laundry. The sock recurs (s2-s5) and the washer recurs (s1-s3), so both are in cast:.
+
+cast:
+  sock: >-
+    one long fuzzy knitted sock with bright cherry-pink and cream-white horizontal stripes, a cream-white
+    heel and toe, and a soft cuff, about as long as his arm; only ONE such sock exists
+  washer: >-
+    one cheerful rounded front-loading washing machine in glossy pastel mint green with softly rounded
+    corners, a big round chrome-rimmed glass porthole door on its front, two small round cream dials on a
+    panel along the top, and a little soap drawer in the top-left corner; NO letters, words, numbers or
+    logos anywhere on it; it is a little taller than him and its porthole is wide enough for him to fit through
+  basket: >-
+    one round woven wicker laundry basket in warm honey-tan, with two looped handles, about as tall as his tummy
+
+setting: >-
+  a cozy storybook laundry room on a sunny morning: soft buttercream walls, a checkerboard floor of pale
+  mint and cream tiles, a round window on the left letting in warm golden sunlight, a wooden shelf with
+  pastel soap bottles that have NO labels or letters, a little potted fern, and fluffy folded towels in
+  peach, lilac and sky blue; warm, clean, sun-washed light; no people, NO letters, words or numbers anywhere
+
+shots:
+  - id: s1_climb_in
+    duration: 5
+    beat: Into the drum
+    keyframe: >-
+      {washer} stands against the back wall in the CENTER-RIGHT of the frame, its round glass porthole door
+      swung WIDE open to the right; inside the drum is a soft nest of fluffy peach and sky-blue towels;
+      {name} stands on the tiled floor right in front of the open porthole on the LEFT of center, turned
+      three-quarters toward the washer, his whole front and tummy visible down to his feet, completely dry
+      and fluffy; he has both paws resting on the bottom rim of the open porthole and one foot lifted,
+      about to climb in, NOT inside yet; he peeks over his shoulder at the camera with a cheeky, sneaky
+      closed-mouth grin; warm sunlight falls across the floor from the round window on the left
+    motion: >-
+      {name} grips the bottom rim of the porthole with both paws and, in the first two seconds, hoists
+      himself up and clambers in head-first, his round bottom and stubby legs wiggling as he scoots inside
+      the drum. He turns around inside and plops down sitting in the nest of fluffy towels, facing the
+      camera through the open door, and snuggles in with a happy little wiggle, hugging a peach towel to
+      his tummy. Around the fourth second he reaches out with one paw, takes the edge of the round glass
+      door and swings it closed with a soft click, so we now see him through the round glass, smiling
+      cozily, eyes half-closed with contentment.
+    camera: static medium-wide shot, eye level, locked off, the whole washer and him in frame
+    continuity: only ONE washing machine in the scene at all times; the washer stays in exactly the same place, size and mint color; he climbs in through the porthole and is inside the drum at the end; the door only swings closed at the end, it never disappears; he stays dry and his fur stays warm caramel; the shelf, window and towels on the shelf stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: soft padded scrambling, the hollow thump of the drum, a fluffy towel rustle, a soft door click, morning birdsong through the window
+
+  - id: s2_wash_cycle
+    duration: 5
+    beat: Sudsy wash
+    setting: &porthole >-
+      a close-up of the round chrome-rimmed glass porthole door of {washer}, the porthole filling most of the
+      frame, the glossy mint-green front of the machine around it and a sliver of buttercream laundry room
+      wall at the edges; inside, the brushed-silver drum is lit softly from within; NO letters, words or numbers
+    keyframe: >-
+      seen straight on through the round glass door: {name} sits inside the drum, his whole front visible
+      from his ears to his tummy, facing the camera; clear warm soapy water fills the drum up to the middle
+      of his tummy, with fluffy white suds floating on top and a few small soap bubbles; his fur is damp; the
+      towels have floated out of sight behind him; up near the top of the drum, above his head, {sock}
+      floats in the water and suds, NOT on his head yet; he has both paws raised happily and an excited,
+      delighted closed-mouth smile, like he is in a bubble bath
+    motion: >-
+      The drum rocks gently side to side and the soapy water sloshes around him in slow waves, the suds
+      swirling past the glass. {name} sways with the water and pats the suds with both paws, sending a few
+      bubbles floating up. Around the second second, {sock} drifts slowly down through the water from the
+      top of the drum and lands draped over the top of his head like a floppy striped hat, its toe dangling
+      down beside his ear. He blinks, looks up at it with his eyes rolled upward, then grins proudly at the
+      camera and gives the glass a little two-paw wave, the sock still flopped on his head.
+    camera: static close-up straight on through the porthole, locked off, the whole round glass in frame
+    continuity: only ONE sock in the entire scene at all times, no other sock or clothing appears; the water stays inside the drum behind the glass, below his chin; the porthole door stays closed; the sock ends up on his head and stays there; his fur stays warm caramel even when wet; the washing machine stays the same mint color; eyes stay tiny black beads; no teeth ever show
+    sfx: water sloshing in a drum, a soft washing-machine hum and gurgle, bubbles popping, a muffled squishy plop as the sock lands
+
+  - id: s3_spin_cycle
+    duration: 6
+    beat: Spin cycle
+    setting: *porthole
+    keyframe: >-
+      seen straight on through the round glass door: {name} sits upright at the bottom of the drum facing the
+      camera, his fur damp and slightly flattened, {sock} draped over the top of his head like a floppy
+      striped hat with its toe dangling beside his ear; the water has drained, only a few suds cling to the
+      inside of the glass; his paws are pressed flat on the inside of the glass and his nose squished
+      slightly against it; he wears a wide-eyed, nervous little closed-mouth "uh-oh" expression; he is
+      the right way up, NOT spinning yet
+    end_keyframe: >-
+      the same porthole view a few seconds later: {name} is now completely UPSIDE DOWN inside the drum, his
+      head at the bottom of the round glass and his feet up at the top, still exactly the same size, his
+      damp fur ruffled every which way, {sock} still on his head, now dangling downward; he has a goofy,
+      dizzy, happy closed-mouth smile with his bead eyes looking off in two slightly different directions; a
+      few suds cling to the glass in the same places
+    motion: >-
+      The drum begins to turn slowly, and {name} rolls with it: in a smooth, gentle tumble he slides up the
+      side of the drum and turns head over heels, his arms and legs spread out like a starfish, the sock
+      flapping on his head, his ears flopping. It is one slow somersault around the drum, not a fast blur.
+      Around the fourth second the drum slows down and stops, leaving him resting completely upside down,
+      head at the bottom and feet in the air. His eyes wobble and his head sways in a slow little circle,
+      dizzy, and then he breaks into a goofy, delighted closed-mouth smile.
+    camera: static close-up straight on through the porthole, locked off, the whole round glass in frame
+    continuity: only ONE sock in the entire scene at all times, it stays on his head the whole time; the porthole and the machine front stay perfectly still, only the drum and he turn; he stays the same size inside the drum; the door stays closed; his fur stays warm caramel; eyes stay tiny black beads; no teeth ever show
+    sfx: a rising washing-machine whirr, a soft rumbling spin, a gentle thud-thud of tumbling, the machine winding down with a soft beep-free click
+
+  - id: s4_static_fluff
+    duration: 6
+    beat: Dryer fluff
+    keyframe: >-
+      a round-doored pastel peach clothes dryer with NO letters or numbers stands against the back wall on
+      the RIGHT, its round door swung open; directly in front of its open door on the tiled floor stands
+      {basket}, half full of fluffy folded towels; {name} is sitting inside the dryer drum just behind the
+      open door, peeking out, facing the camera, his whole front visible; his fur is DRY but still
+      flattened and smooth, NOT fluffy yet; {sock} is still draped over his head; he looks out curiously
+      with a small closed-mouth smile, paws on the rim, about to hop down
+    end_keyframe: >-
+      the same moment a few seconds later: {name} now sits inside {basket} on the towels in the same spot in
+      front of the dryer, facing the camera, still exactly the same size, and ALL his curly caramel fur is
+      puffed out by static into a huge round fluffy poof about twice as big as before, wisps sticking out in
+      every direction, still exactly the same warm caramel color; {sock} is no longer on his head, it is
+      stuck sideways to his LEFT ear (the ear on the RIGHT side of the image) by static, sticking straight out;
+      he grins at the camera, delighted and a little surprised, closed-mouth smile; the dryer stays in exactly
+      the same place with its door open and the same peach color
+    motion: >-
+      {name} scoots forward and, in the first second, hops out of the dryer and plops down into {basket} on
+      the soft towels with a little bounce. As he lands, the static crackles: tiny sparkly blue static
+      sparks flicker over his fur, and within the next two seconds all his fur puffs out bigger and bigger
+      into a huge round fluffy poof. The sock pops off the top of his head, flies a short way and sticks
+      straight out sideways on his LEFT ear, the one on the RIGHT side of the image, clinging there by
+      static. He pats his giant fluff with both paws in amazement, then looks at the camera with a
+      delighted, surprised closed-mouth grin.
+    camera: static medium shot, eye level, locked off, the dryer door and the whole basket in frame
+    continuity: only ONE sock in the entire scene at all times, it ends up stuck to his ear on the RIGHT side of the image; only ONE basket and ONE dryer, both stay in the same place and the same colors; his fur stays exactly warm caramel when it puffs up, the sparks are only faint tiny flickers and never color him; the soles of his feet are covered in the same curly caramel fur with no pads; the shelf and walls stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a soft dryer tumble winding down, a door creak, a fluffy plop into the basket, a soft crackle of static, a springy "poof"
+
+  - id: s5_clothesline
+    duration: 5
+    beat: Hung to dry
+    setting: >-
+      a sunny storybook cottage garden on a breezy morning: a long cotton clothesline strung between two
+      white wooden posts across the frame, soft rolling green grass, round pastel flower bushes in pink and
+      lilac, a little peach cottage with a round window in the background, and a clear powder-blue sky with
+      puffy white clouds; on the far LEFT of the line hangs one plain pale-lilac bedsheet; warm golden
+      sunlight; NO letters or signs; no soap bubbles
+    keyframe: >-
+      {name}, dry and big and fluffy, hangs from the clothesline in the CENTER of the frame, pinned up by the
+      tips of both round ears with two wooden clothespins, his whole front visible, his arms hanging relaxed
+      and his feet dangling in the air above the grass, facing the camera; right beside him on the line,
+      to the RIGHT, {sock} hangs from one wooden clothespin by its cuff; he has his eyes closed in bliss and a
+      soft, sleepy closed-mouth smile, face tilted up to the sun; the lilac sheet hangs still on the far left
+    motion: >-
+      A warm breeze drifts through the garden: the lilac sheet ripples gently, the sock sways on the line
+      beside him, and {name} swings slowly back and forth from his ears like a little pendulum, his fluffy
+      fur rippling and his feet swinging. He lets out a long, happy sigh, his shoulders rising and falling,
+      and wiggles his toes. Around the third second he opens one eye, glances at the sock swinging beside
+      him, then gives the camera a slow, contented closed-mouth smile, closes his eye again and keeps gently
+      swinging in the sunshine until the end.
+    camera: static medium-wide shot, eye level, locked off, the clothesline, him and the sock in frame
+    continuity: only ONE sock in the entire scene at all times, hanging on the line to his right; he stays pinned by his ears to the line the whole time and never falls; the posts, cottage, bushes and clouds stay perfectly still, only the sheet, sock and he sway; he stays the same size; his fur stays warm caramel; eyes stay tiny black beads; no teeth ever show
+    sfx: a gentle breeze, fabric flapping softly, the clothesline creaking, birdsong, one long contented sigh
+
+music:
+  duration: 27
+  mood: bubbly, playful storybook laundry-day music with a bouncy marimba, plucky pizzicato strings, a cheeky clarinet and soft brushed percussion, slowing into a warm, sunny, relaxed lullaby-like ending

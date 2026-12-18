@@ -34,11 +34,12 @@ def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None, cast_ref_
            f"copy them EXACTLY from that reference: the same fur color, markings, face, ears and body shape, and the same "
            f"size compared to {char['name']}. Only their pose may change. Use that reference only for them, not for the "
            f"background. " if cast_ref_count and any("{" + k + "}" in shot['keyframe'] for k in (ep.get('cast') or {})) else "") +
-        # a shot may override the episode setting with its own `setting:` (Star Wars Day: desert -> battle station)
+        # a shot may override the episode setting with its own `setting:` (Star Wars Day: desert -> battle station);
+        # cast placeholders like {washer} are filled there too (Laundry Day)
         # Knight Day s2 + Gumdrop Forest s5: sitting poses showed brown suede foot pads despite 'padless feet'
         f"FEET: if the soles of his feet are visible (sitting, lying, feet up), they are covered in the same "
         f"curly caramel fur as the rest of him, with NO brown suede foot pads and no pad shapes. "
-        f"SETTING: {' '.join((shot.get('setting') or ep['setting']).split())}, rendered in the world style above. "
+        f"SETTING: {_fill(shot.get('setting') or ep['setting'], char, ep)}, rendered in the world style above. "
         f"Personality: {per['label'].lower()}, expressive animated face. "
         f"{config.FRAME_WORDS[config.aspect(ep)]}, the bear clearly visible and in focus. Do not copy the backgrounds of the reference images."
     )
