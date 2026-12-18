@@ -11,7 +11,7 @@ keyframes_approved: false            # GATE 2: set true ONLY after the user pick
 # STORY (user: "Bartholomew goes to a baseball game"):
 # 1) he plops into his front-row seat with a bucket of popcorn, tosses one kernel up and catches it in his mouth ->
 # 2) he chomps a huge cloud of cotton candy and comes away with a fluffy pink cotton-candy beard ->
-# 3) a big hit out on the field: he leaps up to cheer and his popcorn bursts up out of the bucket and rains down on him ->
+# 3) he cheers with a giant foam finger so hard it whips him around in a full twirl, leaving him dizzy (user pick) ->
 # 4) a foul ball arcs toward the stands and he catches it in his baseball glove, wobbling but holding on ->
 # 5) finale: he holds the ball up proudly as pastel fireworks bloom over the outfield, then hugs it to his cheek, beaming (no wink: user).
 # Screen layout stays fixed in every shot: he is in the front row of the stands on the LEFT half of the frame,
@@ -19,19 +19,19 @@ keyframes_approved: false            # GATE 2: set true ONLY after the user pick
 
 cast:
   outfit: >-
-    his ballpark outfit, the same in every shot: a bear-sized cherry-red baseball cap with a short curved
-    brim pointing FORWARD, sitting snugly between his round ears, with one small cream-white embroidered
-    bear-paw print on the front panel and a little red button on top, and NO letters, words or numbers
-    anywhere; and a soft cream-white baseball jersey with thin cherry-red pinstripes, short sleeves, a
-    red-trimmed collar and four small round red buttons down the front over his round tummy, with NO letters,
-    words or numbers anywhere on it; nothing else on him
+    his ballpark outfit, the same in every shot: a bear-sized classic navy-blue New York Yankees baseball
+    cap with a short curved navy brim pointing FORWARD, sitting snugly between his round ears, with the
+    white interlocking "NY" Yankees logo on the front panel and a little navy button on top, and no other
+    letters or words anywhere; and a soft crisp-white baseball jersey with thin navy-blue pinstripes, short
+    sleeves, a navy-trimmed collar and four small round navy buttons down the front over his round tummy,
+    with NO letters, words or numbers anywhere on it, front or back; nothing else on him
   seat: >-
     his stadium seat: one front-row folding stadium seat in glossy pastel mint-green with rounded edges, a
     curved backrest and wide armrests, behind a low honey-colored wooden railing that runs along the very
     front of the stands
   popcorn: >-
-    one big round popcorn bucket, about as tall as his head, made of cardboard with wide vertical cherry-red
-    and cream-white stripes and no letters or logos, heaped high with fluffy golden buttery popcorn
+    one big round popcorn bucket, about as tall as his head, made of cardboard with wide vertical navy-blue
+    and crisp white stripes and no letters or logos, heaped high with fluffy golden buttery popcorn
   ball: >-
     one ordinary baseball, small and round, about the size of his paw and much smaller than his head,
     bright white leather with curved cherry-red stitching
@@ -70,7 +70,7 @@ shots:
       a tiny seat dance, and grins at the camera with a small closed-mouth smile. The popcorn bucket stays
       on his lap the whole time and the other popcorn stays inside it.
     camera: static medium shot, eye level, locked off, his whole body in the seat and the space above his head in frame
-    continuity: the cherry-red cap stays on his head with the brim forward; the cream pinstripe jersey stays on and clean; only ONE popcorn bucket, it stays on his lap; only the one kernel is tossed; he stays seated and the same size; the ballfield on the right stays perfectly still; eyes stay tiny black beads; no teeth ever show
+    continuity: the navy Yankees cap stays on his head with the brim forward; the white pinstripe jersey stays on and clean; only ONE popcorn bucket, it stays on his lap; only the one kernel is tossed; he stays seated and the same size; the ballfield on the right stays perfectly still; eyes stay tiny black beads; no teeth ever show
     sfx: a soft crowd murmur in the distance, a light popcorn rustle, a tiny flick, a happy little gulp, crunchy chewing
 
   - id: s2_cotton_candy
@@ -91,36 +91,39 @@ shots:
       last second and a half he strokes the pink beard thoughtfully with one paw like a wise old professor,
       giving the camera a proud, silly closed-mouth smile.
     camera: static medium close shot, eye level, locked off, his head, paws and the whole cotton candy cloud in frame
-    continuity: only ONE cotton candy on ONE paper cone; the cotton candy stays soft pastel pink; the only cotton candy on him is the beard on his muzzle and chin, the rest of his face and fur stays warm curly caramel and his jersey stays clean cream-white; the cherry-red cap stays on with the brim forward; his nose stays brown suede; he stays seated and the same size; the ballfield stays perfectly still; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE cotton candy on ONE paper cone; the cotton candy stays soft pastel pink; the only cotton candy on him is the beard on his muzzle and chin, the rest of his face and fur stays warm curly caramel and his jersey stays clean white; the navy Yankees cap stays on with the brim forward; his nose stays brown suede; he stays seated and the same size; the ballfield stays perfectly still; eyes stay tiny black beads; no teeth ever show
     sfx: a soft fluffy squish, a muffled happy munch, a little surprised hum, distant crowd murmur and a far-off bat crack
 
-  - id: s3_popcorn_burst
+  - id: s3_foam_finger
     duration: 5
-    beat: Big hit cheer
+    beat: Foam finger twirl
     keyframe: >-
-      {name} wearing {outfit}, sitting in {seat} on the LEFT half of the frame, turned three-quarters toward
-      the field on the right; {popcorn} sits on his lap, held loosely by both paws at its sides; his face
-      is clean, no cotton candy anywhere; he leans forward toward the field with his eyes wide and his body
-      tense with excitement, as if something big is about to happen, still seated, NOT yet jumping; all the
-      popcorn is still heaped inside the bucket
-    motion: >-
-      In the first second {name} springs straight up out of his seat to cheer, both paws flinging up high
-      above his cap, and the popcorn bucket flips up off his lap. A big golden fountain of popcorn bursts up
-      into the air around him, sparkling in the sunlight, while the empty striped bucket tumbles once and
-      lands upside down on the top of his cap like a funny tall hat. Through the third and fourth seconds
-      the popcorn rains softly back down all around him, a few fluffy kernels bouncing off his shoulders
-      and nose, while he stands frozen with his arms still up, blinking. For the last second he peeks out
-      from under the bucket brim and gives the camera a huge, giddy closed-mouth grin, still cheering with
-      both paws up.
-    camera: static medium shot, eye level, locked off, his whole body standing up and the space above the bucket in frame
+      {name} wearing {outfit}, standing up on the floor in front of {seat} on the LEFT half of the frame,
+      turned three-quarters toward the field on the right, his whole front, tummy and stubby legs visible;
+      on his RIGHT paw (on the LEFT side of the image) he wears ONE giant foam finger, a big soft navy-blue
+      foam hand as tall as his whole head and body together, with its pointing index finger sticking
+      straight up, and NO letters, words, numbers or logos on it; he holds it raised high above his cap,
+      tilted toward the field, mid-cheer; his LEFT paw is bare and raised in a little fist; he is NOT yet
+      spinning, his feet planted; his face is excited, mouth in a small open cheering "o"; no popcorn
+      bucket and no cotton candy anywhere, his face is clean
     end_keyframe: >-
-      the same moment a few seconds later: {name} is now standing up on the floor in front of the same seat,
-      in the same spot and the same size, both paws raised high in a cheer; the empty striped popcorn bucket
-      sits upside down on top of his cherry-red cap like a tall striped hat, the cap still on underneath
-      with its brim forward; dozens of fluffy popcorn kernels are scattered on the seat, on the floor around
-      his feet and a few on his shoulders; his face is clean; he grins at the camera with a giddy closed-mouth smile
-    continuity: only ONE popcorn bucket in the entire scene at all times, and it ends upside down on top of his cap; the cherry-red cap stays on his head underneath it; the popcorn only comes out of the bucket; his face is clean, no cotton candy; the jersey stays cream-white; he stays the same size; the ballfield stays perfectly still; eyes stay tiny black beads; no teeth ever show
-    sfx: a sharp wooden bat crack in the distance, a rising crowd cheer, a soft whoosh of popcorn, a light pattering rain of popcorn, a hollow cardboard bonk
+      the same moment a few seconds later: {name} stands in exactly the same spot and the same size in
+      front of the seat, facing the same way, the giant navy foam finger still on his RIGHT paw but now
+      drooping down sideways and resting its tip on the floor; his cap is still on with the brim forward;
+      he leans a little to one side, his ears flopped and his head tilted, with a wobbly, dizzy, happy
+      closed-mouth smile, eyes still tiny black beads
+    motion: >-
+      {name} pumps the giant foam finger up and down twice in the first second, cheering hard. On the
+      third pump he swings it around so enthusiastically that the heavy foam finger pulls him with it, and
+      he spins around in place in one full fast twirl on his round feet, like a little spinning top, the
+      foam finger sweeping a big circle above him and his round ears flying out sideways, his back with
+      the plain white pinstripe jersey showing for just a moment. Around the third second he comes back
+      round to face the same way as at the start and wobbles to a stop, swaying left and right, the foam
+      finger drooping down until its tip rests on the floor. For the last second and a half he leans to
+      one side, dizzy, ears flopped, and gives the camera a woozy, happy closed-mouth smile.
+    camera: static medium shot, eye level, locked off, his whole body and the foam finger raised above him in frame
+    continuity: only ONE foam finger, it stays navy-blue with no writing and stays on his RIGHT paw the whole time; he spins in place and ends in exactly the same spot and the same size; the cap stays on his head with the brim forward; the back of his jersey is plain white with navy pinstripes with no numbers or letters; his small round fuzzy tail stays covered by the jersey; no popcorn bucket and no cotton candy; the seat and railing stay perfectly still; the ballfield stays perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a soft squeaky foam whoosh, a quick swishing spin, a few light stumbling footsteps, a distant crowd cheer
 
   - id: s4_foul_ball
     duration: 6
@@ -147,7 +150,7 @@ shots:
       for balance. He catches his balance, clamps his RIGHT paw over the glove to trap the ball, and for the
       last second and a half stares at the camera with wide, stunned, delighted eyes, his ears pushed back.
     camera: static medium shot, eye level, locked off, him, the glove and a big patch of sky above the field in frame
-    continuity: only ONE baseball in the entire scene at all times, no other ball ever appears; the ball stays small, about the size of his paw, white with red stitching; only ONE glove, it stays on his LEFT paw on the RIGHT side of the image; he stays behind the railing and never climbs over it; the cherry-red cap stays on with the brim forward; no popcorn bucket; the jersey stays cream-white; he stays the same size; the ballfield and clouds stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE baseball in the entire scene at all times, no other ball ever appears; the ball stays small, about the size of his paw, white with red stitching; only ONE glove, it stays on his LEFT paw on the RIGHT side of the image; he stays behind the railing and never climbs over it; the navy Yankees cap stays on with the brim forward; no popcorn bucket; the jersey stays white with navy pinstripes; he stays the same size; the ballfield and clouds stay perfectly still; eyes stay tiny black beads; no teeth ever show
     sfx: a faint far-off bat crack, a soft whistling whoosh of the ball, a solid leather thwack, two quick shuffling footsteps, a rising crowd cheer
 
   - id: s5_fireworks_finale
@@ -168,7 +171,7 @@ shots:
       cheek with both paws, squeezes his eyes shut in pure happiness for a moment, then opens them and
       beams at the camera with a big proud closed-mouth smile, holding the pose as the last sparkles fade.
     camera: static medium shot, eye level, locked off, him and the sky above the outfield in frame
-    continuity: only ONE baseball, it stays in his paws the whole time; the glove stays on his LEFT paw; the fireworks are only far away in the sky above the outfield, their glow is only a faint light on him, his fur always stays warm caramel and his eyes stay tiny black beads, never colored; the cherry-red cap stays on with the brim forward; he stays behind the railing at the same height and the same size, never rises or jumps over it; the ballfield and light towers stay perfectly still; no teeth ever show
+    continuity: only ONE baseball, it stays in his paws the whole time; the glove stays on his LEFT paw; the fireworks are only far away in the sky above the outfield, their glow is only a faint light on him, his fur always stays warm caramel and his eyes stay tiny black beads, never colored; the navy Yankees cap stays on with the brim forward; he stays behind the railing at the same height and the same size, never rises or jumps over it; the ballfield and light towers stay perfectly still; no teeth ever show
     sfx: soft distant firework pops and crackles, a happy crowd cheer, light bouncy footsteps on the stand floor
 
 music:
