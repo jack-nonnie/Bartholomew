@@ -13,7 +13,7 @@ keyframes_approved: false            # GATE 2: set true ONLY after the user pick
 # 2) he chomps a huge cloud of cotton candy and comes away with a fluffy pink cotton-candy beard ->
 # 3) a big hit out on the field: he leaps up to cheer and his popcorn bursts up out of the bucket and rains down on him ->
 # 4) a foul ball arcs toward the stands and he catches it in his baseball glove, wobbling but holding on ->
-# 5) finale: he holds the ball up proudly as pastel fireworks bloom over the outfield, and winks.
+# 5) finale: he holds the ball up proudly as pastel fireworks bloom over the outfield, then hugs it to his cheek, beaming (no wink: user).
 # Screen layout stays fixed in every shot: he is in the front row of the stands on the LEFT half of the frame,
 # turned three-quarters toward the RIGHT; the green ballfield and the sky are on the RIGHT half.
 
@@ -164,11 +164,11 @@ shots:
       far outfield on the right, in soft pastel pink, mint and butter-yellow, each one opening into a
       sparkly flower and drifting down in glittering trails, far behind him. {name} keeps the baseball
       held high in his RIGHT paw and bounces happily up and down on his toes behind the railing, his ears
-      flopping. Around the third second he turns his face to the camera, lowers the ball beside his cheek,
-      and gives one slow, proud, cheeky wink with a small closed-mouth smile, holding it as the last
-      sparkles fade.
+      flopping. Around the third second he turns his face to the camera, lowers the ball to hug it against his
+      cheek with both paws, squeezes his eyes shut in pure happiness for a moment, then opens them and
+      beams at the camera with a big proud closed-mouth smile, holding the pose as the last sparkles fade.
     camera: static medium shot, eye level, locked off, him and the sky above the outfield in frame
-    continuity: only ONE baseball, it stays in his RIGHT paw the whole time; the glove stays on his LEFT paw; the fireworks are only far away in the sky above the outfield, their glow is only a faint light on him, his fur always stays warm caramel and his eyes stay tiny black beads, never colored; the cherry-red cap stays on with the brim forward; he stays behind the railing at the same height and the same size, never rises or jumps over it; the ballfield and light towers stay perfectly still; no teeth ever show
+    continuity: only ONE baseball, it stays in his paws the whole time; the glove stays on his LEFT paw; the fireworks are only far away in the sky above the outfield, their glow is only a faint light on him, his fur always stays warm caramel and his eyes stay tiny black beads, never colored; the cherry-red cap stays on with the brim forward; he stays behind the railing at the same height and the same size, never rises or jumps over it; the ballfield and light towers stay perfectly still; no teeth ever show
     sfx: soft distant firework pops and crackles, a happy crowd cheer, light bouncy footsteps on the stand floor
 
 music:
