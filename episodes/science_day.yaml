@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default
 personality: playful
 
 approved: true                       # script v2 approved 2026-12-18
-keyframes_approved: false            # GATE 2
+keyframes_approved: true             # picks A, B (+ end B), A, A, A approved 2026-12-18
 
 # STORY (user: "Bartholomew becomes a scientist"; v2 order set by the user 2026-12-18):
 # 1) he rubs a balloon on his head, his fur poofs up into a static frizz and the balloon sticks ->
@@ -44,6 +44,7 @@ setting: >-
 shots:
   - id: s1_static_balloon
     duration: 5
+    keyframe_pick: 1
     beat: Static frizz
     keyframe: >-
       {name} wearing {outfit}, standing behind {bench} in the middle of the frame, facing the camera; he
@@ -52,7 +53,7 @@ shots:
       soft neat curls, NOT yet frizzy or standing up; he looks up toward the balloon with his bead eyes
       rolled upward and a curious, cheeky closed-mouth smile; the bench top in front of him is empty
     motion: >-
-      {name} rubs the pink balloon quickly back and forth across the top of his head in short, fast strokes
+      {name} rubs the pink balloon quickly back and forth across the top and side of his head, exactly where it already is, in short, fast strokes
       for the first two seconds, the balloon squeaking against his fur. Then he slowly lets go with both
       paws and lowers them, and the balloon stays stuck on top of his head all by itself, wobbling gently
       but not falling. At the same moment all the curly caramel fur on his head, cheeks and ears slowly
@@ -66,6 +67,7 @@ shots:
 
   - id: s2_mix_kaboom
     duration: 6
+    keyframe_pick: 2
     beat: Mix + kaboom
     keyframe: >-
       {name} wearing {outfit}, standing behind {bench} in the middle of the frame, facing the camera, his
@@ -94,11 +96,12 @@ shots:
       on his forehead. For the last second he gives one tiny cough that puffs out a little wisp of pink
       smoke, then looks at the camera with a dazed, sheepish closed-mouth smile.
     camera: static medium close shot, eye level, locked off, the flask and his face both in frame
-    continuity: only ONE flask and only ONE beaker in the entire scene at all times, no others ever appear; the flask never breaks and stays in the same spot on the bench; the smoke only ever comes out of the flask's neck; the soot is only three small grey smudges on his cheeks and muzzle, the rest of his fur stays warm caramel and the lab coat stays white; nothing on him turns green, blue or pink; the goggles stay on his forehead, never over his eyes; he stays the same size; eyes stay tiny black beads; no teeth ever show
+    continuity: only ONE flask and only ONE beaker in the entire scene at all times, no others ever appear; the three small corked potion bottles at the left end of the bench stay exactly where they are and never change; the flask never breaks and stays in the same spot on the bench; the smoke only ever comes out of the flask's neck; the soot is only three small grey smudges on his cheeks and muzzle, the rest of his fur stays warm caramel and the lab coat stays white; nothing on him turns green, blue or pink; the goggles stay on his forehead, never over his eyes; he stays the same size; eyes stay tiny black beads; no teeth ever show
     sfx: a gentle liquid pouring trickle, a soft glassy clink, a fizzy bubbling sizzle, a glass rattle, a soft muffled poof, a tiny cough
 
   - id: s3_potion_hiccups
     duration: 5
+    keyframe_pick: 1
     beat: Potion hiccups
     keyframe: >-
       {name} wearing {outfit}, standing behind {bench} in the middle of the frame, facing the camera, his
@@ -120,6 +123,7 @@ shots:
 
   - id: s4_volcano
     duration: 5
+    keyframe_pick: 1
     beat: Volcano
     keyframe: >-
       {name} wearing {outfit}, standing behind {bench} in the middle of the frame, facing the camera, his
@@ -145,6 +149,7 @@ shots:
 
   - id: s5_honey_machine
     duration: 6
+    keyframe_pick: 1
     beat: Honey machine
     keyframe: >-
       {name} wearing {outfit}, standing behind {bench} slightly LEFT of center, facing the camera, his
