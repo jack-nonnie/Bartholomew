@@ -36,6 +36,7 @@ setting: >-
 
 shots:
   - id: s1_climb_in
+    keyframe_pick: 1
     duration: 5
     beat: Into the drum
     keyframe: >-
@@ -46,17 +47,24 @@ shots:
       and fluffy; he has both paws resting on the bottom rim of the open porthole and one foot lifted,
       about to climb in, NOT inside yet; he peeks over his shoulder at the camera with a cheeky, sneaky
       closed-mouth grin; warm sunlight falls across the floor from the round window on the left
+    end_keyframe: >-
+      the same moment a few seconds later: {name} is now INSIDE the drum of the washing machine, sitting on
+      his bottom in the nest of fluffy peach and sky-blue towels, facing the camera, hugging a peach towel to
+      his tummy, still exactly the same size, dry and fluffy, his feet tucked in; the round glass porthole door
+      stays swung wide OPEN to the right, exactly as before; he smiles cozily with a soft closed-mouth smile,
+      eyes half-closed with contentment; nobody is standing on the floor in front of the washer any more; the
+      washer stays in exactly the same place, size and mint color
     motion: >-
       {name} grips the bottom rim of the porthole with both paws and, in the first two seconds, hoists
       himself up and clambers in head-first, his round bottom and stubby legs wiggling as he scoots inside
       the drum. He turns around inside and plops down sitting in the nest of fluffy towels, facing the
       camera through the open door, and snuggles in with a happy little wiggle, hugging a peach towel to
-      his tummy. Around the fourth second he reaches out with one paw, takes the edge of the round glass
-      door and swings it closed with a soft click, so we now see him through the round glass, smiling
-      cozily, eyes half-closed with contentment.
+      his tummy. Around the fourth second he lets out a happy little sigh and settles deeper into the
+      towels, peeking out of the open round doorway with a cozy closed-mouth smile, his eyes half-closed
+      with contentment, holding that until the end.
     camera: static medium-wide shot, eye level, locked off, the whole washer and him in frame
-    continuity: only ONE washing machine in the scene at all times; the washer stays in exactly the same place, size and mint color; he climbs in through the porthole and is inside the drum at the end; the door only swings closed at the end, it never disappears; he stays dry and his fur stays warm caramel; the shelf, window and towels on the shelf stay perfectly still; eyes stay tiny black beads; no teeth ever show
-    sfx: soft padded scrambling, the hollow thump of the drum, a fluffy towel rustle, a soft door click, morning birdsong through the window
+    continuity: only ONE washing machine in the scene at all times; the washer stays in exactly the same place, size and mint color; he climbs in through the porthole and is inside the drum at the end; the round glass door stays wide open to the right the whole time and never moves; only ONE bear in the scene at all times; he stays dry and his fur stays warm caramel; the shelf, window and towels on the shelf stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: soft padded scrambling, the hollow thump of the drum, a fluffy towel rustle, morning birdsong through the window
 
   - id: s2_wash_cycle
     duration: 5
