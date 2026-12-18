@@ -32,6 +32,9 @@ cast:
     big round bright-orange eyes with black slit pupils, and little orange toe pads; its mouth stays
     closed; it is TINY next to him, about the size of his paw, much smaller than his head
 
+cast_refs:                           # user pick 2026-12-18: frog + vintage raincoat reference A
+  - episodes/assets/rainy_day/frog_ref_A.png
+
 setting: >-
   a cozy storybook village lane on a soft rainy afternoon: shiny wet cobblestones in warm sandy and
   rose tones, little pastel cottages in mint, butter-yellow and powder-pink with round windows glowing
