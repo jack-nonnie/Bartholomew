@@ -36,6 +36,7 @@ setting: >-
 
 shots:
   - id: s1_climb_in
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Into the drum
@@ -78,21 +79,35 @@ shots:
       seen straight on through the round glass door: {name} sits inside the drum, his whole front visible
       from his ears to his tummy, facing the camera; clear warm soapy water fills the drum up to the middle
       of his tummy, with fluffy white suds floating on top and a few small soap bubbles; his fur is damp; the
-      towels have floated out of sight behind him; up near the top of the drum, above his head, {sock}
-      floats in the water and suds, NOT on his head yet; he has both paws raised happily and an excited,
-      delighted closed-mouth smile, like he is in a bubble bath
+      towels have floated out of sight behind him; {sock} lies floating FLAT ON THE SURFACE of the soapy
+      water, half sunk in the suds, on the RIGHT side of the drum (the right side of the image), beside his
+      LEFT arm, touching the water, NOT in the air and NOT on his head yet; nothing floats in the air above
+      the water except a few small bubbles; his head is bare; he has both paws raised happily and an
+      excited, delighted closed-mouth smile, like he is in a bubble bath
     motion: >-
       The drum rocks gently side to side and the soapy water sloshes around him in slow waves, the suds
       swirling past the glass. {name} sways with the water and pats the suds with both paws, sending a few
-      bubbles floating up. Around the second second, {sock} drifts slowly down through the water from the
-      top of the drum and lands draped over the top of his head like a floppy striped hat, its toe dangling
-      down beside his ear. He blinks, looks up at it with his eyes rolled upward, then grins proudly at the
-      camera and gives the glass a little two-paw wave, the sock still flopped on his head.
+      bubbles floating up. Around the second second the drum gives one big rock and a wave of sudsy water
+      surges up on the RIGHT side of the image, right where the sock is floating, and splashes up high in a
+      foamy arc over his head; the splash scoops up the soggy sock from the water surface and flings it up
+      with the water, and it lands with a wet splat draped over the top of his head like a floppy striped
+      hat, its toe dangling down beside his ear, water dripping off it. The sock moves ONLY because the
+      splash carries it; it never floats in the air by itself. The water settles back down to his tummy. He
+      blinks, looks up at the sock with his eyes rolled upward, then grins proudly at the camera and gives
+      the glass a little two-paw wave, the sock still flopped on his head.
+    end_keyframe: >-
+      the same porthole view a moment later: {name} sits in exactly the same spot and the same size in the
+      soapy water, which is calm again at the middle of his tummy; {sock} is now draped over the top of his
+      head like a floppy striped hat, soggy and dripping, its toe dangling down beside his LEFT ear (on the
+      RIGHT side of the image); the sock is NO LONGER on the water surface, the ONLY sock is the one on his
+      head; a few water droplets on his face fur; he grins proudly at the camera with a closed-mouth smile,
+      both paws raised in a little wave; the machine front, porthole and glass stay exactly the same
     camera: static close-up straight on through the porthole, locked off, the whole round glass in frame
-    continuity: only ONE sock in the entire scene at all times, no other sock or clothing appears; the water stays inside the drum behind the glass, below his chin; the porthole door stays closed; the sock ends up on his head and stays there; his fur stays warm caramel even when wet; the washing machine stays the same mint color; eyes stay tiny black beads; no teeth ever show
-    sfx: water sloshing in a drum, a soft washing-machine hum and gurgle, bubbles popping, a muffled squishy plop as the sock lands
+    continuity: only ONE sock in the entire scene at all times, no other sock or clothing appears; the sock starts floating on the water surface and only moves when the splash carries it; the water stays inside the drum behind the glass, the splash stays inside the drum; the porthole door stays closed; the sock ends up on his head and stays there; his fur stays warm caramel even when wet; the washing machine stays the same mint color; eyes stay tiny black beads; no teeth ever show
+    sfx: water sloshing in a drum, a soft washing-machine hum and gurgle, bubbles popping, one big sloshy splash, a wet squishy splat as the sock lands on his head
 
   - id: s3_spin_cycle
+    lock_clip: true
     keyframe_pick: 1
     duration: 6
     beat: Spin cycle
@@ -136,23 +151,29 @@ shots:
       the same moment a few seconds later: {name} now sits inside {basket} on the towels in the same spot in
       front of the dryer, facing the camera, still exactly the same size, and ALL his curly caramel fur is
       puffed out by static into a huge round fluffy poof about twice as big as before, wisps sticking out in
-      every direction, still exactly the same warm caramel color; {sock} is no longer on his head, it is
-      stuck sideways to his LEFT ear (the ear on the RIGHT side of the image) by static, sticking straight out;
+      every direction, still exactly the same warm caramel color; {sock} is no longer on top of his head: it
+      clings by static FLAT against the side of his head, its cuff stuck to his LEFT ear (the ear on the RIGHT
+      side of the image) and the rest of the sock sticking straight out sideways from that ear, touching his
+      fur, clearly in FRONT of the dryer and NOT inside the dryer opening; the dryer's open drum behind him is
+      dark and empty; no sparks, no glow, no light effects;
       he grins at the camera, delighted and a little surprised, closed-mouth smile; the dryer stays in exactly
       the same place with its door open and the same peach color
     motion: >-
       {name} scoots forward and, in the first second, hops out of the dryer and plops down into {basket} on
-      the soft towels with a little bounce. As he lands, the static crackles: tiny sparkly blue static
-      sparks flicker over his fur, and within the next two seconds all his fur puffs out bigger and bigger
-      into a huge round fluffy poof. The sock pops off the top of his head, flies a short way and sticks
-      straight out sideways on his LEFT ear, the one on the RIGHT side of the image, clinging there by
-      static. He pats his giant fluff with both paws in amazement, then looks at the camera with a
+      the soft towels with a little bounce. As he lands, his fur begins to fizz with static: over the next
+      two seconds every curl slowly lifts and puffs out bigger and bigger into a huge round fluffy poof, like
+      dandelion fluff, with NO sparks, NO flashes, NO glow and NO light effects at all, the lighting in the
+      room never changes. At the same time the sock slides down off the top of his head and stays touching
+      him the whole way: its cuff sticks to his LEFT ear, the one on the RIGHT side of the image, and the
+      sock stands straight out sideways from that ear, clinging by static; it never leaves his head and never
+      goes into the dryer. He pats his giant fluff with both paws in amazement, then looks at the camera with a
       delighted, surprised closed-mouth grin.
     camera: static medium shot, eye level, locked off, the dryer door and the whole basket in frame
-    continuity: only ONE sock in the entire scene at all times, it ends up stuck to his ear on the RIGHT side of the image; only ONE basket and ONE dryer, both stay in the same place and the same colors; his fur stays exactly warm caramel when it puffs up, the sparks are only faint tiny flickers and never color him; the soles of his feet are covered in the same curly caramel fur with no pads; the shelf and walls stay perfectly still; eyes stay tiny black beads; no teeth ever show
-    sfx: a soft dryer tumble winding down, a door creak, a fluffy plop into the basket, a soft crackle of static, a springy "poof"
+    continuity: only ONE sock in the entire scene at all times, it always touches his head and ends up stuck to his ear on the RIGHT side of the image; only ONE basket and ONE dryer, both stay in the same place and the same colors; the dryer door stays open and the inside of the dryer drum stays dark and empty, never glowing, never starry; NO sparks, flashes, glows or light effects ever appear and the room lighting never changes; his fur stays exactly warm caramel when it puffs up; the soles of his feet are covered in the same curly caramel fur with no pads; the shelf and walls stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a soft dryer tumble winding down, a door creak, a fluffy plop into the basket, a soft fizzy crackle, a springy "poof"
 
   - id: s5_clothesline
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Hung to dry
