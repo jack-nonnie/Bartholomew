@@ -58,6 +58,10 @@ def end_keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None) -> st
             "crop, shift or reframe. Every part of a prop or animal (a hole, handle, button, lid, a whale's "
             "blowhole) stays on exactly the same spot, and anything coming out of it (water, smoke, sparkles) "
             "comes out of that same spot (Scuba Day: the spout moved to a new spot under the bear). "
+            "Every prop, seat and background object also keeps EXACTLY the same COLOR as in the FIRST image "
+            "(Baseball Game: a mint seat turned yellow). Anything that moves during the shot (a ball that is "
+            "caught, a prop that is picked up) appears ONLY in its new place, never also in its old place "
+            "(Baseball Game: the caught ball stayed in the sky as well). "
             "Change only this: "
             f"{_fill(shot['end_keyframe'], char, ep)}. The SECOND image only shows how the bear's fur is rendered.")
 

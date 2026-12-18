@@ -4,6 +4,33 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 20: Baseball Game (2026-12-18)
+**Video:** `videos/bartholomew_baseball_game.mp4` (24.6s, 1080×1080, HappyWan Prime native sound effects + ballpark accordion/pizzicato/clarinet music)
+**Approved keyframes:** `episodes/assets/baseball_game/`
+**Outfit:** a navy New York Yankees cap (the user asked for it) + a white jersey with navy pinstripes and no lettering (`{outfit}` in cast:); held in every clip. Cast: `{seat}`, `{popcorn}`, `{ball}`, `{glove}`.
+
+**Script history:** v1 (popcorn catch, cotton candy beard, big-hit popcorn burst, foul ball, fireworks + wink). The user: remove the wink, and "anything better than big hit cheer?" I offered foam finger twirl (recommended), mascot high-five and slippery giant hot dog; the user picked the foam finger and asked for a Yankees hat. v2 approved.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Popcorn kernel toss and catch | 5s | B | First take. |
+| 2 | Cotton candy beard | 5s | A | First take. |
+| 3 | Foam finger twirl | 5s | B (+ end B) | Full spin read well, plain jersey back. Variant A's end frame swapped the finger to his other paw. **The end frame recolored the seat mint → yellow, so it changes color mid-clip.** The user kept it. |
+| 4 | Foul ball catch | 6s | A (+ end A) | Both first end frames kept the ball in the sky as well as in the glove; re-rolled with "REMOVE the baseball from the sky". Clip first take. |
+| 5 | Fireworks finale, hugs ball (no wink) | 5s | A | First keyframes had him seated with the glove on the wrong paw; re-rolled with "STANDING UP, NOT sitting" and paw sides named. Clip first take. |
+
+**Spend:** $2.52 (keyframes $1.62 over 18 images incl. $0.36 of re-rolls, clips $0.65, music $0.25).
+
+**User verdict:** "Looks good."
+
+**Do differently next time**
+- Check prop **colors** in the end-frame ghost overlay, not just their outlines (the seat). *(built into the end-frame prompt)*
+- When a prop moves (a caught ball), the end frame must say it is gone from its old place. *(built into the end-frame prompt)*
+- A seat in the frame pulls him into sitting: write "STANDING UP on his feet, NOT sitting" when he should stand.
+
+---
+
 ## Ep 19: Science Day (2026-12-18)
 **Video:** `videos/bartholomew_science_day.mp4` (25.6s, 1080×1080, HappyWan Prime native sound effects + pizzicato/bassoon/marimba lab music)
 **Approved keyframes:** `episodes/assets/science_day/`
