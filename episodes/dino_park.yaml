@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default
 personality: playful
 
 approved: true                       # GATE 1: script v2 approved 2026-12-21
-keyframes_approved: false            # GATE 2
+keyframes_approved: true             # GATE 2: all B approved 2026-12-21
 
 # STORY (user: "Bartholomew goes to Jurassic Park"): an ORIGINAL storybook dinosaur park, no movie names,
 # logos, gates with letters or movie characters (franchise material is blocked by the image model, Space Hero).
@@ -56,6 +56,7 @@ setting: >-
 
 shots:
   - id: s1_cup_ripple
+    keyframe_pick: 2
     duration: 6
     beat: Ripple cup
     keyframe: >-
@@ -81,6 +82,7 @@ shots:
     sfx: tropical birdsong, insects humming, two deep soft distant booms, water trembling in a glass, a big slow airy sniff, leaves rustling
 
   - id: s2_egg_hatch
+    keyframe_pick: 2
     duration: 6
     beat: Egg hatch
     setting: >-
@@ -117,6 +119,7 @@ shots:
     sfx: tiny tapping from inside an eggshell, a soft eggshell crunch, a tiny squeaky baby sneeze, a soft chirpy baby squeak, ferns rustling, birdsong
 
   - id: s3_neck_slide
+    keyframe_pick: 2
     duration: 6
     beat: Neck slide
     setting: >-
@@ -154,6 +157,7 @@ shots:
     sfx: a light breeze, a smooth sliding whoosh, a soft bouncy thump on grass, birdsong, a deep gentle dinosaur rumble
 
   - id: s4_peekaboo
+    keyframe_pick: 2
     duration: 6
     beat: Peekaboo
     setting: >-
@@ -185,6 +189,7 @@ shots:
     sfx: soft sneaky padded footsteps on moss, ferns rustling, insects humming, a big slow deep breath huff, a nervous little gulp, a deep low curious rumble
 
   - id: s5_trex_scratches
+    keyframe_pick: 2
     duration: 7
     beat: Belly rub
     setting: >-
