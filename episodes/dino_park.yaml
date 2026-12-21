@@ -1,0 +1,211 @@
+title: Dino Park
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED (google/nano-banana-2.1/edit, ~$0.09/image)
+video_model: happywan_prime          # LOCKED since 2026-12-14
+aspect: "1:1"                        # series default
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# STORY (user: "Bartholomew goes to Jurassic Park"): an ORIGINAL storybook dinosaur park, no movie names,
+# logos, gates with letters or movie characters (franchise material is blocked by the image model, Space Hero).
+# 1) the water in his cup ripples with deep booms; he looks up and a gentle brachiosaurus lowers its head to him ->
+# 2) a speckled egg cracks and a baby triceratops pops out wearing the top of its shell like a little hat ->
+# 3) the brachiosaurus lets him slide down its long neck like a playground slide ->
+# 4) he finds a giant three-toed footprint, lies down inside it and fits in one toe, then hears a boom ->
+# 5) finale: a T. rex copies his paw clap a moment late, but its tiny arms can't reach each other.
+# Real dinosaurs are rendered like a nature documentary (Bear Buddies lesson), always gentle, mouths closed, no teeth.
+# The brachiosaurus is in s1 and s3, so it gets a cast reference image (with him in the outfit, Rainy Day lesson).
+
+cast:
+  outfit: >-
+    his dinosaur-explorer outfit, the same in every shot: a small round sandy-khaki pith helmet with a
+    thin dark-brown band, sitting snugly between his round ears, and a little olive-green explorer shirt
+    with short rolled-up sleeves, two button-flap chest pockets and small round brown buttons, worn open
+    at the collar over his round caramel tummy; NO letters, words or logos anywhere on them; nothing else
+    on him
+  brachiosaurus: >-
+    one real gentle adult brachiosaurus rendered like a real dinosaur in a nature documentary and NOT a
+    toy or a cartoon: an enormously long graceful neck, a small rounded head with a soft bump on top,
+    calm dark gentle eyes with heavy lids, a wide soft closed mouth, pebbly sage-green skin fading to a
+    pale cream belly and throat, with faint darker moss-green dapples along its back and neck; its mouth
+    stays closed with no teeth showing; it is enormous next to him: its head alone is bigger than his
+    whole body, and its front leg is like a tree trunk many times taller than him
+
+setting: >-
+  a lush storybook prehistoric dinosaur park on a bright tropical morning: giant feathery ferns in jade
+  and lime green, towering palm-like cycads and mossy tree trunks hung with soft vines, pastel-pink and
+  apricot jungle flowers, a soft golden haze of sunlight slanting through the canopy, and misty
+  lavender-blue volcanic hills far in the distance under a powder-blue sky with puffy cream clouds;
+  NO fences, gates, signs, letters, logos or vehicles; no people; no other dinosaurs or animals than the
+  ones named in the shot; no soap bubbles floating in the air
+
+shots:
+  - id: s1_cup_ripple
+    duration: 6
+    beat: Ripple cup
+    keyframe: >-
+      {name} wearing {outfit}, sitting on a big round mossy log in a sunny fern clearing in the LOWER-LEFT
+      of the frame, facing the camera, his whole front visible from his helmet down to his feet; beside
+      him on a flat tree stump sits ONE small clear glass cup of water, perfectly still; he is leaning
+      over it, looking down at the cup with curious wide eyes and a small closed-mouth smile; in the
+      UPPER-RIGHT of the frame, high above the treetops, the head and upper neck of {brachiosaurus} are
+      already visible peeking out of the canopy far behind him, looking down toward him calmly; he has
+      NOT noticed it yet; lots of open sky above him
+    motion: >-
+      In the first second a deep soft BOOM sounds and the water in the glass cup trembles in perfect
+      little circles, rings spreading out from the middle; {name} blinks at it and tilts his head. A
+      second BOOM, and the rings ripple again; his ears twitch and his bead eyes go wide. Around the
+      third second he slowly, slowly turns his head and looks up over his shoulder toward the upper
+      right, his mouth making a small round "o". The brachiosaurus gently lowers its long neck down out
+      of the canopy in one smooth graceful curve until its huge calm head hovers just above and beside
+      him, a few paw-lengths away, and gives one slow, curious sniff that ruffles the fur on top of his
+      head. He freezes, then breaks into a delighted closed-mouth grin and gives it a tiny wiggly wave
+      with one paw.
+    camera: static medium-wide shot, eye level with him, locked off, him, the cup and the brachiosaurus's head and neck in frame
+    continuity: only ONE brachiosaurus in the entire scene at all times, no other dinosaur or animal ever appears; only ONE glass cup, it stays on the stump in the same place and never spills; the brachiosaurus only moves its neck and head, its mouth stays closed, no teeth; the pith helmet stays on his head and the olive-green shirt stays on, same colors; he stays sitting on the log at the same size; the ferns, trees and distant hills stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: tropical birdsong, insects humming, two deep soft distant booms, water trembling in a glass, a big slow airy sniff, leaves rustling
+
+  - id: s2_egg_hatch
+    duration: 6
+    beat: Egg hatch
+    setting: >-
+      a cozy dinosaur nest in a storybook prehistoric park: a wide round nest of soft dry golden grass and
+      twigs on a bed of moss, ringed by giant jade-green ferns and pastel-pink jungle flowers, with warm
+      golden sunbeams slanting down through the canopy; NO signs, letters or logos; no other eggs, no
+      other dinosaurs or animals; no soap bubbles
+    keyframe: >-
+      {name} wearing {outfit}, kneeling on the soft moss on the LEFT half of the frame, facing
+      three-quarters toward the right, his whole front visible; in the CENTER-RIGHT of the frame, in the
+      golden grass nest, sits ONE big oval dinosaur egg, about as tall as his tummy, smooth cream-colored
+      with soft speckles of peach and sky blue; the egg is whole with just ONE small zigzag crack across
+      its top; he leans toward it with both paws on his knees, wide excited eyes and a small closed-mouth
+      smile; nothing has hatched yet
+    end_keyframe: >-
+      the same moment a few seconds later: {name} kneels in exactly the same spot and the same size, both
+      paws now pressed together under his chin in delight, a big closed-mouth smile; the egg in the nest in
+      exactly the same place has split open: its bottom half still stands in the nest, and out of it pokes
+      one adorable baby triceratops, rendered like a real baby dinosaur in a nature documentary and NOT a
+      toy: a chubby soft peach-orange head with a small rounded frill, three tiny blunt rounded horn nubs,
+      big shiny dark eyes and a closed smiling beak, with the speckled TOP piece of the eggshell sitting
+      on its head like a tiny tilted hat; the baby is small, its head is about the size of his head; it
+      looks up at him; only ONE baby, nothing else in the nest
+    motion: >-
+      In the first second the egg wobbles side to side in the nest and the zigzag crack on top creeps a
+      little wider with tiny tapping taps from inside; {name} leans closer, his ears perking up. Around the
+      second second the egg rocks harder, and with one soft crunch the top of the shell pops up and a
+      baby triceratops pushes its little head out, the speckled top piece of the shell landing on its head
+      like a tilted hat. The baby blinks its big shiny eyes, shakes its head once, and gives a tiny squeaky
+      sneeze; the shell hat stays on. {name} gasps with a small round mouth, then presses both paws under
+      his chin and melts into a huge delighted closed-mouth smile as the baby looks up at him.
+    camera: static medium shot, eye level with him, locked off, him and the whole nest in frame
+    continuity: only ONE egg and only ONE baby triceratops in the entire scene at all times, no other dinosaur or animal ever appears; the egg stays in the nest in the same place, it only cracks open, it never rolls away; the baby stays inside the bottom half of the shell; the pith helmet stays on his head and the olive-green shirt stays on, same colors; he stays kneeling in the same spot at the same size; the ferns and sunbeams stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
+    sfx: tiny tapping from inside an eggshell, a soft eggshell crunch, a tiny squeaky baby sneeze, a soft chirpy baby squeak, ferns rustling, birdsong
+
+  - id: s3_neck_slide
+    duration: 6
+    beat: Neck slide
+    setting: >-
+      a sunny open meadow in a storybook prehistoric park seen from the side: soft lime-green grass with
+      clumps of pastel-pink flowers, a few giant feathery ferns at the edges, and misty lavender-blue
+      volcanic hills far behind under a big powder-blue sky with puffy cream clouds; warm golden light; NO
+      signs, letters or logos; no other dinosaurs or animals; no soap bubbles
+    keyframe: >-
+      side view like a side-scrolling game: {brachiosaurus} stands across the frame in profile facing
+      LEFT, its huge body and tree-trunk legs on the RIGHT side of the frame, its long neck stretched out
+      and sloping straight DOWN toward the LEFT like a long smooth playground slide, with its head resting
+      gently on the grass in the LOWER-LEFT of the frame, eyes half-closed and calm, mouth closed; {name}
+      wearing {outfit} sits on top of its back right at the base of the neck, near the top RIGHT of the
+      frame, his whole body visible down to his feet, legs stretched out in front of him along the neck,
+      both paws gripping the neck, a thrilled, excited closed-mouth grin; he has NOT started sliding yet;
+      soft grass under its head
+    end_keyframe: >-
+      the same moment a few seconds later: the brachiosaurus stands in exactly the same place, the same size
+      and the same pose, its neck still sloping down to its head resting on the grass in the lower-left;
+      {name} has slid all the way down the neck and now sits on the soft grass just in front of its head
+      in the LOWER-LEFT of the frame, facing the camera, exactly the same size as before, both arms up in
+      the air in triumph, a huge delighted closed-mouth smile, the pith helmet a little tilted but still on
+      his head; nobody is left on top of its back
+    motion: >-
+      {name} lets go with his paws, lifts both arms high in the air and pushes off. Within the first
+      second he starts sliding down the long smooth neck toward the lower left, slowly at first, then
+      faster, his ears flapping back in the wind, his round tummy wobbling, his feet pointing forward. He
+      whooshes down the whole length of the neck in about three seconds, over the curve near its head, and
+      pops off the end onto the soft grass in front of the brachiosaurus's head, landing on his bottom
+      with a soft bounce. He throws both arms up in triumph and grins at the camera, and the brachiosaurus
+      opens its eyes and gives him one slow, gentle blink. The brachiosaurus never moves its body, legs or
+      neck the whole time.
+    camera: static wide side view, eye level, locked off, the whole neck from his starting spot to its head in frame the whole time
+    continuity: only ONE brachiosaurus in the entire scene at all times, no other dinosaur or animal ever appears; the brachiosaurus stays perfectly still in the same place and the same size, its neck stays in the same sloping position and its head stays on the grass, only its eyes blink; its mouth stays closed, no teeth; he stays exactly the same size the whole slide; only ONE bear in the scene; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the soles of his feet are covered in the same curly caramel fur with no pads; the hills and clouds stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: a light breeze, a smooth sliding whoosh, a soft bouncy thump on grass, birdsong, a deep gentle dinosaur rumble
+
+  - id: s4_giant_footprint
+    duration: 5
+    beat: Footprint
+    setting: >-
+      a wide muddy clearing in a storybook prehistoric park: smooth soft cocoa-brown dry mud ground, giant
+      jade-green ferns and mossy cycad trunks around the edges, pastel-pink jungle flowers, warm dappled
+      golden sunlight; NO signs, letters or logos; no dinosaurs or animals in the scene; no soap bubbles
+    keyframe: >-
+      seen from slightly above: one HUGE three-toed dinosaur footprint pressed deep into the smooth dry
+      cocoa-brown mud fills most of the frame, many times bigger than him, with three long rounded toe
+      prints spreading out toward the top of the frame; {name} wearing {outfit} lies flat on his back
+      INSIDE the middle toe print, arms and legs spread wide like a star, facing up toward the camera, his
+      whole front visible; he fits entirely inside that one toe with room to spare; he looks up at the
+      camera with a giddy, amazed closed-mouth grin; the mud is dry, his fur is clean
+    motion: >-
+      {name} wiggles his arms and legs out and in like a snow angel inside the toe print, delighted at how
+      tiny he is, grinning up at the camera. Around the second second a deep BOOM sounds and the whole
+      ground gives one small shake; his arms and legs freeze mid-wiggle. A second BOOM, closer, and a
+      little dust puffs up from the edge of the footprint. His bead eyes go very wide, his ears stand
+      straight up, and his mouth makes a small round "o" as he slowly lifts his head and looks toward the
+      top of the frame, holding his breath.
+    camera: static high-angle shot looking down at him, locked off, the whole footprint in frame
+    continuity: only ONE footprint; no dinosaur or animal ever appears in the frame; he stays inside the middle toe print, lying on his back the whole time, at the same size; his fur stays clean warm caramel, no mud on him; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the ferns and ground stay perfectly still apart from one small puff of dust; eyes stay tiny black beads; no teeth ever show
+    sfx: soft rustling in dry mud, birdsong that suddenly stops, two deep heavy booms with the ground shaking, a small puff of dust
+
+  - id: s5_trex_clap
+    duration: 8
+    beat: T. rex clap
+    setting: >-
+      a sunny clearing in a storybook prehistoric park: soft lime-green grass and clover, giant feathery
+      ferns and tall cycad trees around the edges, pastel-pink and apricot jungle flowers, warm golden
+      late-morning sunbeams, misty lavender-blue hills far behind under a powder-blue sky; NO signs,
+      letters or logos; no other dinosaurs or animals; no soap bubbles
+    keyframe: >-
+      {name} wearing {outfit}, standing on the grass in the LOWER-LEFT of the frame, facing the camera
+      and turned slightly toward the right, his whole body visible down to his feet, his paws held apart
+      in front of his tummy, about to clap; on the RIGHT half of the frame stands one real friendly
+      Tyrannosaurus rex rendered like a real dinosaur in a nature documentary and NOT a toy or a cartoon:
+      warm mossy-green and olive pebbly skin with a pale sandy-cream belly and throat, faint darker
+      stripes on its back, a big rounded head with kind amber eyes, its mouth firmly CLOSED with lips
+      covering every tooth so NO teeth show at all, powerful legs, and two very tiny short arms held up in
+      front of its chest; it is huge: its knee is higher than his head, and it bends its neck down so its
+      big head is low, just above and to the right of him, watching him curiously; there is plenty of
+      sky above its head
+    end_keyframe: >-
+      the same moment a few seconds later: {name} stands in exactly the same spot and the same size, both
+      paws pressed over his mouth, his eyes squeezed into happy crescents, shoulders hunched as he laughs
+      silently behind his paws; the T. rex stands in exactly the same place and the same size, head still
+      low, its mouth closed with no teeth, its two tiny arms stretched toward each other in front of its
+      chest but still a clear gap apart, NOT touching, its eyes looking down at its own little arms with a
+      puzzled, determined frown
+    motion: >-
+      A copycat game where the T. rex always copies him a moment LATE, after a clear pause, never at the
+      same time. In the first second {name} claps his paws together twice, pat-pat, while the T. rex just
+      watches, completely still. Then a pause; only around the second second, after he has stopped, the
+      T. rex tries to clap too: it brings its two tiny arms toward each other in front of its chest, but
+      they are much too short and swish past each other without ever touching. {name} tilts his head. He
+      claps again, slower, pat... pat, showing it how, while the T. rex watches. After another clear pause,
+      around the fifth second, the T. rex stretches its tiny arms toward each other as hard as it can,
+      leaning its whole body forward, its little claws wiggling, a puzzled determined frown, and they
+      still stop a gap apart, never touching. {name} presses both paws over his mouth and laughs silently
+      behind them, his shoulders shaking, eyes squeezed into happy crescents, holding that until the end.
+    camera: static medium-wide shot, eye level with him, locked off, him and the whole T. rex from head to feet in frame the whole time
+    continuity: only ONE T. rex in the entire scene at all times, no other dinosaur or animal ever appears; the T. rex's mouth stays firmly closed the whole time with NO teeth showing ever, it never roars; its tiny arms NEVER touch each other; the T. rex stays in the same place and the same size, it never steps toward him; he stays standing on the grass in the same spot and the same size; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the trees and hills stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
+    sfx: two soft paw claps, a light breeze, birdsong, a low curious dinosaur rumble, tiny claws swishing through the air, a deep puzzled dinosaur huff
+
+music:
+  duration: 29
+  mood: playful storybook dinosaur adventure music with big warm adventurous horns played gently, bouncy marimba, soft jungle hand drums, plucky pizzicato strings and a cheeky low bassoon for the dinosaurs, a hushed suspenseful moment near the end, then warm and giggly
