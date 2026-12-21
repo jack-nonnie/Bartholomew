@@ -25,8 +25,8 @@ cast:
   outfit: >-
     his dinosaur-explorer outfit, the same in every shot: a small round sandy-khaki pith helmet with a
     thin dark-brown band, sitting snugly between his round ears, and a little olive-green explorer shirt
-    with short rolled-up sleeves, two button-flap chest pockets and small round brown buttons, worn open
-    at the collar over his round caramel tummy; NO letters, words or logos anywhere on them; nothing else
+    with short rolled-up sleeves, two button-flap chest pockets and small round brown buttons, buttoned
+    up neatly over his round tummy with a small pointed collar; NO letters, words or logos anywhere on them; nothing else
     on him
   brachiosaurus: >-
     one real gentle adult brachiosaurus rendered like a real dinosaur in a nature documentary and NOT a
@@ -42,6 +42,9 @@ cast:
     pupils and heavy eyelids, its mouth firmly CLOSED with lips covering every tooth so NO teeth ever
     show, powerful legs, a long thick tail and two very tiny short arms; it is huge: its knee is higher
     than his head, and its eye alone is about as big as his head
+
+cast_refs:
+  - episodes/assets/dino_park/dino_ref_B.png   # user pick 2026-12-21
 
 setting: >-
   a lush storybook prehistoric dinosaur park on a bright tropical morning: giant feathery ferns in jade
