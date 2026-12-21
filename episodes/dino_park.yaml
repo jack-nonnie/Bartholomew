@@ -56,6 +56,7 @@ setting: >-
 
 shots:
   - id: s1_cup_ripple
+    lock_clip: true
     keyframe_pick: 2
     duration: 6
     beat: Ripple cup
@@ -82,6 +83,7 @@ shots:
     sfx: tropical birdsong, insects humming, two deep soft distant booms, water trembling in a glass, a big slow airy sniff, leaves rustling
 
   - id: s2_egg_hatch
+    lock_clip: true
     keyframe_pick: 2
     duration: 6
     beat: Egg hatch
@@ -119,6 +121,7 @@ shots:
     sfx: tiny tapping from inside an eggshell, a soft eggshell crunch, a tiny squeaky baby sneeze, a soft chirpy baby squeak, ferns rustling, birdsong
 
   - id: s3_neck_slide
+    lock_clip: true
     keyframe_pick: 2
     duration: 6
     beat: Neck slide
@@ -157,6 +160,7 @@ shots:
     sfx: a light breeze, a smooth sliding whoosh, a soft bouncy thump on grass, birdsong, a deep gentle dinosaur rumble
 
   - id: s4_peekaboo
+    lock_clip: true
     keyframe_pick: 2
     duration: 6
     beat: Peekaboo
@@ -218,16 +222,18 @@ shots:
       crescents; only ONE T. rex
     motion: >-
       {name} scratches under the T. rex's chin with both paws, quick and fluffy. Within the first second
-      the T. rex's big amber eyes slowly half-close in bliss and its head tilts into the scratches. Around
-      the second second one of its huge back legs starts thumping on the grass, thump-thump-thump, exactly
-      like a happy puppy, and its long tail begins to wag from side to side. Around the third second it
-      melts: it slowly leans over and flops onto its side on the soft grass with a big soft THUD, rolling
-      its pale cream belly toward the camera, its head staying low on the grass right beside him and its
-      tail still pointing right, one back leg kicking in the air and its two tiny arms curled happily on its
-      chest. {name} beams, steps in and gives its big round belly a two-pawed rub; the T. rex's back leg
-      kicks faster with joy. He looks at the camera with a huge delighted closed-mouth grin.
+      the T. rex's big amber eyes slowly close in bliss and its head tilts into the scratches, its chin
+      always staying low right beside him where he can reach it. Around the second second one of its huge
+      back legs starts thumping on the grass, thump-thump-thump, exactly like a happy puppy, and its tail
+      wags. Around the third second it melts in ONE slow smooth move: it sinks straight down and back onto
+      its bottom and tail in place, like a happy dog plopping down, so its big pale cream belly turns
+      toward the camera, one back leg lifting up and kicking in the air and its two tiny arms curling on
+      its chest; its head stays up the whole time, low and right next to him with its eyes closed, it
+      never lies down flat and its head never goes out of sight. {name} beams, steps in and gives its big
+      round belly a two-pawed rub; its back leg kicks faster with joy. He looks at the camera with a huge
+      delighted closed-mouth grin.
     camera: static wide shot, eye level, locked off, him and the whole T. rex from head to tail in frame the whole time
-    continuity: only ONE T. rex in the entire scene at all times, no other dinosaur or animal ever appears; the T. rex's mouth stays firmly closed the whole time with NO teeth showing ever, it never roars; it flops over in place and stays the same size, it never lands on him; he stays on his feet on the grass in the same spot and the same size; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the trees and hills stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
+    continuity: only ONE T. rex in the entire scene at all times, no other dinosaur or animal ever appears; the T. rex's mouth stays firmly closed the whole time with NO teeth showing ever, it never roars; it sinks back onto its bottom in place in one smooth move and stays the same size, it never lies down flat, its head stays visible beside him the whole time and never disappears, its tail stays on the right; it never lands on him; he stays on his feet on the grass in the same spot and the same size; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the trees and hills stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
     sfx: soft fluffy scratching, a deep happy dinosaur rumble like a giant purr, a heavy leg thumping on grass, a big soft thud on the grass, birdsong
 
 music:
