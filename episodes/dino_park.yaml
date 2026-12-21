@@ -13,10 +13,13 @@ keyframes_approved: false            # GATE 2
 # 1) the water in his cup ripples with deep booms; he looks up and a gentle brachiosaurus lowers its head to him ->
 # 2) a speckled egg cracks and a baby triceratops pops out wearing the top of its shell like a little hat ->
 # 3) the brachiosaurus lets him slide down its long neck like a playground slide ->
-# 4) he finds a giant three-toed footprint, lies down inside it and fits in one toe, then hears a boom ->
-# 5) finale: a T. rex copies his paw clap a moment late, but its tiny arms can't reach each other.
+# 4) peekaboo: he tiptoes past the ferns, sneaky and proud, while a giant T. rex eye watches through the leaves;
+#    its breath ruffles his fur, he turns, comes face to eye, gulps and gives it a tiny wave ->
+# 5) finale (script v2, user: "you can do better"): he scratches the T. rex under its chin; its leg thumps like a
+#    happy puppy, it flops over belly-up, and he gives it a belly rub.
 # Real dinosaurs are rendered like a nature documentary (Bear Buddies lesson), always gentle, mouths closed, no teeth.
-# The brachiosaurus is in s1 and s3, so it gets a cast reference image (with him in the outfit, Rainy Day lesson).
+# The brachiosaurus (s1, s3) and the T. rex (s4, s5) recur, so one cast reference image shows both with him in
+# the outfit (Bear Buddies + Rainy Day lessons).
 
 cast:
   outfit: >-
@@ -32,6 +35,13 @@ cast:
     pale cream belly and throat, with faint darker moss-green dapples along its back and neck; its mouth
     stays closed with no teeth showing; it is enormous next to him: its head alone is bigger than his
     whole body, and its front leg is like a tree trunk many times taller than him
+  t_rex: >-
+    one real friendly Tyrannosaurus rex rendered like a real dinosaur in a nature documentary and NOT a
+    toy or a cartoon: warm mossy-green and olive pebbly skin with a pale sandy-cream belly, throat and
+    chin, faint darker stripes along its back, a big rounded head with kind warm-amber eyes with dark slit
+    pupils and heavy eyelids, its mouth firmly CLOSED with lips covering every tooth so NO teeth ever
+    show, powerful legs, a long thick tail and two very tiny short arms; it is huge: its knee is higher
+    than his head, and its eye alone is about as big as his head
 
 setting: >-
   a lush storybook prehistoric dinosaur park on a bright tropical morning: giant feathery ferns in jade
@@ -140,72 +150,74 @@ shots:
     continuity: only ONE brachiosaurus in the entire scene at all times, no other dinosaur or animal ever appears; the brachiosaurus stays perfectly still in the same place and the same size, its neck stays in the same sloping position and its head stays on the grass, only its eyes blink; its mouth stays closed, no teeth; he stays exactly the same size the whole slide; only ONE bear in the scene; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the soles of his feet are covered in the same curly caramel fur with no pads; the hills and clouds stay perfectly still; eyes stay tiny black beads; no teeth ever show
     sfx: a light breeze, a smooth sliding whoosh, a soft bouncy thump on grass, birdsong, a deep gentle dinosaur rumble
 
-  - id: s4_giant_footprint
-    duration: 5
-    beat: Footprint
+  - id: s4_peekaboo
+    duration: 6
+    beat: Peekaboo
     setting: >-
-      a wide muddy clearing in a storybook prehistoric park: smooth soft cocoa-brown dry mud ground, giant
-      jade-green ferns and mossy cycad trunks around the edges, pastel-pink jungle flowers, warm dappled
-      golden sunlight; NO signs, letters or logos; no dinosaurs or animals in the scene; no soap bubbles
+      a dense jungle corner of a storybook prehistoric park: a wall of giant feathery jade-green fern
+      fronds, glossy elephant-ear leaves and dangling soft vines filling the background, pastel-pink and
+      apricot jungle flowers, mossy ground with a few round pebbles, warm dappled golden sunlight and soft
+      green shade; NO signs, letters or logos; no other dinosaurs or animals; no soap bubbles
     keyframe: >-
-      seen from slightly above: one HUGE three-toed dinosaur footprint pressed deep into the smooth dry
-      cocoa-brown mud fills most of the frame, many times bigger than him, with three long rounded toe
-      prints spreading out toward the top of the frame; {name} wearing {outfit} lies flat on his back
-      INSIDE the middle toe print, arms and legs spread wide like a star, facing up toward the camera, his
-      whole front visible; he fits entirely inside that one toe with room to spare; he looks up at the
-      camera with a giddy, amazed closed-mouth grin; the mud is dry, his fur is clean
+      {name} wearing {outfit}, in the CENTER-LEFT of the frame, tiptoeing toward the LEFT across the mossy
+      ground like a cartoon sneak: up on the tips of his toes, knees bent high, his whole body visible down
+      to his feet, his shoulders hunched, both paws held up at his chest with fingers curled like a sneaky
+      cat, looking back at the camera with a cheeky, mischievous closed-mouth grin, very pleased with how
+      sneaky he is; right BEHIND him on the RIGHT side of the frame, two big fern fronds are parted, and
+      through the gap peeks ONE huge round warm-amber eye with a dark slit pupil and heavy pebbly
+      moss-green eyelids, plus the rounded tip of a big moss-green snout with closed lips, belonging to
+      {t_rex}; only that eye and the snout tip are visible, the rest of it is hidden behind the ferns; the
+      eye alone is about as big as his head; he has NOT noticed it at all
     motion: >-
-      {name} wiggles his arms and legs out and in like a snow angel inside the toe print, delighted at how
-      tiny he is, grinning up at the camera. Around the second second a deep BOOM sounds and the whole
-      ground gives one small shake; his arms and legs freeze mid-wiggle. A second BOOM, closer, and a
-      little dust puffs up from the edge of the footprint. His bead eyes go very wide, his ears stand
-      straight up, and his mouth makes a small round "o" as he slowly lifts his head and looks toward the
-      top of the frame, holding his breath.
-    camera: static high-angle shot looking down at him, locked off, the whole footprint in frame
-    continuity: only ONE footprint; no dinosaur or animal ever appears in the frame; he stays inside the middle toe print, lying on his back the whole time, at the same size; his fur stays clean warm caramel, no mud on him; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the ferns and ground stay perfectly still apart from one small puff of dust; eyes stay tiny black beads; no teeth ever show
-    sfx: soft rustling in dry mud, birdsong that suddenly stops, two deep heavy booms with the ground shaking, a small puff of dust
+      {name} keeps tiptoeing in slow exaggerated sneaky steps toward the left, lifting each foot high and
+      placing it down gently, grinning at the camera. Behind him the huge amber eye in the fern gap follows
+      him, then gives one slow, heavy blink. Around the second second a big warm puff of breath from the
+      snout ruffles the curly fur on the back of his head and his ears flutter; he stops mid-tiptoe on one
+      foot, his grin fading. He slowly, slowly turns his head around over his shoulder until he is face to
+      face with the giant eye, a paw-length away. He freezes, his bead eyes go very wide, he gives one big
+      gulp, then lifts one paw and gives the eye a tiny, wobbly, sheepish little wave with a nervous
+      closed-mouth smile. The eye blinks back at him once, slowly.
+    camera: static medium-wide shot, eye level with him, locked off, him and the fern gap with the eye in frame the whole time
+    continuity: only ONE T. rex in the entire scene at all times, and only its one eye and snout tip are ever visible through the same fern gap, it never steps out; its mouth stays closed, no teeth ever show; no other dinosaur or animal ever appears; he stays at the same size; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the soles of his feet are covered in the same curly caramel fur with no pads; the ferns stay in place apart from a small ruffle from the breath; eyes stay tiny black beads for him; no teeth ever show
+    sfx: soft sneaky padded footsteps on moss, ferns rustling, insects humming, a big slow deep breath huff, a nervous little gulp, a deep low curious rumble
 
-  - id: s5_trex_clap
-    duration: 8
-    beat: T. rex clap
+  - id: s5_trex_scratches
+    duration: 7
+    beat: Belly rub
     setting: >-
       a sunny clearing in a storybook prehistoric park: soft lime-green grass and clover, giant feathery
       ferns and tall cycad trees around the edges, pastel-pink and apricot jungle flowers, warm golden
       late-morning sunbeams, misty lavender-blue hills far behind under a powder-blue sky; NO signs,
       letters or logos; no other dinosaurs or animals; no soap bubbles
     keyframe: >-
-      {name} wearing {outfit}, standing on the grass in the LOWER-LEFT of the frame, facing the camera
-      and turned slightly toward the right, his whole body visible down to his feet, his paws held apart
-      in front of his tummy, about to clap; on the RIGHT half of the frame stands one real friendly
-      Tyrannosaurus rex rendered like a real dinosaur in a nature documentary and NOT a toy or a cartoon:
-      warm mossy-green and olive pebbly skin with a pale sandy-cream belly and throat, faint darker
-      stripes on its back, a big rounded head with kind amber eyes, its mouth firmly CLOSED with lips
-      covering every tooth so NO teeth show at all, powerful legs, and two very tiny short arms held up in
-      front of its chest; it is huge: its knee is higher than his head, and it bends its neck down so its
-      big head is low, just above and to the right of him, watching him curiously; there is plenty of
-      sky above its head
+      side view: {t_rex} stands on the RIGHT half of the frame in profile facing LEFT, its huge legs
+      planted on the grass, bending its neck far down so its big head is LOW, resting its chin right
+      beside him at his shoulder height; {name} wearing {outfit} stands on the grass in the LEFT half of
+      the frame facing right, his whole body visible down to his feet, reaching up with BOTH paws and
+      scratching the pale sandy-cream skin under the T. rex's chin; the T. rex's mouth is firmly closed;
+      he has a cheerful, kind closed-mouth smile; there is plenty of open grass behind and to the right of
+      the T. rex and plenty of sky above
     end_keyframe: >-
-      the same moment a few seconds later: {name} stands in exactly the same spot and the same size, both
-      paws pressed over his mouth, his eyes squeezed into happy crescents, shoulders hunched as he laughs
-      silently behind his paws; the T. rex stands in exactly the same place and the same size, head still
-      low, its mouth closed with no teeth, its two tiny arms stretched toward each other in front of its
-      chest but still a clear gap apart, NOT touching, its eyes looking down at its own little arms with a
-      puzzled, determined frown
+      the same place a few seconds later: the T. rex has flopped over and now lies on its side on the grass
+      across the RIGHT half and bottom of the frame, exactly the same size, its pale sandy-cream belly
+      turned up toward the camera, one big back leg sticking up in the air, its two tiny arms curled
+      happily on its chest, its eyes closed in bliss, mouth closed with NO teeth; {name} stands on the grass
+      in the LEFT half of the frame in the same spot and the same size, leaning in and rubbing its big
+      cream belly with both paws, laughing with a huge closed-mouth smile and eyes squeezed into happy
+      crescents; only ONE T. rex
     motion: >-
-      A copycat game where the T. rex always copies him a moment LATE, after a clear pause, never at the
-      same time. In the first second {name} claps his paws together twice, pat-pat, while the T. rex just
-      watches, completely still. Then a pause; only around the second second, after he has stopped, the
-      T. rex tries to clap too: it brings its two tiny arms toward each other in front of its chest, but
-      they are much too short and swish past each other without ever touching. {name} tilts his head. He
-      claps again, slower, pat... pat, showing it how, while the T. rex watches. After another clear pause,
-      around the fifth second, the T. rex stretches its tiny arms toward each other as hard as it can,
-      leaning its whole body forward, its little claws wiggling, a puzzled determined frown, and they
-      still stop a gap apart, never touching. {name} presses both paws over his mouth and laughs silently
-      behind them, his shoulders shaking, eyes squeezed into happy crescents, holding that until the end.
-    camera: static medium-wide shot, eye level with him, locked off, him and the whole T. rex from head to feet in frame the whole time
-    continuity: only ONE T. rex in the entire scene at all times, no other dinosaur or animal ever appears; the T. rex's mouth stays firmly closed the whole time with NO teeth showing ever, it never roars; its tiny arms NEVER touch each other; the T. rex stays in the same place and the same size, it never steps toward him; he stays standing on the grass in the same spot and the same size; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the trees and hills stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
-    sfx: two soft paw claps, a light breeze, birdsong, a low curious dinosaur rumble, tiny claws swishing through the air, a deep puzzled dinosaur huff
+      {name} scratches under the T. rex's chin with both paws, quick and fluffy. Within the first second
+      the T. rex's big amber eyes slowly half-close in bliss and its head tilts into the scratches. Around
+      the second second one of its huge back legs starts thumping on the grass, thump-thump-thump, exactly
+      like a happy puppy, and its long tail begins to wag from side to side. Around the third second it
+      melts: it slowly leans over and flops onto its side on the soft grass with a big soft THUD, rolling
+      its pale cream belly up, one back leg kicking in the air and its two tiny arms curled happily on its
+      chest. {name} beams, steps in and gives its big round belly a two-pawed rub; the T. rex's back leg
+      kicks faster with joy. He looks at the camera with a huge delighted closed-mouth grin.
+    camera: static wide shot, eye level, locked off, him and the whole T. rex from head to tail in frame the whole time
+    continuity: only ONE T. rex in the entire scene at all times, no other dinosaur or animal ever appears; the T. rex's mouth stays firmly closed the whole time with NO teeth showing ever, it never roars; it flops over in place and stays the same size, it never lands on him; he stays on his feet on the grass in the same spot and the same size; the pith helmet stays on his head and the olive-green shirt stays on, same colors; the trees and hills stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
+    sfx: soft fluffy scratching, a deep happy dinosaur rumble like a giant purr, a heavy leg thumping on grass, a big soft thud on the grass, birdsong
 
 music:
-  duration: 29
+  duration: 30
   mood: playful storybook dinosaur adventure music with big warm adventurous horns played gently, bouncy marimba, soft jungle hand drums, plucky pizzicato strings and a cheeky low bassoon for the dinosaurs, a hushed suspenseful moment near the end, then warm and giggly
