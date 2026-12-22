@@ -6,7 +6,7 @@ aspect: "1:1"                        # series default
 personality: playful
 
 approved: true                       # GATE 1: script v1 + cropped photo to fal approved 2026-12-22
-keyframes_approved: false            # GATE 2
+keyframes_approved: true             # GATE 2: picks approved 2026-12-22 (B except s5, s6 = A; s7-s11 B = fixed v3/v4)
 
 # STORY (user: "the best one yet", more clips, max 60s; must have: riding the red-nosed reindeer on a foggy
 # night / Santa wraps him and leaves him under the tree / a blonde blue-eyed girl unwraps and hugs him).
@@ -69,6 +69,7 @@ setting: &room_night >-
 
 shots:
   - id: s1_stowaway
+    keyframe_pick: 2
     duration: 5
     beat: Stowaway
     setting: >-
@@ -99,6 +100,7 @@ shots:
     sfx: quiet snowy night wind, a velvet rustle, a small wooden toy rattle, a springy pop, one tiny bell jingle
 
   - id: s2_belly_bounce
+    keyframe_pick: 2
     duration: 5
     beat: Belly bounce
     setting: >-
@@ -118,13 +120,13 @@ shots:
       round and rosy, and his whole belly starts to shake with a big silent belly laugh. The belly bounces
       up and down like a bowl of jelly, and {name}, sitting on it, is bounced up and down with it, boing,
       boing, boing, his ears flapping, his scarf hopping and its bell jingling. His worried face melts into
-      a delighted closed-mouth grin and he holds on to the big gold belt buckle with both paws, enjoying
-      the ride.
+      a delighted closed-mouth grin and he pats the soft red velvet with both paws, enjoying the ride.
     camera: static medium shot, eye level, locked off, Santa from hat to knees and all of him in frame
     continuity: only ONE Santa and only ONE bear; Santa stays seated, his mittens stay on, his hat, spectacles and beard stay the same; he always lands back on the belly and never falls off or flips; {name} keeps the cranberry-red scarf with the one golden bell; he stays the same size; the sleigh and village stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
     sfx: soft snowy wind, creaking wooden sleigh seat, springy soft velvet bounces, a tiny sleigh bell jingling with every bounce
 
   - id: s3_frosty_nose
+    keyframe_pick: 2
     duration: 6
     beat: Frosty nose
     setting: &fog_sky >-
@@ -158,6 +160,7 @@ shots:
     sfx: hushed foggy wind, one long warm breath huff, quick squeaky polishing on glass, tiny ice flakes crumbling, a soft happy reindeer snort
 
   - id: s4_foggy_ride
+    keyframe_pick: 2
     duration: 6
     beat: Foggy ride
     setting: *fog_sky
@@ -182,6 +185,7 @@ shots:
     sfx: rushing night wind, soft muffled galloping hoofbeats on air, jingling harness bells, a scarf flapping, a deep happy reindeer snort
 
   - id: s5_cloud_beard
+    keyframe_pick: 1
     duration: 5
     beat: Cloud beard
     setting: >-
@@ -202,8 +206,9 @@ shots:
       beard; he sits in the same spot, both paws resting proudly on his round tummy, chest puffed out, a jolly
       closed-mouth smile; the reindeer has turned only its eyes back to look at him, amused
     motion: >-
-      The reindeer glides forward smoothly and {name} goes face-first into the small puffy cloud, pff, his
-      whole face disappearing in soft white fluff for just a moment. The fluff sticks to him: it settles on
+      The reindeer glides forward smoothly, and in the first second the small puffy cloud floats down and to
+      the left straight into {name}'s face, pff, his whole face disappearing in soft white fluff for just a
+      moment; the cloud is used up and gone from the sky. The fluff sticks to him: it settles on
       his chin and cheeks as one big round snowy beard, with a little tuft on top of his head. He blinks,
       looks down cross-eyed at his new beard, and pats it with one paw so it wobbles like whipped cream.
       Then a grand idea crosses his face: he puffs out his chest, puts both paws on his round tummy and
@@ -213,6 +218,7 @@ shots:
     sfx: calm high airy breeze, a soft fluffy poof, a squishy cottony pat, a few slow harness bell jingles
 
   - id: s6_chimney
+    keyframe_pick: 1
     duration: 5
     beat: Stuck in the chimney
     setting: >-
@@ -240,6 +246,7 @@ shots:
     sfx: quiet rooftop wind, squeaky fluffy wriggling against brick, one soft pat, a loud cork pop, a sliding whoosh fading downward, a soft snow puff
 
   - id: s7_last_wish
+    keyframe_pick: 3
     duration: 6
     beat: The last wish
     setting: *room_night
@@ -263,6 +270,7 @@ shots:
     sfx: low crackling embers, a soft paper rustle, a slow clock ticking, one tiny astonished gasp, a tiny bell jingle
 
   - id: s8_wrapped
+    keyframe_pick: 4
     use_end_frame: false             # every end frame drew the box taller (3 tries), so the start frame drives it
     duration: 6
     beat: The lid won't close
@@ -292,6 +300,7 @@ shots:
     sfx: low crackling embers, a soft cardboard tap, two springy little boings, a fluffy rustle, a paper box creak
 
   - id: s9_under_tree
+    keyframe_pick: 3
     duration: 5
     beat: Shh
     setting: *room_night
@@ -312,6 +321,7 @@ shots:
     sfx: low crackling embers, a soft hushed shh breath, a gentle cardboard pat, a pause, a quick little box wiggle with one muffled bell jingle
 
   - id: s10_unwrapped
+    keyframe_pick: 3
     cast_refs: [episodes/assets/santa_adventure/girl_ref_C.png]
     duration: 6
     beat: Christmas morning
@@ -347,6 +357,7 @@ shots:
     sfx: soft morning birdsong through the window, a gentle cardboard lift, a tissue-paper rustle, one tiny bell jingle, a soft happy intake of breath
 
   - id: s11_hug
+    keyframe_pick: 3
     cast_refs: [episodes/assets/santa_adventure/girl_ref_C.png]
     duration: 7
     beat: The hug
