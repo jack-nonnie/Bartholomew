@@ -1,0 +1,368 @@
+title: Santa Adventure
+style: film3d_bear_storybook_world   # LOCKED series look
+image_model: nano_banana_21          # LOCKED (google/nano-banana-2.1/edit, ~$0.09/image)
+video_model: happywan_prime          # LOCKED since 2026-12-14
+aspect: "1:1"                        # series default
+personality: playful
+
+approved: false                      # GATE 1
+keyframes_approved: false            # GATE 2
+
+# STORY (user: "the best one yet", more clips, max 60s; must have: riding the red-nosed reindeer on a foggy
+# night / Santa wraps him and leaves him under the tree / a blonde blue-eyed girl unwraps and hugs him).
+# Throughline: he spends the night helping Santa deliver every present, and turns out to BE the last one.
+#  1) stowaway in the toy sack -> 2) Santa's belly laugh bounces him -> 3) fog: he polishes the frosty red nose
+#  -> 4) the big foggy ride -> 5) cloud beard over the moon -> 6) stuck in the chimney -> 7) the sack is empty and
+#  the last wish is a drawing of HIM -> 8) the lid won't close over his ears -> 9) shh, under the tree ->
+#  10) Christmas morning, she opens the box -> 11) the hug (pose from the user's photo).
+# The reindeer is never named in the prompts (franchise names can be blocked). Santa wears mittens (no fingers).
+# The girl's photo is NEVER committed: only the approved storybook-style reference is.
+
+cast:
+  outfit: >-
+    his winter outfit, the same in every shot: one chunky cranberry-red knitted scarf with short cream
+    fringe on its two ends, wrapped once around his neck, with one small round shiny golden sleigh bell
+    hanging at the front; nothing on his head, both round ears free; nothing else on him
+  santa: >-
+    one Santa Claus, a big round jolly grandfatherly man rendered as a high-end feature-film 3D character
+    with the same rich realistic detail as the bear: a long thick curly snow-white beard and moustache,
+    rosy cheeks, a round pink nose, kind twinkling hazel eyes with laugh lines, small round gold
+    spectacles, a deep-red velvet coat and hat with thick fluffy white fur trim and a white pompom, a wide
+    black belt with a plain gold buckle, black boots, and plain white woolly MITTENS on both hands (never
+    bare fingers); he is huge next to the bear, who only reaches up to his knee
+  reindeer: >-
+    one real gentle reindeer rendered like a real animal in a nature documentary and NOT a toy or a
+    cartoon: thick soft chestnut-brown winter fur, a shaggy cream-white neck ruff, velvety branching
+    antlers with rounded tips, big dark long-lashed eyes, a closed soft mouth, and one round cherry-red
+    nose like a shiny glass bauble; it wears a simple red leather harness with small gold bells, and its two
+    red reins run back out of the LEFT edge of the frame; it is big enough for the bear to ride like a pony
+  gift_box: >-
+    one square present box, just big enough for him to sit inside, wrapped in smooth midnight-blue paper
+    scattered with small plain gold stars, with a separate matching midnight-blue lid that has one big
+    floppy gold satin bow on top
+  tree: >-
+    one tall full Christmas fir tree with deep-green branches, round red and gold baubles, warm golden
+    fairy lights that glow softly and steadily, and one golden five-pointed star on top
+  girl: >-
+    one young adult woman in her mid-twenties, rendered as a high-end feature-film 3D character with the
+    same rich realistic detail and soft lighting as the bear, NOT a photo and NOT a flat cartoon: long
+    golden-blonde hair, softly parted and falling loose in gentle waves well past her shoulders, bright
+    blue eyes, fair skin with naturally rosy cheeks, soft light-brown eyebrows, a warm bright friendly
+    smile; she wears a cosy cream ribbed long-sleeved pajama top, soft red-and-cream plaid pajama
+    trousers, cream woolly socks, and one small silver bead bracelet on her wrist
+
+# Reference pictures are made after Gate 1 (him + Santa + reindeer; him + the girl), then listed PER SHOT with
+# `cast_refs:` so the girl never leaks into the Santa shots.
+
+setting: &room_night >-
+  a cosy storybook cottage living room late on Christmas Eve: honey-colored wooden floorboards, a big soft
+  round cream rug, a chunky rounded stone fireplace on the LEFT with low amber embers and two plain knitted
+  stockings, the Christmas tree on the RIGHT, and between them a big round window with a deep-blue night
+  sky and slow fat snowflakes; warm firelight pools on the floor and the corners are soft plum shadow; no
+  people or animals except the ones named in the shot; no readable letters, words, numbers or logos
+  anywhere; no soap bubbles
+
+shots:
+  - id: s1_stowaway
+    duration: 5
+    beat: Stowaway
+    setting: >-
+      a snowy storybook village square at the North Pole on a deep-blue starry night: rounded gingerbread-like
+      workshops with thick marshmallow snow on their roofs and glowing butter-yellow windows, candy-striped
+      lamp posts, soft lilac snowdrifts sparkling in the lantern light; no people, no animals; no readable
+      letters, words, numbers or logos; no soap bubbles
+    keyframe: >-
+      a big polished cherry-red wooden sleigh with curled golden runners stands on the snow, and in its back
+      sits ONE enormous bulging red velvet toy sack, its top open and stuffed with simple toys: a wooden
+      train, a striped ball, a small drum; {name} is hidden inside the sack among the toys in the CENTER of
+      the frame, only the top of his head showing over the velvet rim: his two round fuzzy ears, his curly
+      forehead, his tiny black bead eyes and his brown nose, peeking left with a sneaky look; his scarf and
+      body are still hidden inside the sack; there is plenty of open night sky above him
+    end_keyframe: >-
+      {name} wearing {outfit} has popped up out of the same sack, now visible from his tummy up, both
+      stubby arms thrown up in the air, a huge thrilled closed-mouth smile, a few snowflakes resting on his
+      ears; the toys, the sack and the sleigh are exactly where they were
+    motion: >-
+      The big velvet sack gives one mysterious wiggle and a toy drum rattles. {name} peeks over the rim, his
+      bead eyes sliding slowly to the left, then slowly to the right, checking that nobody is watching, his
+      ears twitching. Around the second second he ducks down a little, the velvet bulging around him, and
+      then POPS up out of the toys like a jack-in-the-box to his tummy, his cranberry scarf bouncing and
+      its golden bell swinging. He throws both stubby arms up in the air and holds the pose, beaming with a
+      huge closed-mouth smile as fat snowflakes land softly on his ears.
+    camera: static medium shot, eye level with him, locked off, the whole sack and the sky above it in frame
+    continuity: only ONE bear and only ONE sack in the entire scene; he wears {outfit}; he stays inside the sack, visible from the tummy up at the end; the toys stay in the sack, none fall out or multiply; the sleigh never moves; the houses and lamps stay perfectly still; eyes stay tiny black beads; no teeth ever show
+    sfx: quiet snowy night wind, a velvet rustle, a small wooden toy rattle, a springy pop, one tiny bell jingle
+
+  - id: s2_belly_bounce
+    duration: 5
+    beat: Belly bounce
+    setting: >-
+      the front seat of Santa's cherry-red wooden sleigh, padded in tufted forest-green velvet with curled
+      golden trim, parked in a snowy storybook North Pole village at night; soft glowing butter-yellow
+      windows and snowy rounded roofs behind, slow fat snowflakes, warm lantern light; no other people or
+      animals; no readable letters, words, numbers or logos; no soap bubbles
+    keyframe: >-
+      {santa} sits on the green velvet sleigh seat, seen from the front, his big round belly in the middle of
+      the frame; {name} wearing {outfit} sits right on top of that big round belly like on a cushion, facing
+      the camera, his whole front visible, his short legs sticking out, both paws resting on the red velvet;
+      Santa has just found him and looks down at him over his spectacles, eyebrows raised; {name} looks at
+      the camera with a guilty, sheepish little caught-in-the-act smile, shoulders up by his ears
+    motion: >-
+      Santa looks down at him over his little gold spectacles for one long, serious second while {name} sits
+      frozen, only his bead eyes sliding up toward Santa. Then Santa's moustache twitches, his cheeks go
+      round and rosy, and his whole belly starts to shake with a big silent belly laugh. The belly bounces
+      up and down like a bowl of jelly, and {name}, sitting on it, is bounced up and down with it, boing,
+      boing, boing, his ears flapping, his scarf hopping and its bell jingling. His worried face melts into
+      a delighted closed-mouth grin and he holds on to the big gold belt buckle with both paws, enjoying
+      the ride.
+    camera: static medium shot, eye level, locked off, Santa from hat to knees and all of him in frame
+    continuity: only ONE Santa and only ONE bear; Santa stays seated, his mittens stay on, his hat, spectacles and beard stay the same; he always lands back on the belly and never falls off or flips; {name} keeps the cranberry-red scarf with the one golden bell; he stays the same size; the sleigh and village stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
+    sfx: soft snowy wind, creaking wooden sleigh seat, springy soft velvet bounces, a tiny sleigh bell jingling with every bounce
+
+  - id: s3_frosty_nose
+    duration: 6
+    beat: Frosty nose
+    setting: &fog_sky >-
+      high in the night sky inside a thick rolling Christmas Eve fog: soft pearl-grey, lavender and
+      moon-blue mist in big slow billows on every side, tiny drifting snowflakes catching the light, and
+      far below only a few blurry butter-yellow window lights glimmering through the mist; no other animals,
+      no people; no readable letters, words, numbers or logos; no soap bubbles
+    keyframe: >-
+      side view in mid-air: {reindeer} hovers in profile facing RIGHT, its head on the RIGHT side of the
+      frame; its round nose is covered in a crust of pale-blue frost and does NOT glow at all, and it looks
+      cross-eyed and worried at its own nose; {name} wearing {outfit} rides on it, lying forward on his
+      tummy along the top of its head between the antlers, his whole body visible, one paw holding an
+      antler and the other paw holding the cream-fringed end of his own scarf right next to the frosty nose;
+      a determined, helpful look; the picture is dim, cool and grey-blue
+    end_keyframe: >-
+      the frost is completely gone and the reindeer's round nose is now clean, shiny and glowing a warm
+      cherry red, with a small soft red halo in the mist around it no bigger than its head; the rest of the
+      fog stays the same cool grey-blue; the reindeer looks at its nose with bright happy eyes; {name} still
+      lies in the same place between the antlers, the scarf end still in his paw just beside the nose, a proud
+      delighted closed-mouth smile
+    motion: >-
+      {name} leans down over the reindeer's forehead and breathes one big warm slow huff onto the frosty nose,
+      a little white puff of breath curling around it. Then he rubs it with the fringed end of his scarf in
+      quick squeaky circles, exactly like polishing a doorknob, his bottom wiggling with the effort, while
+      the reindeer watches cross-eyed. The pale-blue frost crumbles away in tiny flakes. Around the fourth
+      second the clean cherry-red nose gently lights up from inside, slow and smooth like a night light
+      being turned on, with one soft red halo in the mist. The reindeer's eyes go bright and its ears perk up,
+      and {name} gives the nose one gentle little boop and beams with a proud closed-mouth smile.
+    camera: static medium close side view, locked off, the reindeer's head and neck and his whole body in frame
+    continuity: only ONE reindeer and only ONE bear; the nose is the only thing that glows, the halo stays small and soft, NO flash, NO sparks, NO beams, the fog never turns red all over; the reindeer keeps facing right, its mouth stays closed, its antlers keep their shape; he stays lying between the antlers, the same size; the cranberry-red scarf with the one golden bell stays around his neck; eyes stay tiny black beads for him; no teeth ever show
+    sfx: hushed foggy wind, one long warm breath huff, quick squeaky polishing on glass, tiny ice flakes crumbling, a soft happy reindeer snort
+
+  - id: s4_foggy_ride
+    duration: 6
+    beat: Foggy ride
+    setting: *fog_sky
+    keyframe: >-
+      a grand side view like a side-scrolling game: {reindeer} gallops through the air in profile facing
+      RIGHT, its whole body in the CENTER of the frame, front legs reaching forward and back legs kicked out
+      behind, its cherry-red nose already glowing warm and bright, lighting a soft rosy glow in the mist just
+      in front of it; {name} wearing {outfit} sits upright on the middle of its back like a tiny rodeo
+      cowboy, his whole body visible, one paw gripping the red harness, the other paw raised high in the
+      air, his scarf ends streaming out behind him to the LEFT, a wildly thrilled closed-mouth grin; dark
+      rounded snowy treetops poke up out of the fog along the very bottom of the frame
+    motion: >-
+      The reindeer gallops through the sky with big, slow, powerful strides, its body rising and dipping
+      smoothly like a rocking horse, its neck ruff rippling and its harness bells shaking. The pearl-grey
+      fog streams past them from right to left in long silky ribbons, parting around the warm red nose and
+      curling into swirls behind its hooves. On every stride {name} bounces a little way up off its back and
+      plops back down, his ears pinned back by the wind, his scarf snapping behind him like a flag. Around
+      the third second he waves his raised paw in a big rodeo circle over his head, then leans low over its
+      neck like a tiny jockey, bead eyes shining, grinning straight ahead into the glow.
+    camera: smooth side tracking shot moving along with them at the same speed, the reindeer and him stay the same size in the center of the frame
+    continuity: only ONE reindeer with exactly four legs and only ONE bear; the reindeer always faces right and never turns; its nose keeps the same steady warm red glow the whole time, NO flash, NO sparks; he always stays on its back and never flips or falls; he stays the same size; the cranberry-red scarf with the one golden bell stays around his neck; the reindeer's mouth stays closed; eyes stay tiny black beads for him; no teeth ever show
+    sfx: rushing night wind, soft muffled galloping hoofbeats on air, jingling harness bells, a scarf flapping, a deep happy reindeer snort
+
+  - id: s5_cloud_beard
+    duration: 5
+    beat: Cloud beard
+    setting: >-
+      above the clouds on a crystal-clear Christmas night: an endless soft sea of silver-lilac clouds glowing
+      in the moonlight, a deep indigo sky full of tiny still stars, and one enormous creamy full moon low in
+      the background; no other animals, no people; no readable letters, words, numbers or logos; no soap
+      bubbles
+    keyframe: >-
+      side view: {reindeer} glides in the air in profile facing RIGHT across the lower CENTER of the frame,
+      its red nose glowing softly, the enormous creamy moon behind them; {name} wearing {outfit} sits
+      upright on its back, his whole body visible, his face turned toward the camera, bright and curious;
+      ONE small puffy white cloud, about as big as his head, floats right in front of his face on the RIGHT,
+      almost touching his nose; there is nothing on his chin yet
+    end_keyframe: >-
+      the small floating cloud is gone from the air, and its white fluff now sits on {name}'s chin and
+      cheeks as one big round fluffy white cloud beard like a jolly grandfather's, with a small fluffy white tuft
+      on top of his head between his ears; his bead eyes and brown nose are clearly visible above the
+      beard; he sits in the same spot, both paws resting proudly on his round tummy, chest puffed out, a jolly
+      closed-mouth smile; the reindeer has turned only its eyes back to look at him, amused
+    motion: >-
+      The reindeer glides forward smoothly and {name} goes face-first into the small puffy cloud, pff, his
+      whole face disappearing in soft white fluff for just a moment. The fluff sticks to him: it settles on
+      his chin and cheeks as one big round snowy beard, with a little tuft on top of his head. He blinks,
+      looks down cross-eyed at his new beard, and pats it with one paw so it wobbles like whipped cream.
+      Then a grand idea crosses his face: he puffs out his chest, puts both paws on his round tummy and
+      shakes it up and down like a jolly old grandfather having a big belly laugh, grinning proudly at the camera.
+    camera: static medium side view, locked off, him, the reindeer's head and the whole moon in frame
+    continuity: only ONE reindeer and only ONE bear; the moon and stars stay perfectly still and exactly the same size; the beard is white cloud fluff, once it is on his chin it stays there; the reindeer keeps facing right, its mouth stays closed, its nose keeps the same soft steady glow; he stays seated on its back at the same size; the cranberry-red scarf with the one golden bell stays on; eyes stay tiny black beads for him; no teeth ever show
+    sfx: calm high airy breeze, a soft fluffy poof, a squishy cottony pat, a few slow harness bell jingles
+
+  - id: s6_chimney
+    duration: 5
+    beat: Stuck in the chimney
+    setting: >-
+      the snowy rooftop of a storybook cottage on Christmas Eve night: thick marshmallow-soft snow on round
+      candy-pastel roof tiles, a wide view over a sleeping village with warm yellow windows and snowy
+      rooftops, a deep-blue starry sky, slow snowflakes; no other people, no animals; no readable letters,
+      words, numbers or logos; no soap bubbles
+    keyframe: >-
+      ONE chunky round-cornered red-brick chimney with a thick cap of snow stands in the CENTER of the frame;
+      {name} wearing {outfit} is stuck in the top of it, his round tummy plugging the opening like a cork,
+      visible from the tummy up, facing the camera, both paws pressing down on the snowy rim, cheeks puffed
+      out, an embarrassed, puzzled look; his legs are hidden inside the chimney; {santa} stands on the roof
+      right behind the chimney on the RIGHT, leaning over him, one mitten raised just above the top of his
+      head, about to give him a gentle push; the push has NOT happened yet
+    motion: >-
+      {name} wriggles left and right in the chimney top with his cheeks puffed out, pushing on the snowy rim
+      with both paws, but his round tummy will not budge, and he looks up at Santa with a helpless little
+      shrug. Around the second second Santa lowers one white mitten and gives him one soft gentle pat on the
+      top of the head, boop. POP: like a cork he slides straight down into the chimney, tummy, scarf, wide
+      surprised bead eyes and last of all his two round ears, and a small soft puff of white snow poofs up
+      from the rim. Santa leans over, peers down into the chimney over his spectacles, and his moustache
+      lifts in an amused smile.
+    camera: static medium-wide shot, eye level with the chimney, locked off, the whole chimney and Santa in frame
+    continuity: only ONE chimney, it never moves, breaks or changes shape; only ONE Santa and only ONE bear; once he has gone down the chimney he stays gone and never reappears; no black soot, only white snow; Santa stays standing behind the chimney, mittens, hat, beard and spectacles stay on; the village and stars stay perfectly still; the cranberry-red scarf with the one golden bell stays on him; eyes stay tiny black beads for him; no teeth ever show
+    sfx: quiet rooftop wind, squeaky fluffy wriggling against brick, one soft pat, a loud cork pop, a sliding whoosh fading downward, a soft snow puff
+
+  - id: s7_last_wish
+    duration: 6
+    beat: The last wish
+    setting: *room_night
+    keyframe: >-
+      {santa} kneels on the round rug on the LEFT half of the frame; his big red velvet sack lies completely
+      flat and EMPTY on the rug beside him; in one mitten he holds up ONE sheet of cream paper turned toward
+      the camera, next to {name}, clearly showing a simple child-like crayon drawing: a small brown teddy
+      bear with a red scarf holding hands with a smiling stick figure with long yellow hair, and one big red
+      heart above them, NO writing on it at all; {name} wearing {outfit} stands on the rug in the CENTER,
+      his whole body visible, looking at the drawing with his head tilted, curious, not understanding yet;
+      {tree} stands on the RIGHT with no presents under it
+    motion: >-
+      {name} tilts his head at the drawing and leans closer until his nose almost touches the paper. Santa
+      looks at the drawing, then slowly down at him, and his eyes go soft and twinkly behind his spectacles.
+      {name} looks over his left shoulder, then over his right, to see which bear it could possibly mean.
+      Nobody is there. Around the fourth second it dawns on him: his bead eyes go wide, his mouth makes a tiny
+      round "o", and he slowly lifts one paw and points it at his own chest. Santa gives one slow, warm
+      nod. He presses both paws over his heart and melts into a deeply touched, glowing closed-mouth smile.
+    camera: very slow gentle push-in, eye level with him, him, Santa and the drawing in frame the whole time
+    continuity: only ONE drawing, it stays in Santa's mitten and the picture on it never changes or moves, with no writing; only ONE Santa, who stays kneeling; only ONE bear; the sack stays flat and empty on the rug; the tree, window and fireplace stay perfectly still; the cranberry-red scarf with the one golden bell stays on; he stays standing in the same spot at the same size; eyes stay tiny black beads for him; no teeth ever show
+    sfx: low crackling embers, a soft paper rustle, a slow clock ticking, one tiny astonished gasp, a tiny bell jingle
+
+  - id: s8_wrapped
+    duration: 6
+    beat: The lid won't close
+    setting: *room_night
+    keyframe: >-
+      {gift_box} stands open on the round rug in the CENTER of the frame; {name} wearing {outfit} sits inside
+      it facing the camera, visible from the chest up, both paws on the front edge of the box, an excited
+      closed-mouth smile; {santa} kneels right behind the box, holding the lid with its gold bow flat in both
+      mittens a little way ABOVE his head; the lid is NOT on yet and his two round ears stick straight up
+      underneath it; {tree} glows on the RIGHT
+    end_keyframe: >-
+      the lid now rests on top of {name}'s head like a big square hat with the gold bow on top, and he has sunk
+      down inside the box so only his tiny black bead eyes and brown nose peek out through the narrow gap
+      between the lid and the front edge of the box, his paws tucked inside; Santa's two mittens rest lightly
+      on top of the lid beside the bow, and Santa smiles fondly down at him
+    motion: >-
+      Santa carefully lowers the starry blue lid straight down onto the box, but it lands on {name}'s two round
+      ears and they spring it right back up, boing. Santa blinks and tries once more, and the ears bounce it
+      up again, boing. {name} rolls his bead eyes upward at the lid, gives a tiny "oh, sorry" smile, reaches up
+      with both paws and folds his own two ears down flat. Around the fourth second he sinks slowly down into
+      the box like an elevator, and the lid settles gently on top of his head like a big square hat, until only
+      his shiny bead eyes and brown nose peek out through the gap, blinking with excitement.
+    camera: static medium shot, eye level with him, locked off, the whole box, him and Santa in frame
+    continuity: only ONE box and only ONE lid, midnight-blue with gold stars at every moment, the gold bow stays on top of the lid; the box stays in the same spot on the rug and the same size; only ONE Santa, who stays kneeling behind the box, mittens on; only ONE bear, who stays inside the box; the tree, window and fireplace stay perfectly still; the cranberry-red scarf stays on; eyes stay tiny black beads for him; no teeth ever show
+    sfx: low crackling embers, a soft cardboard tap, two springy little boings, a fluffy rustle, a paper box creak
+
+  - id: s9_under_tree
+    duration: 5
+    beat: Shh
+    setting: *room_night
+    keyframe: >-
+      {gift_box} sits on the floor under the lowest branches of {tree}, slightly RIGHT of center; its lid is
+      lifted a small crack at the front, resting on {name}'s head inside, and through the gap only his two
+      tiny black bead eyes and brown suede nose peek out, bright and excited, looking up at Santa; {santa}
+      kneels on the floor on the LEFT, facing the box, one mitten held up to his lips in a gentle "shh", the
+      empty sack over his shoulder, warm tree light on his face
+    motion: >-
+      Santa holds one white mitten to his lips and gives a slow, twinkling wink over his gold spectacles. The
+      bead eyes in the gap blink twice, very seriously, and the lid bobs up and down once as {name} nods inside.
+      Then the eyes sink slowly down out of sight and the starry lid settles shut with a soft pat. For one
+      second everything is perfectly still. Then the whole box gives one tiny, excited, uncontrollable wiggle,
+      its gold bow quivering, and stops again. Santa's shoulders shake with a silent chuckle.
+    camera: static medium-wide shot, low and close to the floor, locked off, the box, the lower half of the tree and Santa in frame
+    continuity: only ONE box in the entire scene, no other presents; it stays in the same spot under the tree, midnight-blue with gold stars and the gold bow on its lid; after the lid closes it stays closed and he stays inside; only ONE Santa, who stays kneeling, mittens, hat, beard and spectacles stay on; the tree lights glow softly and steadily, NO flashes; the window and fireplace stay perfectly still; no teeth ever show
+    sfx: low crackling embers, a soft hushed shh breath, a gentle cardboard pat, a pause, a quick little box wiggle with one muffled bell jingle
+
+  - id: s10_unwrapped
+    duration: 6
+    beat: Christmas morning
+    setting: &room_morning >-
+      the same cosy storybook cottage living room, now early on Christmas morning: honey-colored wooden
+      floorboards, a big soft round cream rug, a chunky rounded stone fireplace on the LEFT with two plain
+      knitted stockings, the Christmas tree on the RIGHT, and between them a big round window full of
+      peach-pink and gold sunrise over snowy hills; long golden sunbeams slant across the rug and tiny dust
+      motes float in the light; nobody else in the room; no readable letters, words, numbers or logos
+      anywhere; no soap bubbles
+    keyframe: >-
+      {girl} sits cross-legged on the round rug on the LEFT half of the frame, turned toward the right;
+      {gift_box} stands on the rug right in front of her in the CENTER-RIGHT, its lid still on but lifted a
+      small crack, both her hands on the sides of the lid; through the crack the tops of two round fuzzy
+      caramel ears belonging to {name} peek out; she leans in with wide curious sparkling eyes and a small
+      excited smile; {tree} glows on the RIGHT behind the box; he has NOT popped out yet
+    end_keyframe: >-
+      the lid with its gold bow now lies on the rug beside the box; {name} wearing {outfit} stands up inside
+      the same box in the same place, visible from the tummy up, turned toward her, both stubby arms stretched
+      wide open for a hug, a huge loving closed-mouth smile; she sits in the same place, both hands pressed to
+      her cheeks in pure delight, her blue eyes shining, a big joyful smile
+    motion: >-
+      She slowly lifts the starry blue lid with both hands, and golden sunrise light slides into the box and
+      over two round fuzzy ears, which twitch. She sets the lid down on the rug beside her and leans closer.
+      Around the second second {name} rises up out of the box, ears first, then blinking bead eyes, then his
+      scarf with its shiny golden bell, until he stands up to his tummy. The two of them look at each other for
+      one quiet, magical moment. Her hands fly to her cheeks and her face lights up with joy, her long golden
+      hair swinging, and he opens both stubby arms as wide as they will go, asking for a hug.
+    camera: static medium shot, eye level with him, locked off, her, the whole box and him in frame
+    continuity: only ONE young woman and only ONE bear in the entire scene; her face, long golden-blonde hair, blue eyes, cream pajama top and plaid trousers stay exactly the same, each hand has five normal fingers; only ONE box and ONE lid, midnight-blue with gold stars; the box stays in the same spot; he stays inside the box and wears {outfit}; the tree, window, sunbeams and fireplace stay perfectly still; eyes stay tiny black beads for him
+    sfx: soft morning birdsong through the window, a gentle cardboard lift, a tissue-paper rustle, one tiny bell jingle, a soft happy intake of breath
+
+  - id: s11_hug
+    duration: 7
+    beat: The hug
+    personality: cozy
+    setting: *room_morning
+    # Pose copied from the user's photo of her holding a puppy.
+    keyframe: >-
+      {girl} sits cross-legged on the round rug in the CENTER-RIGHT of the frame, her body turned
+      three-quarters to the LEFT and her face turned to the camera, smiling warmly; she holds {name} wearing
+      {outfit} upright against her chest like a puppy: his back leans on her, his whole front faces the
+      camera, one of her hands is spread gently across his chest just under his scarf, her other forearm is
+      tucked under his bottom to carry him, his short legs and arms dangle down softly, and his head is right
+      beside hers, cheek pressed to cheek, at the same height; he is about as big as a chubby puppy, from her
+      lap up to her cheek; he smiles a blissful closed-mouth smile; {tree} glows softly on the far RIGHT
+      behind them, the round sunrise window is on the LEFT behind them, and the open empty blue box sits on
+      the rug at the edge of the frame
+    motion: >-
+      She squeezes him in closer with a slow, tender hug, her cheek nuzzling into his curly fur, her blue
+      eyes gently closing for a moment and her golden hair falling softly over his shoulder. {name} sinks into
+      her arms, his bead eyes squeezing into two happy little crescents, and his dangling feet give one small
+      contented wiggle. She rocks him very gently, once to the left and once to the right. Around the fourth
+      second he lifts one stubby paw and rests it softly on top of her hand on his chest, holding on to her.
+      She opens her eyes and smiles at the camera, and he opens his too and gives the camera one slow, cheeky,
+      perfectly happy wink.
+    camera: very slow gentle push-in, eye level with them, both of them in frame the whole time
+    continuity: only ONE young woman and only ONE bear in the entire scene; she keeps holding him the same way the whole time, cheek to cheek; her face, long golden-blonde hair, blue eyes, cream pajama top, plaid trousers and silver bead bracelet stay exactly the same, each hand has five normal fingers; he stays the same size, facing the camera; the cranberry-red scarf with the one golden bell stays on him; the tree, window, box and fireplace stay perfectly still; eyes stay tiny black beads for him
+    sfx: soft morning birdsong, a low crackling fire, a soft plush squeeze, pajama fabric rustling, one tiny bell jingle at the very end
+
+music:
+  duration: 60
+  mood: magical cinematic Christmas adventure instrumental that tells a story in one minute, starting sneaky and playful with pizzicato strings, celesta and a cheeky bassoon, growing after about ten seconds into a soaring sleigh ride with galloping strings, warm horns and sleigh bells, softening after about half a minute into a tender hushed piano and celesta lullaby, then blooming in the last twelve seconds into a warm heartfelt full-orchestra finale with a gentle final note

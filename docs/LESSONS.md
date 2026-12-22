@@ -17,6 +17,7 @@ This is a living document. **Read it before starting any episode**, and **append
 - The user is non-technical with git/GitHub. Give exact click paths (e.g. "Add file → Upload files").
 
 ## Setup and environment *(mostly built into scripts/check_env.sh and CLAUDE.md)*
+- **Update 2026-12-22 (Santa Adventure):** a photo pasted into chat DID arrive on disk; its path is shown next to the image as `[Image: source: /tmp/...]`. Check that path before asking for an upload. It disappears with the session, and personal photos of people are never committed. The older note follows.
 - **Images pasted into chat never reach the disk.** The user must upload files to the repo on GitHub (e.g. `character/photos/`) so they can be pulled. Don't promise to save chat images.
 - **fal.ai hosts must be on the environment allowlist:** `fal.run`, `queue.fal.run`, `api.fal.ai`, `rest.alpha.fal.ai`, `fal.media`, `v2.fal.media`, `v3.fal.media`, `v3b.fal.media`. Saved on the Default environment on 2026-11-21.
 - **The fal key** is saved as a proxy-injected network credential for `queue.fal.run` (generation) and `api.fal.ai` (catalog, pricing, schemas), with prefix `Key`. Code may send any placeholder in `FAL_KEY`, because the proxy overwrites the header. The `FAL_KEY` environment variable was also fixed, but env-var edits only apply after a restart.

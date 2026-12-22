@@ -30,7 +30,7 @@ def keyframe_prompt(shot: dict, ep: dict, style_id: str | None = None, cast_ref_
         f"design: {'; '.join(char['must_keep'])}. Full description: {char['identity']} "
         f"SCENE: {_fill(shot['keyframe'], char, ep)}. "
         + (f"CAST REFERENCE: the {cast_ref_count} reference image(s) just before the LAST one show the recurring "
-           f"characters of this episode ({', '.join((ep.get('cast') or {}).keys())}). Wherever they appear in this scene, "
+           f"characters of this episode ({', '.join(k for k in (ep.get('cast') or {}) if '{' + k + '}' in shot['keyframe'])}). Wherever they appear in this scene, "
            f"copy them EXACTLY from that reference: the same fur color, markings, face, ears and body shape, and the same "
            f"size compared to {char['name']}. Only their pose may change. Use that reference only for them, not for the "
            f"background. " if cast_ref_count and any("{" + k + "}" in shot['keyframe'] for k in (ep.get('cast') or {})) else "") +

@@ -129,14 +129,20 @@ def keyframes(ep_name: str, image_model: str | None = None, style_id: str | None
     refs = _ref_images(style_id)
     # Bear Buddies: `cast_refs:` = approved crops of recurring animals/props, inserted before the style
     # reference (which must stay LAST), so the same animals look identical in every shot.
-    cast_refs = [r for r in (ep.get("cast_refs") or []) if (config.ROOT / r).exists()]
-    if cast_refs:
-        n_style = len(config.style(style_id).get("style_refs", []))
-        refs = refs[:len(refs) - n_style] + cast_refs + refs[len(refs) - n_style:]
+    # Santa Adventure: a shot can set its own `cast_refs:` (replacing the episode's), so a character who is only
+    # in the finale never leaks into the other shots.
+    n_style = len(config.style(style_id).get("style_refs", []))
+    base_refs = refs
     files = []
     for shot in ep["shots"]:
         if shot_ids and shot["id"] not in shot_ids:
             continue
+        cast_refs = shot.get("cast_refs", ep.get("cast_refs")) or []
+        missing = [r for r in cast_refs if not (config.ROOT / r).exists()]
+        if missing:
+            raise SystemExit(f"{shot['id']}: missing cast_refs {missing}")
+        split = len(base_refs) - n_style
+        refs = base_refs[:split] + cast_refs + base_refs[split:]
         p = prompts.keyframe_prompt(shot, ep, style_id, cast_ref_count=len(cast_refs))
         # only_variant: (re)make just vN (e.g. one end frame) instead of v1..vN, so nothing else is re-billed
         for v in ([only_variant - 1] if only_variant else range(variants)):
