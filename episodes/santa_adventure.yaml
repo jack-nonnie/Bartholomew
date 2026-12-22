@@ -38,7 +38,8 @@ cast:
     red reins run back out of the LEFT edge of the frame; it is big enough for the bear to ride like a pony
   gift_box: >-
     one square present box, just big enough for him to sit inside, wrapped in smooth midnight-blue paper
-    scattered with small plain gold stars, with a separate matching midnight-blue lid that has one big
+    scattered with small plain gold stars, one flat gold satin ribbon running straight down the middle of
+    each side, with a separate matching midnight-blue lid that has one big
     floppy gold satin bow on top
   tree: >-
     one tall full Christmas fir tree with deep-green branches, round red and gold baubles, warm golden
@@ -262,6 +263,7 @@ shots:
     sfx: low crackling embers, a soft paper rustle, a slow clock ticking, one tiny astonished gasp, a tiny bell jingle
 
   - id: s8_wrapped
+    use_end_frame: false             # every end frame drew the box taller (3 tries), so the start frame drives it
     duration: 6
     beat: The lid won't close
     setting: *room_night
@@ -275,7 +277,9 @@ shots:
       the lid now rests on top of {name}'s head like a big square hat with the gold bow on top, and he has sunk
       down inside the box so only his tiny black bead eyes and brown nose peek out through the narrow gap
       between the lid and the front edge of the box, his paws tucked inside; Santa's two mittens rest lightly
-      on top of the lid beside the bow, and Santa smiles fondly down at him
+      on top of the lid beside the bow, and Santa smiles fondly down at him; the BOX itself does not change at all:
+      its top edge, its height and its width stay exactly where they are in the FIRST image, it does NOT grow
+      taller, only the bear and the lid have moved down
     motion: >-
       Santa carefully lowers the starry blue lid straight down onto the box, but it lands on {name}'s two round
       ears and they spring it right back up, boing. Santa blinks and tries once more, and the ears bounce it
@@ -325,13 +329,15 @@ shots:
       caramel ears belonging to {name} peek out; she leans in with wide curious sparkling eyes and a small
       excited smile; {tree} glows on the RIGHT behind the box; he has NOT popped out yet
     end_keyframe: >-
-      the lid with its gold bow now lies on the rug beside the box; {name} wearing {outfit} stands up inside
+      the lid with its gold bow now lies flat on the rug in the LOWER-LEFT of the frame, in front of her crossed
+      legs, on the side AWAY from the tree, with nothing on the rug to the right of the box; {name} wearing {outfit} stands up inside
       the same box in the same place, visible from the tummy up, turned toward her, both stubby arms stretched
-      wide open for a hug, a huge loving closed-mouth smile; she sits in the same place, both hands pressed to
+      wide open for a hug, his paws covered all over in the same curly caramel fur with NO paw pads, a huge loving
+      closed-mouth smile; she sits in the same place, both hands pressed to
       her cheeks in pure delight, her blue eyes shining, a big joyful smile
     motion: >-
       She slowly lifts the starry blue lid with both hands, and golden sunrise light slides into the box and
-      over two round fuzzy ears, which twitch. She sets the lid down on the rug beside her and leans closer.
+      over two round fuzzy ears, which twitch. She sets the lid down flat on the rug at her LEFT side of the frame, in front of her crossed legs, and leans closer.
       Around the second second {name} rises up out of the box, ears first, then blinking bead eyes, then his
       scarf with its shiny golden bell, until he stands up to his tummy. The two of them look at each other for
       one quiet, magical moment. Her hands fly to her cheeks and her face lights up with joy, her long golden
