@@ -4,7 +4,7 @@
 - Local files are sent as data URIs (no separate upload host needed).
 - Auth: FAL_KEY env var, or the network proxy injects the key (then FAL_KEY is a placeholder).
 """
-import hashlib, json, os, time, urllib.request
+import fcntl, hashlib, json, os, time, urllib.request
 from pathlib import Path
 
 os.environ.setdefault("FAL_KEY", "proxy:injected")
@@ -38,9 +38,11 @@ def run(endpoint: str, args: dict, *, est_cost: float, log: Path, label: str) ->
     cached.write_text(json.dumps(result))
     entry = {"label": label, "endpoint": endpoint, "est_cost": est_cost,
              "seconds": round(time.time() - t, 1), "cache_key": k, "at": time.strftime("%F %T")}
-    entries = json.loads(log.read_text()) if log.exists() else []
-    entries.append(entry)
-    log.write_text(json.dumps(entries, indent=2))
+    with open(log.with_suffix(".lock"), "w") as lk:  # several runs of one episode may log at the same time
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        entries = json.loads(log.read_text()) if log.exists() else []
+        entries.append(entry)
+        log.write_text(json.dumps(entries, indent=2))
     return result
 
 
