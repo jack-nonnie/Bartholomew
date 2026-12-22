@@ -69,6 +69,7 @@ setting: &room_night >-
 
 shots:
   - id: s1_stowaway
+    lock_clip: true
     keyframe_pick: 2
     duration: 5
     beat: Stowaway
@@ -100,7 +101,7 @@ shots:
     sfx: quiet snowy night wind, a velvet rustle, a small wooden toy rattle, a springy pop, one tiny bell jingle
 
   - id: s2_belly_bounce
-    keyframe_pick: 2
+    keyframe_pick: 3                 # v3 = v2 with the brown foot pads removed
     duration: 5
     beat: Belly bounce
     setting: >-
@@ -122,10 +123,11 @@ shots:
       boing, boing, his ears flapping, his scarf hopping and its bell jingling. His worried face melts into
       a delighted closed-mouth grin and he pats the soft red velvet with both paws, enjoying the ride.
     camera: static medium shot, eye level, locked off, Santa from hat to knees and all of him in frame
-    continuity: only ONE Santa and only ONE bear; Santa stays seated, his mittens stay on, his hat, spectacles and beard stay the same; he always lands back on the belly and never falls off or flips; {name} keeps the cranberry-red scarf with the one golden bell; he stays the same size; the sleigh and village stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
+    continuity: only ONE Santa and only ONE bear; Santa stays seated, his two mittens stay resting on the sides of his belly the whole time; his hat, spectacles and beard stay the same; he always lands back on the belly and never falls off or flips; {name} keeps the cranberry-red scarf with the one golden bell; he stays the same size; the sleigh and village stay perfectly still; eyes stay tiny black beads for him; no teeth ever show
     sfx: soft snowy wind, creaking wooden sleigh seat, springy soft velvet bounces, a tiny sleigh bell jingling with every bounce
 
   - id: s3_frosty_nose
+    lock_clip: true
     keyframe_pick: 2
     duration: 6
     beat: Frosty nose
@@ -160,6 +162,7 @@ shots:
     sfx: hushed foggy wind, one long warm breath huff, quick squeaky polishing on glass, tiny ice flakes crumbling, a soft happy reindeer snort
 
   - id: s4_foggy_ride
+    lock_clip: true
     keyframe_pick: 2
     duration: 6
     beat: Foggy ride
@@ -185,6 +188,7 @@ shots:
     sfx: rushing night wind, soft muffled galloping hoofbeats on air, jingling harness bells, a scarf flapping, a deep happy reindeer snort
 
   - id: s5_cloud_beard
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Cloud beard
@@ -218,6 +222,7 @@ shots:
     sfx: calm high airy breeze, a soft fluffy poof, a squishy cottony pat, a few slow harness bell jingles
 
   - id: s6_chimney
+    lock_clip: true
     keyframe_pick: 1
     duration: 5
     beat: Stuck in the chimney
@@ -246,6 +251,7 @@ shots:
     sfx: quiet rooftop wind, squeaky fluffy wriggling against brick, one soft pat, a loud cork pop, a sliding whoosh fading downward, a soft snow puff
 
   - id: s7_last_wish
+    lock_clip: true
     keyframe_pick: 3
     duration: 6
     beat: The last wish
@@ -270,6 +276,7 @@ shots:
     sfx: low crackling embers, a soft paper rustle, a slow clock ticking, one tiny astonished gasp, a tiny bell jingle
 
   - id: s8_wrapped
+    lock_clip: true
     keyframe_pick: 4
     use_end_frame: false             # every end frame drew the box taller (3 tries), so the start frame drives it
     duration: 6
@@ -300,6 +307,7 @@ shots:
     sfx: low crackling embers, a soft cardboard tap, two springy little boings, a fluffy rustle, a paper box creak
 
   - id: s9_under_tree
+    lock_clip: true
     keyframe_pick: 3
     duration: 5
     beat: Shh
@@ -321,6 +329,7 @@ shots:
     sfx: low crackling embers, a soft hushed shh breath, a gentle cardboard pat, a pause, a quick little box wiggle with one muffled bell jingle
 
   - id: s10_unwrapped
+    lock_clip: true
     keyframe_pick: 3
     cast_refs: [episodes/assets/santa_adventure/girl_ref_C.png]
     duration: 6
@@ -357,6 +366,7 @@ shots:
     sfx: soft morning birdsong through the window, a gentle cardboard lift, a tissue-paper rustle, one tiny bell jingle, a soft happy intake of breath
 
   - id: s11_hug
+    lock_clip: true
     keyframe_pick: 3
     cast_refs: [episodes/assets/santa_adventure/girl_ref_C.png]
     duration: 7
