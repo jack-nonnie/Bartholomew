@@ -4,6 +4,33 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 24: Dino Park (2026-12-21)
+**Video:** `videos/bartholomew_dino_park.mp4` (29.6s, 1080×1080, HappyWan Prime native sound effects + adventurous horns/marimba/hand-drum/bassoon music)
+**Approved keyframes:** `episodes/assets/dino_park/`
+**Outfit:** a sandy-khaki pith helmet + olive-green explorer shirt (`{outfit}`) in every shot. Cast: `{brachiosaurus}` (s1, s3), `{t_rex}` (s4, s5). Cast reference `dino_ref_B.png` showed him in the outfit with both dinosaurs; all of them matched in every keyframe and clip. The reference buttoned the shirt up, so the outfit text was changed to match.
+
+**Script history:** the user asked for "Jurassic Park"; it was made as an original storybook dinosaur park (no movie names, logos, gates or characters). v1 ended with a giant footprint and a T. rex tiny-arms clap; the user: "you can do better on the footprint and trex clap" → v2: T. rex peekaboo through the ferns + chin-scratch → leg-thump → belly-up belly-rub finale. v2 approved.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Cup ripples, brachiosaurus looks down | 6s | B | First take. The brachiosaurus only dipped its head a little instead of lowering down to sniff him; the user kept it. |
+| 2 | Egg hatches, baby triceratops in a shell hat | 6s | B + end B | First take. |
+| 3 | Slides down the brachiosaurus's neck | 6s | B + end B | First take; side view + end frame, smooth slide. |
+| 4 | T. rex eye peekaboo through ferns | 6s | B | First take. Both keyframes showed most of the T. rex's head, not just the eye; the gag still read. |
+| 5 | Chin scratch → T. rex plops back belly-up | 7s | B + end B (re-rolled) | End frames v1 turned the T. rex around (head jumped to the far side); re-rolled with "tips over IN PLACE, head stays on the LEFT beside him, tail still points right". Clip take 1: the motion said "flops onto its side" while the end frame sat it back, so it lay flat, its head vanished, then it popped up. Take 2 with the motion rewritten to the end-frame pose ("sinks back onto its bottom in ONE smooth move, head stays up beside him") was smooth. |
+
+**Spend:** $2.91 (cast ref + keyframes $1.71 over 19 images, clips $0.95 incl. 1 re-roll, music $0.25).
+
+**User verdict:** "Love it."
+
+**Do differently next time**
+- The motion text must describe the SAME end pose as the end frame; a mismatch makes the clip go to the text's pose and then morph to the end frame.
+- A big animal's end frame must keep its head and tail on the same sides ("tips over in place").
+- A huge animal "lowering its head to him" mid-clip comes out tame on HappyWan; use an end frame if the approach matters.
+
+---
+
 ## Ep 23: Rainy Day (2026-12-18)
 **Video:** `videos/bartholomew_rainy_day.mp4` (25.6s, 1080×1080, HappyWan Prime native sound effects + raindrop-marimba/pizzicato/clarinet/celeste music)
 **Approved keyframes:** `episodes/assets/rainy_day/`

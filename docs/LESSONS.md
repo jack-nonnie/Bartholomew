@@ -71,6 +71,10 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Jumps and travel need a side view** (Ski Day s5 square reshoot, the user: "the ramp disappears out of nowhere"): with the bear riding the ramp toward the camera, HappyWan erased the ramp mid-clip. Stage it like a side-scroller (ramp on one side, landing area on the other, sky above) and add an end frame with the ramp unchanged; the redo held the ramp the whole clip.
 - **Per-shot `use_end_frame: false`** animates from the start frame only while keeping the `end_keyframe:` text. *(built in)*
 
+- **Franchise requests: make an original version** (Dino Park, the user: "Bartholomew goes to Jurassic Park"): an original storybook dinosaur park with no movie names, logos, lettered gates or characters passed the content filter in all 19 images. Say so to the user in one line at Gate 1.
+- **Two recurring animals can share one cast reference** (Dino Park): him in the outfit + brachiosaurus + T. rex in one $0.09 picture matched in every keyframe and clip.
+- **Big animals turn around in end frames** (Dino Park s5): "flopped over onto its side" swapped the T. rex's head and tail to opposite sides. Write "tips over IN PLACE, its head stays on the LEFT beside him, its tail still points RIGHT; it does NOT turn around". *(built in: template `end_keyframe:` comment)*
+
 ## Video generation
 - **Per-shot personality:** a shot can set `personality:` (e.g. `sleepy` for a nap finale). It changes the performance text for that shot only. *(built in)*
 - **Bake-off results** (2 shots, same keyframes, 2026-11-21):
@@ -112,6 +116,8 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Leaving a big prop mid-clip morphs it** (Laundry Day s4: hopping out of the dryer, the opening he had hidden jumped and grew, which read as a cut). Start him already out of it, and make the start frame as a direct edit of the end frame so the background is identical; check that both frames overlap sharply.
 - **Nano Banana won't close a door** (Laundry Day s1: 3 tries, the door stayed open and twice a second bear appeared). Keep doors as they are in the start frame and cut to the closed door in the next shot.
 - **Patterned props lose their pattern when they tilt** (Rainy Day s3): a polka-dot umbrella turned plain red while tilting (its underside). "White polka dots on BOTH sides of the canopy, visible at every moment" fixed it first re-roll. An inside-out flip plays as a fast snap on HappyWan, even with an end frame.
+- **The motion must end in the end frame's pose** (Dino Park s5): the motion said "flops onto its side", the end frame had it sitting back belly-up, so HappyWan laid it flat (its head vanished) and then popped it up into the end pose. Rewriting the motion to the end-frame pose ("sinks back onto its bottom in ONE smooth move, its head stays up beside him") was smooth first re-roll. After re-rolling an end frame, re-read the motion and match it. *(built in: template `end_keyframe:` comment)*
+- **A huge animal approaching him mid-clip comes out tame** (Dino Park s1): "the brachiosaurus lowers its neck until its head hovers beside him and sniffs" became a small dip. If the approach matters, show it in an end frame.
 - **Lock good clips.** `lock_clip: true` keeps an approved take when prompt text changes, which otherwise changes the cache key and re-bills. *(built in)*
 - After rendering, **always run `review clips` and look at the contact sheet** before showing the user. Re-roll at most one bad shot without asking; ask before spending more.
 

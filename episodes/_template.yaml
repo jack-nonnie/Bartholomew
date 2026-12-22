@@ -57,6 +57,9 @@ shots:
     # OPTIONAL end frame (Kling only): the literal LAST-frame pose. It is generated from the start frame
     # (same place/camera) and passed to Kling as end_image_url. Use it for big pose changes or mechanical
     # gags (lying -> standing, getting scooped by a chairlift) so Kling can't drift. Adds ~$0.18 per shot.
+    # The MOTION text must end in exactly this pose (Dino Park s5: motion "flops on its side" vs end frame
+    # "sits back" -> it lay flat, its head vanished, then it popped up). For a big animal that tips over, write
+    # "tips over IN PLACE, its head stays on the LEFT, its tail still points RIGHT, it does NOT turn around".
     # end_keyframe: >-
     #   {name} EDIT
     # Motion = what happens over 5 seconds, starting from the keyframe. One beat + a reaction.
