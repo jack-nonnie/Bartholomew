@@ -5,7 +5,7 @@ video_model: happywan_prime          # LOCKED since 2026-12-14
 aspect: "1:1"                        # series default
 personality: playful
 
-approved: false                      # GATE 1
+approved: true                       # GATE 1: script v1 + cropped photo to fal approved 2026-12-22
 keyframes_approved: false            # GATE 2
 
 # STORY (user: "the best one yet", more clips, max 60s; must have: riding the red-nosed reindeer on a foggy
