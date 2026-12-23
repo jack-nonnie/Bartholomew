@@ -101,6 +101,7 @@ shots:
     sfx: quiet snowy night wind, a velvet rustle, a small wooden toy rattle, a springy pop, one tiny bell jingle
 
   - id: s2_belly_bounce
+    lock_clip: true                  # take 2, kept by the user 2026-12-22
     keyframe_pick: 3                 # v3 = v2 with the brown foot pads removed
     duration: 5
     beat: Belly bounce

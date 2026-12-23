@@ -87,6 +87,7 @@ shots:
     # Continuity = what must NOT change during the clip (outfits, props, colors). Kling drifts here.
     # For animals/props that must stay single, write "only ONE crab in the entire scene at all times,
     # no other crab ever appears" ("exactly one crab" was NOT enough on Beach Day).
+    # The video model does not see `setting:`, so repeat "no soap bubbles appear" here when unwanted (Santa Adventure s2).
     continuity: EDIT e.g. the straw sun hat stays on his head the whole time
     sfx: EDIT                        # what you should hear (Kling native audio). Avoid 'giggle' - user found it overdone
                                      # sound EFFECTS + ambience only; no music/chimes/melody words (music is added in finish)

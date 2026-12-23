@@ -4,6 +4,39 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 ---
 
+## Ep 25: Santa Adventure (2026-12-23)
+**Video:** `videos/bartholomew_santa_adventure.mp4` (58.5s, 1080×1080, HappyWan Prime native sound effects + one-minute orchestral Christmas music). The longest episode so far (11 shots; the user asked for more clips, max 60s, "the best one yet").
+**Approved keyframes + cast references:** `episodes/assets/santa_adventure/`
+**Outfit:** cranberry-red knitted scarf with cream fringe + one round golden sleigh bell (`{outfit}`). Cast: `{santa}`, `{reindeer}`, `{gift_box}`, `{tree}`, `{girl}` (his owner, storybook-style, s10 + s11 only).
+
+**Script history:** the user gave three must-haves (riding the red-nosed reindeer in fog, wrapped and left under the tree by Santa, a blonde blue-eyed girl from a photo unwraps and hugs him). Built into one story: he helps deliver every present and turns out to be the last one. v1 approved as written.
+
+**Shots**
+| # | Shot | Length | Keyframe pick | Notes |
+|---|---|---|---|---|
+| 1 | Pops out of the toy sack | 5s | B + end B | First take. |
+| 2 | Santa's belly laugh bounces him | 5s | B, pads removed (v3) | Take 1: good bounce, but brown foot pads (already in the keyframe, missed at Gate 2). Take 2: pads gone, but soap bubbles drift in and his legs vanish in the last second. The user kept take 2. |
+| 3 | Polishes the frosty red nose | 6s | B + end B | First take; the nose glow stayed small. |
+| 4 | Foggy ride | 6s | B | First take; side view, tracking. |
+| 5 | Cloud beard | 5s | A + end A | First take (B had detached antlers). |
+| 6 | Stuck in the chimney | 5s | A | First take; disappearing straight down behind the rim worked with no end frame. |
+| 7 | The last wish (crayon drawing) | 6s | B edited | First take; the drawing never changed. |
+| 8 | Lid won't close over his ears | 6s | B edited (v4), no end frame | First take. |
+| 9 | Shh, under the tree | 5s | B edited | First take. |
+| 10 | She opens the box | 6s | B edited + end | First take. |
+| 11 | The hug, wink | 7s | B edited | First take; the pose comes from the user's photo. |
+
+**Spend:** about $6.70 (49 images $4.41 incl. references and fixes, clips $1.68 incl. 1 re-roll, 60s of music about $0.60; `cost.json` logs music at a flat $0.25).
+
+**User verdict:** _pending_
+
+**Do differently next time**
+- Check the soles of his feet in every sitting keyframe before Gate 2.
+- For scenes sharing one room, compare the background props across shots (presents, garland, sack color, box) before Gate 2.
+- "Pats the belly with both paws" while sitting made him lean over and lose his legs.
+
+---
+
 ## Ep 24: Dino Park (2026-12-21)
 **Video:** `videos/bartholomew_dino_park.mp4` (29.6s, 1080×1080, HappyWan Prime native sound effects + adventurous horns/marimba/hand-drum/bassoon music)
 **Approved keyframes:** `episodes/assets/dino_park/`

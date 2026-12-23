@@ -76,6 +76,12 @@ This is a living document. **Read it before starting any episode**, and **append
 - **Two recurring animals can share one cast reference** (Dino Park): him in the outfit + brachiosaurus + T. rex in one $0.09 picture matched in every keyframe and clip.
 - **Big animals turn around in end frames** (Dino Park s5): "flopped over onto its side" swapped the T. rex's head and tail to opposite sides. Write "tips over IN PLACE, its head stays on the LEFT beside him, its tail still points RIGHT; it does NOT turn around". *(built in: template `end_keyframe:` comment)*
 
+- **A person from a photo, in the series style** (Santa Adventure): crop everyone else out, strip the metadata, get the user's OK before sending the photo to fal, and never commit it; only the stylized reference goes in the repo. The first try came out as a generic big-eyed princess. Naming real features (long oval face, normal-sized eyes, nearly straight fine hair, open smile) and "NOT a big-eyed doll or princess" got much closer.
+- **Per-shot `cast_refs:`** replaces the episode's list for that shot, so a character who is only in the finale can't leak into other shots. *(built in: `pipeline.keyframes`)*
+- **A shared room drifts between shots** (Santa Adventure s7–s11): presents, a mantel garland, the sack color and the gift box changed from shot to shot. Direct edits fixed them, with a good keyframe as the second reference ($0.09 each).
+- **A box he sinks into grows taller in end frames** (Santa Adventure s8, 3 tries). Drop the end frame; the start frame alone kept the box the same.
+- **Several shots can be generated at the same time** (`xargs -P 6` with `--shots`): 32 keyframes in a few minutes, 11 clips in about 4. The cost log is locked, so parallel runs don't lose entries. *(built in: `fal.run`)*
+
 ## Video generation
 - **Per-shot personality:** a shot can set `personality:` (e.g. `sleepy` for a nap finale). It changes the performance text for that shot only. *(built in)*
 - **Bake-off results** (2 shots, same keyframes, 2026-11-21):
@@ -121,6 +127,8 @@ This is a living document. **Read it before starting any episode**, and **append
 - **A huge animal approaching him mid-clip comes out tame** (Dino Park s1): "the brachiosaurus lowers its neck until its head hovers beside him and sniffs" became a small dip. If the approach matters, show it in an end frame.
 - **Lock good clips.** `lock_clip: true` keeps an approved take when prompt text changes, which otherwise changes the cache key and re-bills. *(built in)*
 - After rendering, **always run `review clips` and look at the contact sheet** before showing the user. Re-roll at most one bad shot without asking; ask before spending more.
+
+- **Soap bubbles drift in mid-clip** (Santa Adventure s2) even when the keyframe has none, probably because the style text in the video prompt mentions "glossy bubbles". Add "no soap bubbles appear" to `continuity:`; `setting:` isn't sent to the video model.
 
 ## Audio
 - **Per-episode music mood:** `music.mood` in the episode yaml overrides the personality's `music_mood`. Gym Day used "upbeat funny workout-montage, plucky synth bass, claps, marimba". *(built in)*
