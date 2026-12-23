@@ -28,7 +28,7 @@ One entry per episode, newest first. Record what was made, what it cost, what th
 
 **Spend:** about $6.70 (49 images $4.41 incl. references and fixes, clips $1.68 incl. 1 re-roll, 60s of music about $0.60; `cost.json` logs music at a flat $0.25).
 
-**User verdict:** _pending_
+**User verdict:** "Love it."
 
 **Do differently next time**
 - Check the soles of his feet in every sitting keyframe before Gate 2.
